@@ -1,6 +1,6 @@
 # jay-second-brain 第二大腦總目錄
 
-> 版本：v2.0.0（2026-12-15 乾淨公開版重建）｜本頁是入口，先讀這頁與 `SCHEMA.md`，再點進各檔案。
+> 版本：v2.1.0（2026-12-15 台灣文化筆記批次加入）｜本頁是入口，先讀這頁與 `SCHEMA.md`，再點進各檔案。
 > 本 repo 只含經公開前驗證的公開內容。內容授權 CC BY-SA 4.0（見 `LICENSE`）。
 
 ## 知識分類
@@ -15,6 +15,7 @@
 | `notes/ai-cli/` | Resources | 免費 AI-CLI 團隊 | FCC、CC-SWITCH、magpie、ECPA、herdr 方法 |
 | `notes/ai-tools/` | Resources | AI 工具解析 | 單一工具的深入查證 |
 | `notes/cross-machine/` | Resources | 跨機整合 | Tailscale、Herdr 與 AI 工具跨裝置方法 |
+| `notes/taiwan-culture/` | Resources | 台灣歷史文化 | 台灣歷史、人物、地名與信仰查核筆記（categories: taiwan-history） |
 
 ## 全部內容對照表
 
@@ -32,6 +33,21 @@
 | 10 | MCP、Skill 與工具討論摘要 | `notes/ai-tools/mcp-skill-tools-summary.md` | 公開版 |
 | 11 | Taigi Production 執行指令 | `guides/taigi-production/Taigi_Production_Runtime_instructions.md` | 公開版 |
 | 12 | Taigi Production 規格 v2.0.0 | `guides/taigi-production/Taigi_Production_Specification_v2.0.0_Stable.md` | 公開版 |
+| 13 | 台灣歷史總覽 | `notes/taiwan-culture/taiwan-history-overview.md` | 公開版 |
+| 14 | 鄭南榕與葉菊蘭——言論自由與轉型正義 | `notes/taiwan-culture/cheng-nan-jung-yeh-chu-lan.md` | 公開版 |
+| 15 | 台灣不是中國光復的！？ | `notes/taiwan-culture/formosa-betrayed-guangfu.md` | 公開版 |
+| 16 | 社邦時代／福爾摩沙十一郡省 | `notes/taiwan-culture/formosa-eleven-provinces.md` | 公開版 |
+| 17 | 許忠信 | `notes/taiwan-culture/hsu-chung-hsin.md` | 公開版 |
+| 18 | 日治時期漢文詞彙／戶仁豆 | `notes/taiwan-culture/hu-ren-dou.md` | 公開版 |
+| 19 | 石岡一郎與花岡一郎 | `notes/taiwan-culture/ishioka-hanaoka.md` | 公開版 |
+| 20 | 大雞籠：西班牙人來到之前的雞籠 | `notes/taiwan-culture/keelung-before-spanish.md` | 公開版 |
+| 21 | 立陶宛同意設「台灣代表處」與立陶宛獨立史對照 | `notes/taiwan-culture/lithuania-taiwan-representative-office.md` | 公開版 |
+| 22 | 1894 年台灣地圖與「青港澳／蟳管澳／成廣澳」地名考證 | `notes/taiwan-culture/map-1894-qinggang-ao.md` | 公開版 |
+| 23 | 橋頭廟合祀與新市信仰 | `notes/taiwan-culture/qiaotou-temple-xinshi.md` | 公開版 |
+| 24 | 認識「羅妹號」，看懂「斯卡羅」01：清國統治範圍與劃界封山 | `notes/taiwan-culture/rover-incident-qing-rule.md` | 公開版 |
+| 25 | 卓杞篤與李仙得三次會面（南岬之盟） | `notes/taiwan-culture/toketok-le-gendre.md` | 公開版 |
+| 26 | 蔡阿信 | `notes/taiwan-culture/tsai-ah-sin.md` | 公開版 |
+| 27 | 戰國福摩薩頁面盤點 | `notes/taiwan-culture/tsiankok-formosa-page-survey.md` | 公開版 |
 
 入口與規範檔：`README.md`（repo 說明）、`SCHEMA.md`（frontmatter 與寫入規範）、`CHANGELOG.md`（版本紀錄）、`LICENSE`（CC BY-SA 4.0）。
 
