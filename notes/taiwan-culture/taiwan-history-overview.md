@@ -7,7 +7,7 @@ sources: []
 reviewed:
   by: 交叉查核並核對原始來源
   at: 2026-12-11
-status: published
+status: active
 lang: zh-TW
 created: 2026-12-15
 updated: 2026-12-15
@@ -37,3 +37,5 @@ updated: 2026-12-15
 
 ## 相關
 - [[蔡阿信]]
+
+相關：[[taiwan-history-overview]]

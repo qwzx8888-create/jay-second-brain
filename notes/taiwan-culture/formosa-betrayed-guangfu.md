@@ -3,11 +3,12 @@ title: 台灣不是中國光復的！？
 type: synthesis
 aliases: []
 categories: [taiwan-history]
-sources: []
+sources:
+  - https://facebook.com/100009560914734/posts/pfbid0BtuNzibxCabmRPdAFE5Q6BBw7pDCQ5CEX4s34XKXjsCspEZ3wuZjzksucrg1RSgUl/
 reviewed:
   by: 交叉查核並核對原始來源
   at: 2026-12-15
-status: published
+status: active
 lang: zh-TW
 created: 2026-12-15
 updated: 2026-12-15
@@ -32,3 +33,5 @@ Kerr 檔案與《Formosa Betrayed》出版資料；FRUS；國史館；一般命�
 
 ## 相關
 - [[台灣歷史總覽]]
+
+相關：[[taiwan-history-overview]]

@@ -3,11 +3,12 @@ title: 立陶宛同意設「台灣代表處」與立陶宛獨立史對照
 type: comparison
 aliases: []
 categories: [taiwan-history]
-sources: []
+sources:
+  - https://facebook.com/100044467688284/posts/pfbid02FUqdpcMnE2m3mr5h7afhxHtsLgyE4bGTLxSiixojuQfu3WyTgPN3DRTpkuUMP6RNl/
 reviewed:
   by: AI 團隊交叉查核（四家（Gemini 額度跳過），矛盾進原文查證）
   at: 2026-12-15
-status: published
+status: active
 lang: zh-TW
 created: 2026-12-15
 updated: 2026-12-15
@@ -34,3 +35,5 @@ updated: 2026-12-15
 
 ## 相關
 - [[台灣歷史總覽]]
+
+相關：[[taiwan-history-overview]]

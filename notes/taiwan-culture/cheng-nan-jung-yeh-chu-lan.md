@@ -3,11 +3,12 @@ title: 鄭南榕與葉菊蘭——言論自由與轉型正義
 type: synthesis
 aliases: []
 categories: [taiwan-history]
-sources: []
+sources:
+  - https://facebook.com/100000282831092/posts/pfbid022fZ921zZuJyPKVfrzLStVyxKEk5iPTkVUcLVGXWfbgKWWA3GCEWdZjqswP48Gqz7l/
 reviewed:
   by: 交叉查核並核對原始來源
   at: 2026-12-15
-status: published
+status: active
 lang: zh-TW
 created: 2026-12-15
 updated: 2026-12-15
@@ -25,3 +26,5 @@ updated: 2026-12-15
 
 ## 相關
 - [[台灣歷史總覽]]
+
+相關：[[taiwan-history-overview]]

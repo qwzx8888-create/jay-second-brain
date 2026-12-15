@@ -3,11 +3,12 @@ title: 社邦時代／福爾摩沙十一郡省
 type: synthesis
 aliases: []
 categories: [taiwan-history]
-sources: []
+sources:
+  - https://siow3033.wixsite.com/austronesiaformosa/post/%E3%80%90%E5%8F%B0%E7%81%A3%E6%AD%B7%E5%8F%B2%E4%B8%8A%E6%9B%BE%E7%B6%93%E5%AD%98%E5%9C%A8%E9%81%8E%E7%9A%84%E5%8D%81%E4%B8%80%E5%80%8B%E5%8F%A4%E7%8E%8B%E5%9C%8B%EF%BC%8C%E8%8D%B7%E8%98%AD%E4%BA%BA%E7%9C%BC%E4%B8%AD%E7%9A%84%E3%80%8C%E7%A6%8F%E7%88%BE%E6%91%A9%E6%B2%99%E5%8D%81%E4%B8%80%E9%83%A1%E7%9C%81%E3%80%8D%EF%BC%8C%E5%B1%AC%E6%96%BC%E5%8E%9F%E4%BD%8F%E6%B0%91%E6%97%8F%E7%9A%84%E3%80%8C%E7%A4%BE%E9%82%A6%E6%99%82%E4%BB%A3%E3%80%8D%E3%80%91
 reviewed:
   by: 交叉查核並核對原始來源
   at: 2026-12-15
-status: published
+status: active
 lang: zh-TW
 created: 2026-12-15
 updated: 2026-12-15
@@ -30,3 +31,5 @@ Campbell 1903 全文（archive.org）；Dapper 1670；翁佳音校訂《荷蘭�
 
 ## 相關
 - [[台灣歷史總覽]]
+
+相關：[[taiwan-history-overview]]

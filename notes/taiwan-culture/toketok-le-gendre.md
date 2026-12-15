@@ -3,11 +3,12 @@ title: 卓杞篤與李仙得三次會面（南岬之盟）
 type: synthesis
 aliases: []
 categories: [taiwan-history]
-sources: []
+sources:
+  - https://facebook.com/1677205205/posts/pfbid02dVwcLcEGaRuC8GBhJaDARKfNEutrkPUS6JWiZm5pnBNsYmiuYpJ7ChsbgmozXm4tl/
 reviewed:
   by: 交叉查核並核對原始來源
   at: 2026-12-15
-status: published
+status: active
 lang: zh-TW
 created: 2026-12-15
 updated: 2026-12-15
@@ -34,3 +35,5 @@ updated: 2026-12-15
 
 ## 相關
 - [[台灣歷史總覽]]
+
+相關：[[taiwan-history-overview]]

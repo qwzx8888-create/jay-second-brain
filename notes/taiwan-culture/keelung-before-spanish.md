@@ -3,11 +3,12 @@ title: 大雞籠：西班牙人來到之前的雞籠
 type: synthesis
 aliases: []
 categories: [taiwan-history]
-sources: []
+sources:
+  - https://www.youtube.com/watch?v=oeP5-ujIE2k
 reviewed:
   by: 交叉查核並核對原始來源
   at: 2026-12-15
-status: published
+status: active
 lang: zh-TW
 created: 2026-12-15
 updated: 2026-12-15
@@ -46,3 +47,5 @@ updated: 2026-12-15
 
 ## 相關
 - [[台灣歷史總覽]]
+
+相關：[[taiwan-history-overview]]

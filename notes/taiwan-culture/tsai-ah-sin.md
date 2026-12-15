@@ -3,11 +3,19 @@ title: 蔡阿信
 type: entity
 aliases: []
 categories: [taiwan-history]
-sources: []
+sources:
+  - https://archives.ith.sinica.edu.tw/collections_con2_en.php?no=130
+  - https://cirn.k12ea.gov.tw/web1228/List.aspx?fid=12727&pid=12670
+  - https://www.taipeitimes.com/News/feat/archives/2016/06/05/2003647903
+  - https://www.taipeitimes.com/News/feat/archives/2005/06/12/2003259056
+  - https://www.twist.org.tw/en/post/twist-newsletter-issue-no-189-is-out
+  - https://ads.org.tw/jds/20250113/8906c935a56e4991b2dd13b84844629a/8906c935a56e4991b2dd13b84844629a.pdf
+  - https://zh.wikipedia.org/wiki/%E8%94%A1%E9%98%BF%E4%BF%A1
+  - https://en.wikipedia.org/wiki/Tsai_Ah-hsin
 reviewed:
   by: 交叉查核並核對原始來源
   at: 2026-12-14
-status: published
+status: active
 lang: zh-TW
 created: 2026-12-15
 updated: 2026-12-15
@@ -77,3 +85,5 @@ updated: 2026-12-15
 
 ## 相關
 - [[台灣歷史總覽]]
+
+相關：[[taiwan-history-overview]]
