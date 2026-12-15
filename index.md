@@ -1,6 +1,6 @@
 # jay-second-brain 第二大腦總目錄
 
-> 版本：v2.1.0（2026-12-15 台灣文化筆記批次加入）｜本頁是入口，先讀這頁與 `SCHEMA.md`，再點進各檔案。
+> 版本：v2.2.0（2026-12-15 台灣文化筆記批次 2 加入，categories 依內容分 taiwan-history／taiwan-culture）｜本頁是入口，先讀這頁與 `SCHEMA.md`，再點進各檔案。
 > 本 repo 只含經公開前驗證的公開內容。內容授權 CC BY-SA 4.0（見 `LICENSE`）。
 
 ## 知識分類
@@ -15,7 +15,7 @@
 | `notes/ai-cli/` | Resources | 免費 AI-CLI 團隊 | FCC、CC-SWITCH、magpie、ECPA、herdr 方法 |
 | `notes/ai-tools/` | Resources | AI 工具解析 | 單一工具的深入查證 |
 | `notes/cross-machine/` | Resources | 跨機整合 | Tailscale、Herdr 與 AI 工具跨裝置方法 |
-| `notes/taiwan-culture/` | Resources | 台灣歷史文化 | 台灣歷史、人物、地名與信仰查核筆記（categories: taiwan-history） |
+| `notes/taiwan-culture/` | Resources | 台灣歷史文化 | 依內容分 categories: taiwan-history（歷史事件、人物、地名考證）與 taiwan-culture（語言、信仰、文學藝術、當代文化），兼具者雙類 |
 
 ## 全部內容對照表
 
@@ -48,6 +48,15 @@
 | 25 | 卓杞篤與李仙得三次會面（南岬之盟） | `notes/taiwan-culture/toketok-le-gendre.md` | 公開版 |
 | 26 | 蔡阿信 | `notes/taiwan-culture/tsai-ah-sin.md` | 公開版 |
 | 27 | 戰國福摩薩頁面盤點 | `notes/taiwan-culture/tsiankok-formosa-page-survey.md` | 公開版 |
+| 28 | 蔣介石生平重述查證 | `notes/taiwan-culture/chiang-kai-shek-reassessment.md` | 公開版 |
+| 29 | 扯淡地球史與歷史普及 | `notes/taiwan-culture/cunk-on-earth-discussion.md` | 公開版 |
+| 30 | 資料污染：1954綠島新生營照片考證 | `notes/taiwan-culture/data-pollution-green-island-1954.md` | 公開版 |
+| 31 | 台灣古蹟保存論述與恆春鯨魚化石 | `notes/taiwan-culture/heritage-preservation-taiwan.md` | 公開版 |
+| 32 | 台灣經典與林攀龍 | `notes/taiwan-culture/lin-panlong-taiwan-classics.md` | 公開版 |
+| 33 | 失落的台灣歷史百大題材清單 | `notes/taiwan-culture/lost-hundred-taiwan-history.md` | 公開版 |
+| 34 | 平埔原住民與漢人通婚研究 | `notes/taiwan-culture/pingpu-intermarriage-yeh.md` | 公開版 |
+| 35 | 茶金的商戰與姜阿新 | `notes/taiwan-culture/tea-gold-business-war.md` | 公開版 |
+| 36 | 流麻溝十五號觀後感與綠島女政治犯 | `notes/taiwan-culture/untold-herstory-review.md` | 公開版 |
 
 入口與規範檔：`README.md`（repo 說明）、`SCHEMA.md`（frontmatter 與寫入規範）、`CHANGELOG.md`（版本紀錄）、`LICENSE`（CC BY-SA 4.0）。
 

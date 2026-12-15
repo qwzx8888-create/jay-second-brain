@@ -4,7 +4,7 @@ status: active
 lang: zh-TW
 created: 2026-12-15
 updated: 2026-12-15
-categories: [taiwan-culture]
+categories: [taiwan-history, taiwan-culture]
 sources:
   - https://facebook.com/100016009862895/posts/pfbid0JGUGQYdHobg1xZEfABfNdkuT9yrbmiRtGnFBrsBgnm4c2VA21ZQxdW59NBVFTqKnl/
 ---
