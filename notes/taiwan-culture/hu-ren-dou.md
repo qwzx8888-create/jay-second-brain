@@ -3,7 +3,8 @@ title: 日治時期漢文詞彙／戶仁豆
 type: synthesis
 aliases: []
 categories: [taiwan-history]
-sources: []
+sources:
+  - https://facebook.com/groups/Taigisia/permalink/3016597491750754/
 reviewed:
   by: 交叉查核並核對原始來源
   at: 2026-12-15

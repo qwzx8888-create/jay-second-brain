@@ -3,7 +3,8 @@ title: 台灣不是中國光復的！？
 type: synthesis
 aliases: []
 categories: [taiwan-history]
-sources: []
+sources:
+  - https://facebook.com/100009560914734/posts/pfbid0BtuNzibxCabmRPdAFE5Q6BBw7pDCQ5CEX4s34XKXjsCspEZ3wuZjzksucrg1RSgUl/
 reviewed:
   by: 交叉查核並核對原始來源
   at: 2026-12-15

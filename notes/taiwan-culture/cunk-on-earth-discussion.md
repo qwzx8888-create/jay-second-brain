@@ -5,7 +5,8 @@ lang: zh-TW
 created: 2026-12-15
 updated: 2026-12-15
 categories: [taiwan-culture]
-sources: []
+sources:
+  - https://facebook.com/100000010556416/posts/pfbid02g7R6rUQaPVQr7DvtVTy8SWei4cJwyB82qrBdLe7VYh6qdquPym6gtjowet3g5DvZl/
 ---
 
 # 扯淡地球史與歷史普及

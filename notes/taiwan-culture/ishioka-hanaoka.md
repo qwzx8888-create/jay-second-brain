@@ -3,7 +3,8 @@ title: 石岡一郎與花岡一郎
 type: comparison
 aliases: []
 categories: [taiwan-history]
-sources: []
+sources:
+  - https://facebook.com/100002405527117/posts/pfbid0dXoKt3KVxJ5h7rjtTbSJLxfzoksNPfU6FLHkD1BfY3wwufpqqiAj2TPaHvcXwLnxl/
 reviewed:
   by: AI 團隊交叉查核（四家（Gemini 額度跳過），矛盾進原文查證）
   at: 2026-12-15

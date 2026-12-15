@@ -5,7 +5,8 @@ lang: zh-TW
 created: 2026-12-15
 updated: 2026-12-15
 categories: [taiwan-culture]
-sources: []
+sources:
+  - https://facebook.com/1677205205/posts/pfbid02pFK7xCcjsYPzR8h6Hstv7yDRoEJ9EoJoHmHinjejsXkTriVHBeFW6Yyvah2e1ZYvl/
 ---
 
 # 台灣經典與林攀龍

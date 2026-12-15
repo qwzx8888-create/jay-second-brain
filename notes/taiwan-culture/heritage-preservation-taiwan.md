@@ -5,7 +5,8 @@ lang: zh-TW
 created: 2026-12-15
 updated: 2026-12-15
 categories: [taiwan-culture]
-sources: []
+sources:
+  - https://facebook.com/100063505729998/posts/pfbid04zsFnM1Vamup9Xfm1xrgmmqumB9SCrBHmdYioJgnJXADSBLphxWTkhdTAbUSSYwTl/
 ---
 
 # 台灣古蹟保存論述與恆春鯨魚化石

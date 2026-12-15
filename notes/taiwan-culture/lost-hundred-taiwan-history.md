@@ -5,7 +5,8 @@ lang: zh-TW
 created: 2026-12-15
 updated: 2026-12-15
 categories: [taiwan-culture]
-sources: []
+sources:
+  - https://facebook.com/100063748490386/posts/pfbid02hai8FzVfHXVv7B1J4ou3RQjQVmj6eZddKngqPDFwZLrPyQ9Xrwv5VCCobwu1HLrsl/
 ---
 
 # 失落的台灣歷史百大題材清單

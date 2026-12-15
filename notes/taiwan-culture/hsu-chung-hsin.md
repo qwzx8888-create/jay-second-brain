@@ -3,7 +3,8 @@ title: 許忠信
 type: entity
 aliases: []
 categories: [taiwan-history]
-sources: []
+sources:
+  - https://facebook.com/hsuchunghsin
 reviewed:
   by: 交叉查核並核對原始來源
   at: 2026-12-15

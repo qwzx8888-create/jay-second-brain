@@ -3,7 +3,8 @@ title: 橋頭廟合祀與新市信仰
 type: synthesis
 aliases: []
 categories: [taiwan-history]
-sources: []
+sources:
+  - https://facebook.com/100045675255543/posts/pfbid0M3LXH5MKHqaTdAWdtZXmz8PSES7XqiDXpwtjAhkVn8PCGc5sRaKakiB8DZEPxQgvl/
 reviewed:
   by: 交叉查核並核對原始來源
   at: 2026-12-15

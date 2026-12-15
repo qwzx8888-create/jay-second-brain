@@ -3,7 +3,8 @@ title: 1894 年台灣地圖與「青港澳／蟳管澳／成廣澳」地名考�
 type: synthesis
 aliases: []
 categories: [taiwan-history]
-sources: []
+sources:
+  - https://facebook.com/100064220783691/posts/pfbid0hTB6szgGpYiZonqT3kja1SvAp37r5C7G4eQuZrfYZgTES1dXhvtSzoyHqvFLoLusl/
 reviewed:
   by: 交叉查核並核對原始來源
   at: 2026-12-15

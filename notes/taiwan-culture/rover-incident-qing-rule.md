@@ -5,6 +5,7 @@ aliases: []
 categories: [taiwan-history]
 sources:
   - https://gis.rchss.sinica.edu.tw/mapdap/archives/2874/
+  - https://facebook.com/100002163778081/posts/pfbid0Pk473931Lvp5xFgrrdRhut6AbKTRkG22ssrAFyhMRH1W4NW2pqEU7ucxkGBDzEzZl/
 reviewed:
   by: AI 團隊交叉查核（四家（Gemini 額度跳過），矛盾進原文查證）
   at: 2026-12-15

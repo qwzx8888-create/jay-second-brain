@@ -5,7 +5,8 @@ lang: zh-TW
 created: 2026-12-15
 updated: 2026-12-15
 categories: [taiwan-culture]
-sources: []
+sources:
+  - https://facebook.com/100016009862895/posts/pfbid0JGUGQYdHobg1xZEfABfNdkuT9yrbmiRtGnFBrsBgnm4c2VA21ZQxdW59NBVFTqKnl/
 ---
 
 # 茶金的商戰與姜阿新

@@ -5,7 +5,8 @@ lang: zh-TW
 created: 2026-12-15
 updated: 2026-12-15
 categories: [taiwan-culture]
-sources: []
+sources:
+  - https://facebook.com/1315217275/posts/pfbid0soHUptax3uLzgiqCmVTVCDg83R1GtZdeDwMUdb4GYj9t1RV2EgUQbsKv8oFYwaNKl/
 ---
 
 # 平埔原住民與漢人通婚研究

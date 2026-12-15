@@ -5,7 +5,8 @@ lang: zh-TW
 created: 2026-12-15
 updated: 2026-12-15
 categories: [taiwan-culture]
-sources: []
+sources:
+  - https://facebook.com/100000278643412/posts/pfbid0AzUyFSL8amw348WiPUi9synFDamCzynfGmdNYPBx3QoGq5E27tJ39qKPqfr3enmAl/
 ---
 
 # 流麻溝十五號觀後感與綠島女政治犯
