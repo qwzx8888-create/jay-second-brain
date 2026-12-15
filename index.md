@@ -1,6 +1,6 @@
 # jay-second-brain 第二大腦總目錄
 
-> 版本：v2.2.0（2026-12-15 台灣文化筆記批次 2 加入，categories 依內容分 taiwan-history／taiwan-culture）｜本頁是入口，先讀這頁與 `SCHEMA.md`，再點進各檔案。
+> 版本：v2.3.0（2026-12-16 五家 AI 免費版實測紀錄與分工建議加入）｜本頁是入口，先讀這頁與 `SCHEMA.md`，再點進各檔案。
 > 本 repo 只含經公開前驗證的公開內容。內容授權 CC BY-SA 4.0（見 `LICENSE`）。
 
 ## 知識分類
@@ -57,6 +57,7 @@
 | 34 | 平埔原住民與漢人通婚研究 | `notes/taiwan-culture/pingpu-intermarriage-yeh.md` | 公開版 |
 | 35 | 茶金的商戰與姜阿新 | `notes/taiwan-culture/tea-gold-business-war.md` | 公開版 |
 | 36 | 流麻溝十五號觀後感與綠島女政治犯 | `notes/taiwan-culture/untold-herstory-review.md` | 公開版 |
+| 37 | 五家 AI 免費版實測紀錄與分工建議 | `guides/ai-team-free-record.md` | 公開版 |
 
 入口與規範檔：`README.md`（repo 說明）、`SCHEMA.md`（frontmatter 與寫入規範）、`CHANGELOG.md`（版本紀錄）、`LICENSE`（CC BY-SA 4.0）。
 
