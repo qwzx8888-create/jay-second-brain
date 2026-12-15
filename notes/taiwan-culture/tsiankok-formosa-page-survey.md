@@ -2,7 +2,7 @@
 title: 戰國福摩薩頁面盤點
 type: source
 aliases: []
-categories: [taiwan-history]
+categories: [taiwan-culture]
 sources:
   - https://facebook.com/tsiankok
 reviewed:
