@@ -1,0 +1,33 @@
+# jay-second-brain
+
+第二大腦知識庫（LLM_WIKI）：公開網路知識整理，給人與 AI 共用，聚焦台灣語文文化傳承與 AI 工具方法。
+
+本 repo 只含經公開前驗證的公開內容，私人筆記與對話不在此處。內容授權 CC BY-SA 4.0，見 `LICENSE`；第三方引文依其原授權處理。
+
+## 先讀這兩份
+
+1. `index.md`：總目錄與入口。
+2. `SCHEMA.md`：格式規範，frontmatter、wikilinks、aliases、來源追溯、過期日等規則。
+
+## 結構
+
+- `guides/`：可以照著做的長篇手冊，含 `guides/taigi-production/` 台語文生產方法
+- `notes/second-brain/`：第二大腦方法論
+- `notes/ai-cli/`：免費 AI-CLI 團隊方法
+- `notes/ai-tools/`：AI 工具解析
+- `notes/cross-machine/`：跨機整合方法
+- `CHANGELOG.md`：版本紀錄
+
+分類用兩層：第一層是 PARA，第二層是主題，不要超過兩層。
+
+## 貢獻與公開邊界
+
+- 每筆知識都要有來源連結，開啟原文確認後才寫入，不只靠 AI 投票；矛盾並列登記，不自動調和。
+- 私人材料、朋友限定或第三人私人內容、未經同意的照片、公司資料、憑證金鑰，一律不進公開 repo。
+- 公開前先做公開前驗證：隱私 scrub、宣稱降級、來源核對；未確認可公開者不寫入。
+- 內容用 Pull Request 送回，PR 說明寫清楚新增或修改哪些頁、來源是什麼；不要直接推 main。
+- 鏡像（如 Notion、NotebookLM）只從本 repo 單向同步，不反向回寫。
+
+## 版本
+
+目前版本見 `index.md` 頁首。加新主題是 minor 版號，只修錯字是 patch，大改結構才是 major 版號。

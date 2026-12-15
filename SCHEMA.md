@@ -1,0 +1,93 @@
+# 第二大腦 SCHEMA
+
+- 生效：2026-12-12（v1.5.0）
+- 依據：第二大腦長久架構研究（2026-12-12）與 AI 團隊諮詢（Claude、ChatGPT 獨立回答，Gemini 審查）；使用者 於 2026-12-12 拍板：不搬資料夾、加 aliases、舊頁現在分批補、內容授權 CC BY-SA 4.0、33 條 wikilinks 寫入。
+- 適用對象：Muse、AI 網頁團隊、未來的 CLI 團隊與 DESKTOP APP。任何 agent 寫入第二大腦前先讀本檔與 index.md。
+
+## 設計原則
+
+1. **不搬家、不改資料夾**：現有 `guides/`、`notes/`、`inbox/`、`archives/` 兩層 PARA 結構保留。架構升級只加三樣：每頁 frontmatter、wikilinks、`log.md`。不可逆的是格式與連結，不是資料夾名稱；搬資料夾只會斷引用、製造無謂 diff。
+2. **真相層只有一個**：純 Markdown + git（本 repo）是唯一知識真相。Notion 是索引鏡像、NotebookLM 是查詢鏡像，同步方向固定 GitHub → 兩邊，不反向回寫。index.md 裡「本體仍是 NotebookLM、三邊是同一份內容」的舊說法，落實時一併改掉。
+3. **欄位寧少勿多**：frontmatter 只定最小集。沒有欄位比欄位填假資料好；填不了留空或標待查，不准編。
+4. **原始來源與編譯知識分開**：原文、連結、擷取日期是證據，不改寫；wiki 頁是經查核的整理，可以重建。版權全文與私人材料不進公開 repo，只登記來源與查核後的知識頁。
+5. **衍生層可丟棄**：圖譜、向量、關鍵字索引（gbrain 等）是快取，永遠不回寫真相層；推論邊必須標 INFERRED，不得冒充事實邊。
+
+## 分層與目錄對應
+
+| 層 | 位置 | 規則 |
+|---|---|---|
+| L0 原始來源 | `inbox/` 暫存、頁內 sources 登記；大檔與版權全文在私人區 | 不可變、只登記不改寫 |
+| L1 攝入轉檔 | MarkItDown 轉 Markdown、yt-dlp/ASR 轉逐字稿（既有分工） | 工具可換，產物可重轉；只用離線內建轉換，不碰付費雲端路 |
+| L2 編譯知識 | `guides/`、`notes/` | 唯一真相，frontmatter + wikilinks + 來源追溯 |
+| L3 索引/圖譜 | repo 外衍生區（gbrain 試點等） | 可丟棄重建，不回寫 |
+| LM Agent 記憶 | Muse 記憶等，物理分離 | 只經查核晉升閘門進 L2 |
+| L4 輸出產品 | 未來遊戲/教學/多媒體、Notion/NotebookLM 鏡像 | 只讀 L2，輸出標來源頁與版本 |
+
+## 每頁 frontmatter 最小集
+
+```yaml
+---
+title: 頁面標題
+type: concept        # 受控詞彙：entity | concept | source | synthesis | comparison | query | method | guide
+aliases: []          # 只收有來源的確認別名/書寫變體（台語異名）；AI 不得自動生成；同音異義/腔口/詞義差不放這裡
+categories: [taigi, taiwan-history]   # 領域分類，受控詞彙；與資料夾（工作流程）分工，不開新資料夾
+sources:             # 必填；原創/待查標 sources: [] 並在內文說明；外部來源另記授權狀態
+  - url: https://example.org/original
+    title: 原文標題
+    accessed: 2026-12-12
+reviewed:            # 非布林；未審留空，不准填假日期
+  by: Muse           # Muse | 使用者 | AI 團隊交叉查核（寫明哪幾家）
+  at: 2026-12-12
+status: active       # active | draft | superseded | retired
+stale_after: 2027-06-12   # 只給快變事實（價格、版本、額度）；timeless 知識省略，不全填
+lang: zh-TW          # BCP 47：zh-TW 台灣華語 | nan-TW 台灣台語 | hak-TW 台灣客語 | en；Hanlo 是書寫策略，另在內文或 categories 註明
+created: 2026-12-12  # 自動產生，不手填
+updated: 2026-12-12  # 由腳本/git 更新，不手填
+---
+```
+
+規則：
+
+- 主張就近附來源連結；AI 回答列來源、開原文確認後才寫入（既有硬規則不變）。不用投票決定真相。
+- 矛盾不投票、不自動調和：頁內並列矛盾與各自來源，舊說法標 `status: superseded` 並連到新頁，不直接刪。
+- 快變事實只存「指標 + as-of 日期」，不寫成永恆事實。
+- `reviewed.at` 是「最後一次開原文確認」的日期，不是寫作日期；沒開過原文就留空。不加 confidence 欄位（無校準的數字是假精確）。
+- 檔名用穩定 slug、全庫唯一；標題放 frontmatter。POJ 聲調符號全庫統一 Unicode NFC；注意中文檔名、空白、全形與大小寫在跨 OS 的不一致。
+- 台語文頁面 `lang: nan-TW`（BCP 47），Hanlo 是書寫策略，在 categories 或內文註明，走 Eng→Taigi Hanlo（POJ）規則；台灣文化等一般筆記預設台灣正體字 `lang: zh-TW`，台語文頁面才用漢羅；分析討論頁用台灣正體字，兩種模式分開，不混寫。
+
+## Wikilinks 慣例
+
+- 格式 `[[穩定頁名]]`，頁名用台灣正體字或 Hanlo 正名；同義異名只留一個正名，其他寫成別名說明，不另開頁。
+- 每頁至少連 1 個相關頁；新頁寫入時順手在被連頁面補反向連結，或至少在 log.md 記下待補。
+- 改名 = 全 repo 更新連結 + 跑 lint 查斷鏈，同一 PR 完成，不分兩次。
+- 舊頁補連結分批做（見遷移計畫），不一次大改約 48 頁。
+- 注意：GitHub 網頁不渲染 wikilinks，會顯示 `[[...]]` 原文；這是已知代價，換取 Obsidian/gbrain/未來 DESKTOP 的圖譜材料。33 條 wikilinks 已於 2026-12-12 經 使用者 拍板寫入公開 repo（v1.5.0）。
+
+## log 分層（AI 團隊諮詢修訂：單檔 append-only 多代理必衝突）
+
+- `log.md`：只記重大決策（decision / supersede），低頻、人工寫。
+- `logs/YYYY-MM.md`：操作紀錄（ingest / lint），每月一檔，降低合併衝突面。
+- `CHANGELOG.md`：正式結構與版本變更。
+每筆一行起頭：`## [2026-12-12] ingest | 標題`。記來源、寫入哪幾頁、查核者、決定與理由。這是未來 CLI 團隊與 DESKTOP 的交接面。只追加不改舊筆；寫錯追加更正並連回原筆。
+
+## Ingest / Query / Lint 流程
+
+**Ingest**：來源先進 inbox 或 raw 摘錄 → 開原文查核 → 寫/更新 wiki 頁（frontmatter + wikilinks）→ 更新 index.md → log.md 記一筆 → 走 PR。批次寫入先預覽 diff、確認後才推；git commit 是回復點。不做無人把關的背景自動改寫。
+
+**Query**：先讀 index.md 找頁，再讀頁；回答附來源連結；查不到就說查不到，不用記憶補。查詢產生的好綜整，經查核後可晉升為 synthesis 頁（這是記憶進知識層的唯一閘門）。
+
+**Lint**（定期或大批寫入後跑）：斷鏈、孤兒頁、缺 sources、stale_after 已過期、frontmatter 格式、簡體字/Hanlo 語言檢查、公開 repo 誤入私人資訊（帳號、路徑、公司資料）。Lint 只出報告與修正 PR，不直接改 main。
+
+## 污染防護（寫死，不可協商）
+
+- Agent 記憶（Muse 記憶、未來 agentmemory 等）與知識庫物理分離；記憶只能經查核閘門晉升進知識層。自動 capture、自動改寫既有頁、自動調和矛盾一律不啟用。
+- 版權全文、私人材料、憑證、公司資料不進公開 repo；公開的是查核後的知識頁。
+- GPL/AGPL 專案只用不抄碼（nashsu、inkeep 等），不把其程式碼打包進自有 DESKTOP 或產品。
+- 語言污染防線：L2 寫入必經台灣正體字/Hanlo 規則檢查；摘要品質未確認的工具不自動寫 L2。
+
+## 遷移計畫（全部走 PR）
+
+1. PR 1（v1.5.0，本次）：加 `SCHEMA.md` + `purpose.md` + log 分層 + `LICENSE`（CC BY-SA 4.0），index.md 改真相層說法，12 份主筆記加 33 條 wikilinks。
+2. PR 2 起：舊頁分批補 frontmatter + wikilinks，每批 5–8 頁、一個主題；sources 補不齊的標 `sources: []` + 待查，不編造。順序建議：先 notes/second-brain/（方法論，之後所有頁的範本），再 ai-tools、ai-cli、cross-machine，guides 最後。
+3. 每批跑一次 lint 清單（人工版即可），結果記 log.md。
+4. wikilinks 累積到約 100 條或舊頁補完後，重新匯入 gbrain 驗圖譜，再決定語意搜尋。
