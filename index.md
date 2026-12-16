@@ -1,6 +1,6 @@
 # jay-second-brain 第二大腦總目錄
 
-> 版本：v2.4.0（2026-12-16 規則修正：categories 詞彙表、sources 格式、私人佇列交接、版本同步檢查）｜本頁是入口，先讀這頁與 `SCHEMA.md`，再點進各檔案。
+> 版本：v2.4.1（2026-12-16 規則修正：PR #7 台灣文化 24 篇 sources 物件格式與四類重標 merge、map_entries 詞彙表 v1 入 SCHEMA、決策紀錄文字清理；前版 v2.4.0 categories 詞彙表、sources 格式、私人佇列交接、版本同步檢查）｜本頁是入口，先讀這頁與 `SCHEMA.md`，再點進各檔案。
 > 本 repo 只含經公開前驗證的公開內容。內容授權 CC BY-SA 4.0（見 `LICENSE`）。
 
 ## 知識分類
