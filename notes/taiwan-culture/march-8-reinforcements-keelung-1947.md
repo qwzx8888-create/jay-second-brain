@@ -7,8 +7,9 @@ sources:
   - title: "原始貼文（三月八日援軍登陸基隆）"
     url: "https://facebook.com/100064367812350/posts/pfbid02sGbVMUy1ucLcNdSF51poD8Qj5E9mcrJJGXWDLfMV8vnwrPvV3S5oHUXUWjVizurDl/"
     accessed: 2026-12-16
+    type: article
 reviewed:
-  by: 交叉查核並核對原始來源
+  by: AI團隊四家交叉查核（Claude、ChatGPT、Gemini、Perplexity；Grok額度跳過）
   at: 2026-12-16
 status: active
 lang: zh-TW
@@ -24,6 +25,6 @@ updated: 2026-12-16
 
 ## 出處與回訪
 
-原始貼文見 sources，回訪入口保留。
+出處：個人／粉專／社團原始貼文，連結 https://facebook.com/100064367812350/posts/pfbid02sGbVMUy1ucLcNdSF51poD8Qj5E9mcrJJGXWDLfMV8vnwrPvV3S5oHUXUWjVizurDl/ ，回訪入口保留，後續盤點來源全部相關內容。
 
 相關：[[taiwan-history-overview]]
