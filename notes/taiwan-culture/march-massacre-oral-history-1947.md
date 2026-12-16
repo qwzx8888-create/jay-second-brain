@@ -8,6 +8,10 @@ sources:
     url: "https://facebook.com/100003918390219/posts/pfbid0FfYSohDrdw5nFdLjbSryEYErHAsubZrANmBM1UY1QWwATLYUd7mkmXnuk8934gSfl/"
     accessed: 2026-12-16
     type: article
+  - title: "台北二二八紀念館二二八事件大事紀要"
+    url: "http://228memorialmuseum.gov.taipei/cp.aspx?n=A672EB3DBE05B336"
+    accessed: 2026-12-16
+    type: archive
 reviewed:
   by: AI團隊四家交叉查核（Claude、ChatGPT、Gemini、Perplexity；Grok額度跳過）
   at: 2026-12-16
@@ -27,4 +31,4 @@ updated: 2026-12-16
 
 出處：個人／粉專／社團原始貼文，連結 https://facebook.com/100003918390219/posts/pfbid0FfYSohDrdw5nFdLjbSryEYErHAsubZrANmBM1UY1QWwATLYUd7mkmXnuk8934gSfl/ ，回訪入口保留，後續盤點來源全部相關內容。
 
-相關：[[taiwan-history-overview]]
+相關：[[taiwan-history-overview]] [[march-8-reinforcements-keelung-1947]]

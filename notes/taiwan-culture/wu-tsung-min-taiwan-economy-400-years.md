@@ -8,6 +8,10 @@ sources:
     url: "https://facebook.com/1362832201/posts/pfbid02TX8Q3EVeNw5CLxqjZAuGukDMNCS3enHdiu6fvAtnqU5EvDQwETXy6uUhnwmr1T5kl/"
     accessed: 2026-12-16
     type: article
+  - title: "台灣經濟四百年書目（國家圖書館ISBN）"
+    url: "https://isbn.ncl.edu.tw/NEW_ISBNNet/main_DisplayRecord_Popup.php?&Pact=view&Pkey=1111230*0014&KeepThis=true&TB_iframe=true&width=780&height=400"
+    accessed: 2026-12-16
+    type: book
 reviewed:
   by: AI團隊四家交叉查核（Claude、ChatGPT、Gemini、Perplexity；Grok額度跳過）
   at: 2026-12-16
@@ -27,4 +31,4 @@ updated: 2026-12-16
 
 出處：個人／粉專／社團原始貼文，連結 https://facebook.com/1362832201/posts/pfbid02TX8Q3EVeNw5CLxqjZAuGukDMNCS3enHdiu6fvAtnqU5EvDQwETXy6uUhnwmr1T5kl/ ，回訪入口保留，後續盤點來源全部相關內容。
 
-相關：[[taiwan-history-overview]]
+相關：[[taiwan-history-overview]] [[wu-tsung-min-youtube-course]]

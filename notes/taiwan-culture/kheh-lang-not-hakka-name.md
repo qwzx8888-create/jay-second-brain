@@ -8,6 +8,10 @@ sources:
     url: "https://facebook.com/100006780498774/posts/pfbid07dDSo4s6fJ6UK8rN7HQWWynRmaaNonWMqxeNstza1iA5Re6DHqHxiWBkmV5waJ4Ll/"
     accessed: 2026-12-16
     type: article
+  - title: "教育部客語辭典：土牛溝"
+    url: "https://hakkadict.moe.edu.tw/static/resource/建築/113_025_土牛溝.pdf"
+    accessed: 2026-12-16
+    type: archive
 reviewed:
   by: AI團隊五家交叉查核（Claude、ChatGPT、Gemini、Grok、Perplexity）
   at: 2026-12-16
@@ -27,4 +31,4 @@ updated: 2026-12-16
 
 出處：個人／粉專／社團原始貼文，連結 https://facebook.com/100006780498774/posts/pfbid07dDSo4s6fJ6UK8rN7HQWWynRmaaNonWMqxeNstza1iA5Re6DHqHxiWBkmV5waJ4Ll/ ，回訪入口保留，後續盤點來源全部相關內容。
 
-相關：[[taiwan-history-overview]]
+相關：[[taiwan-history-overview]] [[taiwan-old-place-names-map]]

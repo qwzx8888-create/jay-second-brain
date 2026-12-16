@@ -27,4 +27,4 @@ updated: 2026-12-16
 
 出處：個人／粉專／社團原始貼文，連結 https://facebook.com/100064541957853/posts/pfbid02SYLeR5fwUBRXzXd6BAnTSwu4VMAyq3iw3KzZY8ovqVQDRmEhdFeQVLjdgTqL5GLnl/ ，回訪入口保留，後續盤點來源全部相關內容。
 
-相關：[[taiwan-history-overview]]
+相關：[[taiwan-history-overview]] [[kheh-lang-not-hakka-name]]

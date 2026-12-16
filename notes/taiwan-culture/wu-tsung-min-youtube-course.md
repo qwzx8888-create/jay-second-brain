@@ -8,6 +8,10 @@ sources:
     url: "https://www.youtube.com/channel/UCi1UsMM5fJB7NxO3ieu5c2A"
     accessed: 2026-12-16
     type: video
+  - title: "吳聰敏台大個人頁台灣經濟400年"
+    url: "https://homepage.ntu.edu.tw/~ntut019/ltes/ltes.html"
+    accessed: 2026-12-16
+    type: article
 reviewed:
   by: AI團隊四家交叉查核（Claude、ChatGPT、Gemini、Perplexity；Grok額度跳過）
   at: 2026-12-16
@@ -27,4 +31,4 @@ updated: 2026-12-16
 
 出處：個人／粉專／社團原始貼文，連結 https://www.youtube.com/channel/UCi1UsMM5fJB7NxO3ieu5c2A ，回訪入口保留，後續盤點來源全部相關內容。
 
-相關：[[taiwan-history-overview]]
+相關：[[taiwan-history-overview]] [[wu-tsung-min-taiwan-economy-400-years]]

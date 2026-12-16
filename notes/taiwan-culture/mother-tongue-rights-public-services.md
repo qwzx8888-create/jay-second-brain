@@ -8,6 +8,10 @@ sources:
     url: "https://facebook.com/groups/tuiginakongtaigu/permalink/5807418879378986/"
     accessed: 2026-12-16
     type: article
+  - title: "國家語言發展法第11條（全國法規資料庫）"
+    url: "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170143&flno=11"
+    accessed: 2026-12-16
+    type: archive
 reviewed:
   by: AI團隊四家交叉查核（Claude、ChatGPT、Gemini、Perplexity；Grok額度跳過）
   at: 2026-12-16
@@ -27,4 +31,4 @@ updated: 2026-12-16
 
 出處：個人／粉專／社團原始貼文，連結 https://facebook.com/groups/tuiginakongtaigu/permalink/5807418879378986/ ，回訪入口保留，後續盤點來源全部相關內容。
 
-相關：[[taiwan-history-overview]]
+相關：[[taiwan-history-overview]] [[mandarin-traditional-chinese-language-policy]]
