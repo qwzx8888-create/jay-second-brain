@@ -7,8 +7,9 @@ sources:
   - title: "成大台文中心「228二二八民俗活動」頁面"
     url: "https://ctlt.twl.ncku.edu.tw/taiwan/228/"
     accessed: 2026-12-16
+    type: article
 reviewed:
-  by: 交叉查核並核對原始來源
+  by: 五家交叉查核（Claude、ChatGPT、Gemini、Grok、Perplexity；先兩家後補三家）並核對原始來源
   at: 2026-12-16
 status: active
 lang: zh-TW
@@ -23,4 +24,8 @@ updated: 2026-12-16
 - 台南二二八公園唸歌詩食魷魚糜，羅馬字協會台文筆會等。
 - 李瑞漢1947-03-10被捕家屬魷魚粥紀念；林茂生3/11教師節王育霖3/14詩人節倡議。
 
-相關：[[chou-wan-yao-228-eve]]、[[taiwan-history-overview]]
+## 出處與回訪
+
+機構頁面：成功大學台灣語文測驗中心「228二二八民俗活動」頁面，連結見 sources；系列活動總入口，疑似回訪入口，後續回訪盤點歷年手冊與報導。
+
+相關：[[chou-wan-yao-228-eve]]、[[taiwan-democracy-songs]]、[[taiwan-history-overview]]

@@ -7,8 +7,13 @@ sources:
   - title: "黑熊學院「呼叫黑熊勇士」粉專貼文（2022-12-22）"
     url: "https://facebook.com/100075864113287/posts/pfbid02FEyAmdsJUrGhYAVGY9V8y1ffgzZytSL23KWFEKhqz2EMM3ixkWXmuqbkj6ujidyHl/"
     accessed: 2026-12-16
+    type: article
+  - title: "中央社「黑熊學院基礎營 學員：具防衛意識對前線最大幫助」（2022-09-18）"
+    url: "https://www.cna.com.tw/news/aipl/202209180179.aspx"
+    accessed: 2026-12-16
+    type: article
 reviewed:
-  by: 交叉查核並核對原始來源
+  by: 五家交叉查核（Claude、ChatGPT、Gemini、Grok、Perplexity）並核對原始來源
   at: 2026-12-16
 status: active
 lang: zh-TW
@@ -23,5 +28,9 @@ updated: 2026-12-16
 - 2021籌備、2022公開運作，沈伯洋何澄輝，民間民防教育巡迴授課。
 - 四大揹裝原則與消防署/ready.gov方向一致，官方無同一表述。
 - 2022俄烏後課程出版增加；志願兵與組織直接互動證據不足。
+
+## 出處與回訪
+
+粉專「黑熊學院」貼文（2022-12-22），連結見 sources；粉專系列，疑似回訪入口，後續回訪盤點該粉專全部相關貼文。
 
 相關：[[taiwan-history-overview]]
