@@ -1,6 +1,6 @@
 # jay-second-brain 第二大腦總目錄
 
-> 版本：v2.5.0（2026-12-16 台灣文化批次 3 九篇入 index 第 38–46 項，PR #9 merge；前版 v2.4.1 map_entries 詞彙表 v1 與 24 篇修正）｜本頁是入口，先讀這頁與 `SCHEMA.md`，再點進各檔案。
+> 版本：v2.6.0（2026-12-16 台灣文化批次 4 十篇入 index 第 47–56 項，PR #10 merge；前版 v2.5.0 批次 3 九篇）｜本頁是入口，先讀這頁與 `SCHEMA.md`，再點進各檔案。
 > 本 repo 只含經公開前驗證的公開內容。內容授權 CC BY-SA 4.0（見 `LICENSE`）。
 
 ## 知識分類
@@ -67,6 +67,16 @@
 | 44 | 228 民俗紀念：魷魚糜、教師節與詩人節倡議 | `notes/taiwan-culture/228-folk-commemoration.md` | 公開版 |
 | 45 | 楊逵〈二二七慘案真因〉與自由路上藝術節 | `notes/taiwan-culture/yang-kuei-227.md` | 公開版 |
 | 46 | 台灣民主歌曲歌單與語言政治 | `notes/taiwan-culture/taiwan-democracy-songs.md` | 公開版 |
+| 47 | 普通話與繁體中文的語言政策 | `notes/taiwan-culture/mandarin-traditional-chinese-language-policy.md` | 公開版 |
+| 48 | 三月八日援軍登陸基隆 | `notes/taiwan-culture/march-8-reinforcements-keelung-1947.md` | 公開版 |
+| 49 | 母語權利與公共服務 | `notes/taiwan-culture/mother-tongue-rights-public-services.md` | 公開版 |
+| 50 | 台灣棒球與原住民球員 | `notes/taiwan-culture/taiwan-baseball-indigenous-players.md` | 公開版 |
+| 51 | 吳聰敏台灣經濟四百年 | `notes/taiwan-culture/wu-tsung-min-taiwan-economy-400-years.md` | 公開版 |
+| 52 | 臺灣古地名地圖 | `notes/taiwan-culture/taiwan-old-place-names-map.md` | 公開版 |
+| 53 | 三月大屠殺口述彙編 | `notes/taiwan-culture/march-massacre-oral-history-1947.md` | 公開版 |
+| 54 | 吳聰敏課程影音頻道 | `notes/taiwan-culture/wu-tsung-min-youtube-course.md` | 公開版 |
+| 55 | 國籍命令與平埔身分 | `notes/taiwan-culture/nationality-order-pingpu-status.md` | 公開版 |
+| 56 | 客人不是客家人 | `notes/taiwan-culture/kheh-lang-not-hakka-name.md` | 公開版 |
 
 入口與規範檔：`README.md`（repo 說明）、`SCHEMA.md`（frontmatter 與寫入規範）、`CHANGELOG.md`（版本紀錄）、`LICENSE`（CC BY-SA 4.0）。
 
