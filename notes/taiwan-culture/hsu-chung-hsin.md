@@ -4,14 +4,17 @@ type: entity
 aliases: []
 categories: [taiwan-history]
 sources:
-  - https://facebook.com/hsuchunghsin
+  - title: "許忠信 Facebook 個人頁"
+    url: https://facebook.com/hsuchunghsin
+    accessed: 2026-12-15
+    type: other
 reviewed:
   by: 交叉查核並核對原始來源
   at: 2026-12-15
 status: active
 lang: zh-TW
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 # 許忠信
@@ -26,10 +29,8 @@ updated: 2026-12-15
 - 台灣地位論述以國際法為核心；地方史書寫以鄉志、廟宇沿革、碑文、主神分析切入，屬在地考證型作者。
 - 粉專本人親自經營無平台認證佐證；回訪／授權走服務處、立法院、成大公開管道，揭露政治身分。
 
-## 出處
+## 出處與回訪
 成大法律系教師頁；台灣新世紀文教基金會履歷表；立法院委員資料；許忠信粉專實查（2026-12-15）；國家圖書館書目（查核引）。
 
 ## 相關
 - [[台灣歷史總覽]]
-
-相關：[[taiwan-history-overview]]

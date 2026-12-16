@@ -2,23 +2,47 @@
 title: 蔡阿信
 type: entity
 aliases: []
-categories: [taiwan-history]
+categories: [taiwan-history, taiwan-culture, taiwan-literature]
 sources:
-  - https://archives.ith.sinica.edu.tw/collections_con2_en.php?no=130
-  - https://cirn.k12ea.gov.tw/web1228/List.aspx?fid=12727&pid=12670
-  - https://www.taipeitimes.com/News/feat/archives/2016/06/05/2003647903
-  - https://www.taipeitimes.com/News/feat/archives/2005/06/12/2003259056
-  - https://www.twist.org.tw/en/post/twist-newsletter-issue-no-189-is-out
-  - https://ads.org.tw/jds/20250113/8906c935a56e4991b2dd13b84844629a/8906c935a56e4991b2dd13b84844629a.pdf
-  - https://zh.wikipedia.org/wiki/%E8%94%A1%E9%98%BF%E4%BF%A1
-  - https://en.wikipedia.org/wiki/Tsai_Ah-hsin
+  - title: "中央研究院臺灣史研究所檔案（林獻堂日記參訪清信醫院，1899–1990）"
+    url: https://archives.ith.sinica.edu.tw/collections_con2_en.php?no=130
+    accessed: 2026-12-14
+    type: archive
+  - title: "教育部 CIRN〈巾幗不讓鬚眉的仁心女醫──蔡阿信〉"
+    url: https://cirn.k12ea.gov.tw/web1228/List.aspx?fid=12727&pid=12670
+    accessed: 2026-12-14
+    type: article
+  - title: "Taipei Times: A lifelong desire to learn (2016)"
+    url: https://www.taipeitimes.com/News/feat/archives/2016/06/05/2003647903
+    accessed: 2026-12-14
+    type: article
+  - title: "Taipei Times: Tracking a turbulent life (2005)"
+    url: https://www.taipeitimes.com/News/feat/archives/2005/06/12/2003259056
+    accessed: 2026-12-14
+    type: article
+  - title: "台灣女科技人學會 TWiST Newsletter No. 189"
+    url: https://www.twist.org.tw/en/post/twist-newsletter-issue-no-189-is-out
+    accessed: 2026-12-14
+    type: article
+  - title: "Journal of Dental Sciences 20 (2025) 695–697 論文 PDF"
+    url: https://ads.org.tw/jds/20250113/8906c935a56e4991b2dd13b84844629a/8906c935a56e4991b2dd13b84844629a.pdf
+    accessed: 2026-12-14
+    type: article
+  - title: "中文維基百科〈蔡阿信〉"
+    url: https://zh.wikipedia.org/wiki/%E8%94%A1%E9%98%BF%E4%BF%A1
+    accessed: 2026-12-14
+    type: other
+  - title: "Wikipedia: Tsai Ah-hsin"
+    url: https://en.wikipedia.org/wiki/Tsai_Ah-hsin
+    accessed: 2026-12-14
+    type: other
 reviewed:
   by: 交叉查核並核對原始來源
   at: 2026-12-14
 status: active
 lang: zh-TW
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 # 蔡阿信
@@ -71,7 +95,7 @@ updated: 2026-12-15
 6. 文化協會實際活動紀錄；理事身分未證實。
 7. 國圖《臺灣歷史人物小傳》p.709、朱真一 2016 會刊文 pp.79-84 全文未取得，相關主張未核。
 
-## 四、來源清單（本次實際查證）
+## 出處與回訪
 
 1. 中央研究院臺灣史研究所檔案（林獻堂日記參訪清信醫院，1899–1990）：https://archives.ith.sinica.edu.tw/collections_con2_en.php?no=130
 2. 教育部 CIRN〈巾幗不讓鬚眉的仁心女醫──蔡阿信〉：https://cirn.k12ea.gov.tw/web1228/List.aspx?fid=12727&pid=12670
@@ -85,5 +109,3 @@ updated: 2026-12-15
 
 ## 相關
 - [[台灣歷史總覽]]
-
-相關：[[taiwan-history-overview]]

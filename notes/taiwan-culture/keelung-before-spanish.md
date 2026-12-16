@@ -2,16 +2,19 @@
 title: 大雞籠：西班牙人來到之前的雞籠
 type: synthesis
 aliases: []
-categories: [taiwan-history]
+categories: [taiwan-history, taiwan-culture]
 sources:
-  - https://www.youtube.com/watch?v=oeP5-ujIE2k
+  - title: "大雞籠：西班牙人來到之前的雞籠——漢人和日本人（YouTube 影片）"
+    url: https://www.youtube.com/watch?v=oeP5-ujIE2k
+    accessed: 2026-12-15
+    type: video
 reviewed:
   by: 交叉查核並核對原始來源
   at: 2026-12-15
 status: active
 lang: zh-TW
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 # 大雞籠：西班牙人來到之前的雞籠
@@ -29,7 +32,7 @@ updated: 2026-12-15
 7. **Boxer Codex**：《馬尼拉手稿》約 1590 年代初（內文最晚事件 1590–1591，學界亦有約 1595 之說，Lilly Library 兩種標法並存），雞籠巴賽人圖像為最早圖像證據之一；馬尼拉經華商（sangleyes）與傳教士得知雞籠貿易。圖像有二手資訊與藝術加工限制。
 8. **地名**：「雞籠」源巴賽語地名音譯（西班牙文 Quilam／Kelang）；「大雞籠嶼」指和平島，雞籠指涉由島／港擴至北台，清代為基隆地區。
 
-## 主要出處
+## 出處與回訪
 - Borao, *The Spanish Experience in Taiwan 1626-1642*；李毓中譯《西班牙人在艾爾摩沙》
 - 翁佳音《大臺北古地圖考釋》；方豪《臺灣早期史綱》；曹永和《臺灣早期歷史研究》
 - 黃蘭翔〈西班牙時期臺灣的貿易與聚落〉
@@ -47,5 +50,3 @@ updated: 2026-12-15
 
 ## 相關
 - [[台灣歷史總覽]]
-
-相關：[[taiwan-history-overview]]

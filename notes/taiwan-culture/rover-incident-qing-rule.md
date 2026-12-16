@@ -2,17 +2,23 @@
 title: 認識「羅妹號」，看懂「斯卡羅」01：清國統治範圍與劃界封山
 type: synthesis
 aliases: []
-categories: [taiwan-history]
+categories: [taiwan-history, taiwan-culture]
 sources:
-  - https://gis.rchss.sinica.edu.tw/mapdap/archives/2874/
-  - https://facebook.com/100002163778081/posts/pfbid0Pk473931Lvp5xFgrrdRhut6AbKTRkG22ssrAFyhMRH1W4NW2pqEU7ucxkGBDzEzZl/
+  - title: "中研院地圖與遙測影像數位典藏：《皇輿全覽圖》臺灣部分測繪"
+    url: https://gis.rchss.sinica.edu.tw/mapdap/archives/2874/
+    accessed: 2026-12-15
+    type: archive
+  - title: "認識「羅妹號」，看懂「斯卡羅」01——清國統治範圍與劃界封山（李天豪 Facebook 系列文）"
+    url: https://facebook.com/100002163778081/posts/pfbid0Pk473931Lvp5xFgrrdRhut6AbKTRkG22ssrAFyhMRH1W4NW2pqEU7ucxkGBDzEzZl/
+    accessed: 2026-12-15
+    type: article
 reviewed:
   by: AI 團隊交叉查核（四家（Gemini 額度跳過），矛盾進原文查證）
   at: 2026-12-15
 status: active
 lang: zh-TW
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 # 認識「羅妹號」，看懂「斯卡羅」01：清國統治範圍與劃界封山
@@ -33,9 +39,8 @@ updated: 2026-12-15
 6. **留言主張分級**：1905 年人口普查屬實；「抗爭至 1932」「日本統治全臺僅 13 年」為修辭或誤（霧社 1930）；沈葆楨 1874 開山撫番、劉銘傳任期約五年屬實；清代「台灣」多指西部；清國／清朝用語屬史觀選擇，本文用「清國」並註明。
 7. **家族口述留言**（武官之女避居知本）標親身經歷類，不作史實逕引。
 
-## 出處
+## 出處與回訪
 
 ## 相關
 - [[台灣歷史總覽]]
-
-相關：[[taiwan-history-overview]]
+- [[卓杞篤與李仙得三次會面（南岬之盟）]]

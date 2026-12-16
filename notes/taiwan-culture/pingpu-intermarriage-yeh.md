@@ -1,12 +1,20 @@
 ---
 title: 平埔原住民與漢人通婚研究
+type: synthesis
+aliases: []
+categories: [taiwan-history, taiwan-culture]
+sources:
+  - title: "平埔原住民與漢人通婚有多普遍——葉高華《新史學》論文與族群認定論述（Facebook 貼文）"
+    url: https://facebook.com/1315217275/posts/pfbid0soHUptax3uLzgiqCmVTVCDg83R1GtZdeDwMUdb4GYj9t1RV2EgUQbsKv8oFYwaNKl/
+    accessed: 2026-12-15
+    type: article
+reviewed:
+  by: AI 團隊交叉查核（Claude、ChatGPT、Grok、Perplexity 四家，Gemini 跳過，矛盾進原文查證）
+  at: 2026-12-15
 status: active
 lang: zh-TW
 created: 2026-12-15
-updated: 2026-12-15
-categories: [taiwan-history, taiwan-culture]
-sources:
-  - https://facebook.com/1315217275/posts/pfbid0soHUptax3uLzgiqCmVTVCDg83R1GtZdeDwMUdb4GYj9t1RV2EgUQbsKv8oFYwaNKl/
+updated: 2026-12-16
 ---
 
 # 平埔原住民與漢人通婚研究
@@ -15,4 +23,8 @@ sources:
 - 多數台灣人平埔後裔無學界共識；熟標籤約19萬佔4%。
 - 111年憲判字第17號 2022-10-28 平埔身分。
 
-相關：[[taiwan-history-overview]]
+## 出處與回訪
+- [平埔原住民與漢人通婚有多普遍——葉高華《新史學》論文與族群認定論述（Facebook 貼文）](https://facebook.com/1315217275/posts/pfbid0soHUptax3uLzgiqCmVTVCDg83R1GtZdeDwMUdb4GYj9t1RV2EgUQbsKv8oFYwaNKl/)
+
+## 相關
+- [[台灣歷史總覽]]

@@ -1,12 +1,20 @@
 ---
 title: 失落的台灣歷史百大題材清單
+type: source
+aliases: []
+categories: [taiwan-history, taiwan-culture, taiwan-literature]
+sources:
+  - title: "失落的台灣歷史百大（實列 200 項）英雄史詩與南島奇幻題材清單（Facebook 貼文）"
+    url: https://facebook.com/100063748490386/posts/pfbid02hai8FzVfHXVv7B1J4ou3RQjQVmj6eZddKngqPDFwZLrPyQ9Xrwv5VCCobwu1HLrsl/
+    accessed: 2026-12-15
+    type: article
+reviewed:
+  by: AI 團隊交叉查核（Claude、ChatGPT、Gemini、Grok、Perplexity 五家，矛盾進原文查證）
+  at: 2026-12-15
 status: active
 lang: zh-TW
 created: 2026-12-15
-updated: 2026-12-15
-categories: [taiwan-history, taiwan-culture]
-sources:
-  - https://facebook.com/100063748490386/posts/pfbid02hai8FzVfHXVv7B1J4ou3RQjQVmj6eZddKngqPDFwZLrPyQ9Xrwv5VCCobwu1HLrsl/
+updated: 2026-12-16
 ---
 
 # 失落的台灣歷史百大題材清單
@@ -17,4 +25,9 @@ sources:
 - 留言：北港文化工作室提醒文獻證據優先，版主回稱幾乎都有文獻；閱讀管道版主指向海神三部曲粉專推薦書單。
 - 入圖 needs_split：全時期索引拆時期×地域×證據等級，代表條目逐件入佇列。產品適配跨界題材索引，先查證後產品。
 
-相關：[[taiwan-history-overview]]
+## 出處與回訪
+- [失落的台灣歷史百大（實列 200 項）英雄史詩與南島奇幻題材清單（Facebook 貼文）](https://facebook.com/100063748490386/posts/pfbid02hai8FzVfHXVv7B1J4ou3RQjQVmj6eZddKngqPDFwZLrPyQ9Xrwv5VCCobwu1HLrsl/)
+
+## 相關
+- [[台灣歷史總覽]]
+- [[社邦時代／福爾摩沙十一郡省]]
