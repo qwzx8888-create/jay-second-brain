@@ -1,0 +1,183 @@
+#!/usr/bin/env python3
+"""jay-second-brain CI checks (phase 1, updated 2026-12-16 for SCHEMA v2.4.1).
+
+Hard fail: unparseable frontmatter, broken relative Markdown links,
+generic secret-shaped strings, values outside the SCHEMA controlled
+vocabularies (categories/status/lang/type, map period_ids), and
+index/CHANGELOG version mismatch.
+Warn only: backfill backlog (missing fields, legacy plain-URL sources,
+sources objects missing fields, placeholder links, broken wikilinks,
+expired stale_after) -- known P1/P2 tracked by the hourly lint and the
+daily backfill batch, so phase 1 must not block PRs on them. Promote to
+hard fail once the backlog is cleared.
+No private patterns are listed here: this file is public. Private-pattern
+checks stay in the local pre-publication gate.
+Vocabulary lists mirror SCHEMA.md; update both in the same PR.
+"""
+import datetime, re, sys
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+EXEMPT = {"README.md", "CHANGELOG.md", "index.md", "SCHEMA.md"}
+SECRET = re.compile(r"(ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|sk-[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY-----)")
+LINK = re.compile(r"\[[^\]]*\]\(([^)\s]+)\)")
+WIKILINK = re.compile(r"\[\[([^\]|#]+)(?:\|[^\]]*)?\]\]")
+CATEGORIES = {"taiwan-history", "taiwan-culture", "taiwan-literature", "taiwan-art",
+              "taigi", "taigi-production", "ai-tools", "ai-tech", "ai-cli", "mcp",
+              "skills", "github", "guide", "method", "fcc", "herdr",
+              "desktop-commander", "cross-machine", "tailscale", "second-brain",
+              "geopolitics"}
+STATUS = {"active", "draft", "superseded", "retired"}
+LANG = {"zh-TW", "nan-TW", "hak-TW", "en"}
+TYPE = {"entity", "concept", "source", "synthesis", "comparison", "query", "method", "guide"}
+PERIOD_IDS = {"prehistoric", "paleolithic", "neolithic", "metal-age", "protohistoric",
+              "dutch-spanish", "ming-zheng", "qing", "japanese-era", "postwar-roc"}
+SOURCE_TYPES = {"article", "book", "archive", "video", "audio", "dataset", "other"}
+SOURCE_FIELDS = ("title", "url", "accessed", "type")
+errors, warnings = [], []
+
+md_files = [p for p in sorted(ROOT.rglob("*.md")) if ".git" not in p.parts]
+titles, stems = set(), set()
+for md in md_files:
+    stems.add(md.stem)
+    stems.add(str(md.relative_to(ROOT))[:-3])
+    m = re.search(r"^title:\s*(.+)$", md.read_text(encoding="utf-8", errors="replace"), re.M)
+    if m:
+        titles.add(m.group(1).strip().strip('"').strip("'"))
+
+# Version consistency: index version must equal latest CHANGELOG version.
+idx = (ROOT / "index.md").read_text(encoding="utf-8", errors="replace")
+chg = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8", errors="replace")
+iv = re.search(r"版本：(v[\d.]+)", idx)
+cv = re.search(r"^## (v[\d.]+)", chg, re.M)
+if iv and cv and iv.group(1) != cv.group(1):
+    errors.append(f"version mismatch: index {iv.group(1)} != CHANGELOG {cv.group(1)}")
+
+today = datetime.date.today()
+for md in md_files:
+    rel = md.relative_to(ROOT)
+    text = md.read_text(encoding="utf-8", errors="replace")
+    if SECRET.search(text):
+        errors.append(f"{rel}: secret-shaped string found")
+    placeholder_links = 0
+    for target in LINK.findall(text):
+        if target.startswith(("http://", "https://", "mailto:", "#")):
+            continue
+        path = target.split("#")[0]
+        if path and not (md.parent / path).exists():
+            if path.endswith(".md") or "/" in path:
+                errors.append(f"{rel}: broken relative link -> {target}")
+            else:  # placeholder text left by redaction, not a real path
+                placeholder_links += 1
+    if placeholder_links:
+        warnings.append(f"{rel}: {placeholder_links} placeholder link(s) left by redaction")
+    broken_wikilinks = []
+    for target in WIKILINK.findall(text):
+        t = target.strip()
+        if t and t not in titles and t not in stems and t != "...":
+            broken_wikilinks.append(t)
+    if broken_wikilinks:
+        shown = ", ".join(f"[[{t}]]" for t in broken_wikilinks[:5])
+        suffix = "" if len(broken_wikilinks) <= 5 else f" (+{len(broken_wikilinks) - 5} more)"
+        warnings.append(f"{rel}: wikilink target(s) not found -> {shown}{suffix}")
+    if md.name in EXEMPT:
+        continue
+    if not text.startswith("---\n"):
+        warnings.append(f"{rel}: no frontmatter")
+        continue
+    end = text.find("\n---", 4)
+    if end == -1:
+        errors.append(f"{rel}: frontmatter not closed")
+        continue
+    fm = text[4:end]
+    for field in ("title:", "status:", "lang:", "sources:"):
+        if not re.search(rf"^{field}", fm, re.M):
+            warnings.append(f"{rel}: frontmatter missing {field[:-1]}")
+    def scalar(field):
+        m = re.search(rf"^{field}:\s*([^\s#]+)", fm, re.M)
+        return m.group(1) if m else None
+    for field, vocab in (("status", STATUS), ("lang", LANG), ("type", TYPE)):
+        v = scalar(field)
+        if v and v not in vocab:
+            errors.append(f"{rel}: {field} '{v}' not in SCHEMA vocabulary")
+    def list_values(field):
+        """Read an inline [a, b] list or a YAML block list for one field."""
+        m = re.search(rf"^{field}:\s*\[([^\]]*)\]", fm, re.M)
+        if m:
+            return [x.strip().strip('"').strip("'")
+                    for x in m.group(1).split(",") if x.strip()]
+        m = re.search(rf"^{field}:\s*$", fm, re.M)
+        if not m:
+            return []
+        values = []
+        for line in fm[m.end():].splitlines():
+            if re.match(r"^[A-Za-z_][\w-]*:", line):
+                break
+            item = re.match(r"^\s*-\s+([^\s#]+)", line)
+            if item:
+                values.append(item.group(1).strip('"').strip("'"))
+        return values
+
+    for c in list_values("categories"):
+        if c not in CATEGORIES:
+            errors.append(f"{rel}: category '{c}' not in SCHEMA vocabulary")
+    for p in list_values("period_ids"):
+        if p not in PERIOD_IDS:
+            errors.append(f"{rel}: period_id '{p}' not in SCHEMA map vocabulary v1")
+
+    # Sources are backlog warnings, aggregated per file. Parse every list
+    # item regardless of which key comes first; the earlier title-first
+    # pattern missed url-first objects and never checked for a missing
+    # title, so it understated the known backfill backlog.
+    src = re.search(r"^sources:[ \t]*(.*)$", fm, re.M)
+    if src and src.group(1).strip() not in ("[]", ""):
+        warnings.append(f"{rel}: sources is not a list of objects")
+    elif src and src.group(1).strip() == "":
+        block_lines = []
+        for line in fm[src.end():].splitlines():
+            if re.match(r"^[A-Za-z_][\w-]*:", line):
+                break
+            block_lines.append(line)
+        items, current = [], None
+        for line in block_lines:
+            if re.match(r"^\s*-\s+", line):
+                current = [line]
+                items.append(current)
+            elif current is not None:
+                current.append(line)
+        plain_urls = 0
+        missing = Counter()
+        for item_lines in items:
+            item = "\n".join(item_lines)
+            if re.match(r"^\s*-\s+https?://", item):
+                plain_urls += 1
+                continue
+            fields = dict(re.findall(
+                r"^\s*-?\s*(title|url|accessed|type):\s*(.*?)\s*$",
+                item, re.M))
+            for field in SOURCE_FIELDS:
+                if not fields.get(field):
+                    missing[field] += 1
+            source_type = fields.get("type", "").strip('"').strip("'")
+            if source_type and source_type not in SOURCE_TYPES:
+                errors.append(
+                    f"{rel}: source type '{source_type}' not in SCHEMA vocabulary")
+        if plain_urls:
+            warnings.append(
+                f"{rel}: {plain_urls} source(s) still plain-URL format "
+                "(backfill to objects)")
+        if missing:
+            detail = ", ".join(f"{field} x{missing[field]}"
+                               for field in SOURCE_FIELDS if missing[field])
+            warnings.append(f"{rel}: sources missing field(s): {detail}")
+    m = re.search(r"^stale_after:\s*(\d{4}-\d{2}-\d{2})", fm, re.M)
+    if m and datetime.date.fromisoformat(m.group(1)) < today:
+        warnings.append(f"{rel}: stale_after {m.group(1)} expired")
+
+for w in warnings:
+    print(f"::warning::{w}")
+for e in errors:
+    print(f"::error::{e}")
+print(f"checked: {len(warnings)} warnings, {len(errors)} errors")
+sys.exit(1 if errors else 0)
