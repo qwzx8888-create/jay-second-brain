@@ -16,6 +16,7 @@
 - `notes/ai-cli/`：免費 AI-CLI 團隊方法
 - `notes/ai-tools/`：AI 工具解析
 - `notes/cross-machine/`：跨機整合方法
+- `notes/taiwan-culture/`：台灣歷史文化筆記（categories 分 history／culture／literature／art 四類，兼具多列）
 - `CHANGELOG.md`：版本紀錄
 
 分類用兩層：第一層是 PARA，第二層是主題，不要超過兩層。
@@ -24,7 +25,9 @@
 
 - 每筆知識都要有來源連結，開啟原文確認後才寫入，不只靠 AI 投票；矛盾並列登記，不自動調和。
 - 私人材料、朋友限定或第三人私人內容、未經同意的照片、公司資料、憑證金鑰，一律不進公開 repo。
-- 公開前先做公開前驗證：隱私 scrub、宣稱降級、來源核對；未確認可公開者不寫入。
+- 推公開必經 publish_gate 兩關：第一關自驗（隱私 scrub、宣稱降級、來源核對），第二關獨立顧問複查，維護者核准後才公開；未確認可公開者不寫入。
+- fork 貢獻先 sync 上游（Update branch，不 Discard 本地提交）再開 PR，避免用舊版規則寫作。
+- 公開 `index.md` 由上游維護；貢獻者提供新增／修改清單與連結，index 版本異動的同一 PR 必須同步 `CHANGELOG.md`。
 - 內容用 Pull Request 送回，PR 說明寫清楚新增或修改哪些頁、來源是什麼；不要直接推 main。
 - 鏡像（如 Notion、NotebookLM）只從本 repo 單向同步，不反向回寫。
 

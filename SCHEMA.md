@@ -1,12 +1,12 @@
 # 第二大腦 SCHEMA
 
-- 生效：2026-12-12（v1.5.0）
+- 生效：2026-12-12（v1.5.0）；2026-12-16 修訂（v2.4.0）：categories 詞彙表、sources 物件格式與留言遮名、私人佇列交接、版本一致性檢查
 - 依據：第二大腦長久架構研究（2026-12-12）與 AI 團隊諮詢（Claude、ChatGPT 獨立回答，Gemini 審查）；使用者 於 2026-12-12 拍板：不搬資料夾、加 aliases、舊頁現在分批補、內容授權 CC BY-SA 4.0、33 條 wikilinks 寫入。
 - 適用對象：Muse、AI 網頁團隊、未來的 CLI 團隊與 DESKTOP APP。任何 agent 寫入第二大腦前先讀本檔與 index.md。
 
 ## 設計原則
 
-1. **不搬家、不改資料夾**：現有 `guides/`、`notes/`、`inbox/`、`archives/` 兩層 PARA 結構保留。架構升級只加三樣：每頁 frontmatter、wikilinks、`log.md`。不可逆的是格式與連結，不是資料夾名稱；搬資料夾只會斷引用、製造無謂 diff。
+1. **不搬家、不改資料夾**：現有 `guides/`、`notes/` 兩層 PARA 結構保留；來源交接走私人佇列，不在公開 repo 建 inbox。架構升級只加三樣：每頁 frontmatter、wikilinks、`log.md`。不可逆的是格式與連結，不是資料夾名稱；搬資料夾只會斷引用、製造無謂 diff。
 2. **真相層只有一個**：純 Markdown + git（本 repo）是唯一知識真相。Notion 是索引鏡像、NotebookLM 是查詢鏡像，同步方向固定 GitHub → 兩邊，不反向回寫。index.md 裡「本體仍是 NotebookLM、三邊是同一份內容」的舊說法，落實時一併改掉。
 3. **欄位寧少勿多**：frontmatter 只定最小集。沒有欄位比欄位填假資料好；填不了留空或標待查，不准編。
 4. **原始來源與編譯知識分開**：原文、連結、擷取日期是證據，不改寫；wiki 頁是經查核的整理，可以重建。版權全文與私人材料不進公開 repo，只登記來源與查核後的知識頁。
@@ -16,7 +16,7 @@
 
 | 層 | 位置 | 規則 |
 |---|---|---|
-| L0 原始來源 | `inbox/` 暫存、頁內 sources 登記；大檔與版權全文在私人區 | 不可變、只登記不改寫 |
+| L0 原始來源 | 私人佇列交接、頁內 sources 登記；大檔與版權全文在私人區 | 不可變、只登記不改寫 |
 | L1 攝入轉檔 | MarkItDown 轉 Markdown、yt-dlp/ASR 轉逐字稿（既有分工） | 工具可換，產物可重轉；只用離線內建轉換，不碰付費雲端路 |
 | L2 編譯知識 | `guides/`、`notes/` | 唯一真相，frontmatter + wikilinks + 來源追溯 |
 | L3 索引/圖譜 | repo 外衍生區（gbrain 試點等） | 可丟棄重建，不回寫 |
@@ -32,9 +32,10 @@ type: concept        # 受控詞彙：entity | concept | source | synthesis | co
 aliases: []          # 只收有來源的確認別名/書寫變體（台語異名）；AI 不得自動生成；同音異義/腔口/詞義差不放這裡
 categories: [taigi, taiwan-history]   # 領域分類，受控詞彙；與資料夾（工作流程）分工，不開新資料夾
 sources:             # 必填；原創/待查標 sources: [] 並在內文說明；外部來源另記授權狀態
-  - url: https://example.org/original
-    title: 原文標題
+  - title: 原文標題
+    url: https://example.org/original
     accessed: 2026-12-12
+    type: article   # article | book | archive | video | audio | dataset | other
 reviewed:            # 非布林；未審留空，不准填假日期
   by: Muse           # Muse | 使用者 | AI 團隊交叉查核（寫明哪幾家）
   at: 2026-12-12
@@ -55,6 +56,25 @@ updated: 2026-12-12  # 由腳本/git 更新，不手填
 - 檔名用穩定 slug、全庫唯一；標題放 frontmatter。POJ 聲調符號全庫統一 Unicode NFC；注意中文檔名、空白、全形與大小寫在跨 OS 的不一致。
 - 台語文頁面 `lang: nan-TW`（BCP 47），Hanlo 是書寫策略，在 categories 或內文註明，走 Eng→Taigi Hanlo（POJ）規則；台灣文化等一般筆記預設台灣正體字 `lang: zh-TW`，台語文頁面才用漢羅；分析討論頁用台灣正體字，兩種模式分開，不混寫。
 
+## categories 受控詞彙表（2026-12-16 公布）
+
+categories 只用下表詞彙，兼具多列；與資料夾分工，不因分類拆資料夾。新詞彙先在本表登記（同一 PR 提案、維護者同意）才可使用，不自由填寫、不用近義詞。
+
+| 群組 | 詞彙 | 說明 |
+|---|---|---|
+| 台灣 | `taiwan-history`、`taiwan-culture`、`taiwan-literature`、`taiwan-art` | 歷史事件人物地名考證／語言信仰當代文化／文學／藝術；筆記同放 `notes/taiwan-culture/`，兼具多列 |
+| 台語 | `taigi`、`taigi-production` | 台語文與台語文生產方法 |
+| AI 與工具 | `ai-tools`、`ai-tech`、`ai-cli`、`mcp`、`skills`、`github`、`guide`、`method` | AI 工具解析／AI 科技／AI-CLI 團隊／協定與技能／手冊與方法 |
+| 工具個案 | `fcc`、`herdr`、`desktop-commander`、`cross-machine`、`tailscale` | 已有頁面使用的工具與跨機詞彙，保留沿用 |
+| 第二大腦 | `second-brain` | 第二大腦方法論 |
+| 其他領域 | `geopolitics` | 地緣政治（新領域，先登記後使用） |
+
+## sources 格式、出處與回訪、留言遮名（2026-12-16 定）
+
+- 新批次起 sources 一律物件格式：每筆 `title`、`url`、`accessed`、`type`（外部來源另記授權狀態）；舊頁純 URL 清單分批回補，不一次大改。原創／待查標 `sources: []` 並在內文說明，不編造。
+- 正文設「出處與回訪」小節，只放能讓人回去查證的入口（原文連結、典藏單位、頁碼／時間碼），不重複 frontmatter 全部欄位：frontmatter 給機器檢查、正文給人回訪。
+- 留言精華放主文附錄，與主文證據分開標示。留言者標示顧隱私：一般留言者不寫全名，用遮名格式（例：黃X士）加日期，不附個人檔案連結；只有公開人物、原作者或專家以公開身分發言、且來源可查證者才寫全名。遮名仍可能被組合識別，公開前驗證要一併檢查來源連結與上下文，高風險件改用「留言者 A」或只摘要不引述。
+
 ## Wikilinks 慣例
 
 - 格式 `[[穩定頁名]]`，頁名用台灣正體字或 Hanlo 正名；同義異名只留一個正名，其他寫成別名說明，不另開頁。
@@ -72,11 +92,11 @@ updated: 2026-12-12  # 由腳本/git 更新，不手填
 
 ## Ingest / Query / Lint 流程
 
-**Ingest**：來源先進 inbox 或 raw 摘錄 → 開原文查核 → 寫/更新 wiki 頁（frontmatter + wikilinks）→ 更新 index.md → log.md 記一筆 → 走 PR。批次寫入先預覽 diff、確認後才推；git commit 是回復點。不做無人把關的背景自動改寫。
+**Ingest**：來源先經私人佇列交接或 raw 摘錄 → 開原文查核 → 寫/更新 wiki 頁（frontmatter + wikilinks）→ 更新 index.md → log.md 記一筆 → 走 PR。批次寫入先預覽 diff、確認後才推；git commit 是回復點。不做無人把關的背景自動改寫。
 
 **Query**：先讀 index.md 找頁，再讀頁；回答附來源連結；查不到就說查不到，不用記憶補。查詢產生的好綜整，經查核後可晉升為 synthesis 頁（這是記憶進知識層的唯一閘門）。
 
-**Lint**（定期或大批寫入後跑）：斷鏈、孤兒頁、缺 sources、stale_after 已過期、frontmatter 格式、簡體字/Hanlo 語言檢查、公開 repo 誤入私人資訊（帳號、路徑、公司資料）。Lint 只出報告與修正 PR，不直接改 main。
+**Lint**（定期或大批寫入後跑）：斷鏈、孤兒頁、缺 sources、新頁 sources 是否物件格式、categories 是否在受控詞彙表內、stale_after 已過期、frontmatter 格式、簡體字/Hanlo 語言檢查、公開 repo 誤入私人資訊（帳號、路徑、公司資料）、版本一致性（index 版本與 CHANGELOG 最新版相同；index 版本異動的同一 PR 必須同步 CHANGELOG）。Lint 只出報告與修正 PR，不直接改 main。
 
 ## 污染防護（寫死，不可協商）
 
