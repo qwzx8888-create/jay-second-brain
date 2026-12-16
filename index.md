@@ -1,6 +1,6 @@
 # jay-second-brain 第二大腦總目錄
 
-> 版本：v2.3.0（2026-12-16 五家 AI 免費版實測紀錄與分工建議加入）｜本頁是入口，先讀這頁與 `SCHEMA.md`，再點進各檔案。
+> 版本：v2.4.0（2026-12-16 規則修正：categories 詞彙表、sources 格式、私人佇列交接、版本同步檢查）｜本頁是入口，先讀這頁與 `SCHEMA.md`，再點進各檔案。
 > 本 repo 只含經公開前驗證的公開內容。內容授權 CC BY-SA 4.0（見 `LICENSE`）。
 
 ## 知識分類
@@ -15,7 +15,7 @@
 | `notes/ai-cli/` | Resources | 免費 AI-CLI 團隊 | FCC、CC-SWITCH、magpie、ECPA、herdr 方法 |
 | `notes/ai-tools/` | Resources | AI 工具解析 | 單一工具的深入查證 |
 | `notes/cross-machine/` | Resources | 跨機整合 | Tailscale、Herdr 與 AI 工具跨裝置方法 |
-| `notes/taiwan-culture/` | Resources | 台灣歷史文化 | 依內容分 categories: taiwan-history（歷史事件、人物、地名考證）與 taiwan-culture（語言、信仰、文學藝術、當代文化），兼具者雙類 |
+| `notes/taiwan-culture/` | Resources | 台灣歷史文化 | 依內容分 categories 四類：taiwan-history（歷史事件、人物、地名考證）、taiwan-culture（語言、信仰、當代文化）、taiwan-literature（文學）、taiwan-art（藝術），兼具者多列，資料夾不拆 |
 
 ## 全部內容對照表
 
@@ -65,9 +65,9 @@
 
 1. 先查證：值得的先交叉檢查，再對原文核對，列來源連結。
 2. 寫入：依 `SCHEMA.md` frontmatter 與 wikilinks 規範加 Markdown 檔，更新本目錄。
-3. 公開前驗證：隱私 scrub、宣稱降級、來源核對，未確認可公開者不寫入。
+3. 公開前驗證（publish_gate 兩關）：第一關自驗隱私 scrub、宣稱降級、來源核對；第二關獨立顧問複查；維護者核准後才公開，未確認可公開者不寫入。
 4. 走 PR 流程：開分支、開 PR、等 CI、合併，不要直接推 main。
-5. 版本：加新主題升 minor，只修錯字升 patch，大改結構升 major。
+5. 版本：加新主題升 minor，只修錯字升 patch，大改結構升 major；index 版本異動的同一 PR 必須同步 `CHANGELOG.md`。
 
 ## 不放進來的東西
 

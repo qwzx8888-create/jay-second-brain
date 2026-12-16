@@ -1,5 +1,28 @@
 # Changelog
 
+## v2.4.0 — 2026-12-16
+
+規則修正（依 repo 規則盤點與維護者同意事項）：
+
+- `SCHEMA.md` 公布 categories 受控詞彙表：台灣四類 `taiwan-history`／`taiwan-culture`／`taiwan-literature`／`taiwan-art`（兼具多列、資料夾不拆），並納入現有其他領域詞彙與新詞彙新增流程。
+- `SCHEMA.md` 定 sources 物件格式（title／url／accessed／type）為新批次標準，正文設「出處與回訪」小節；留言精華採遮名規則，不寫一般留言者全名。
+- `SCHEMA.md` 來源交接改為「來源先經私人佇列交接」，不重建公開 inbox；Lint 新增版本一致性檢查（index 版本異動的同一 PR 必須同步 CHANGELOG）。
+- `README.md` 結構清單補 `notes/taiwan-culture/`；貢獻規則補 fork 先 sync、公開 index 由上游維護、推公開必經 publish_gate 兩關。
+- `guides/ai-team-free-record.md` 補註五家用法依任務調整、不寫死，內容查核與公開守門分工不同。
+
+## v2.3.0 — 2026-12-16（補登）
+
+- 新增 `guides/ai-team-free-record.md`「五家 AI 免費版實測紀錄與分工建議」，index 第 37 項。
+- `notes/taiwan-culture/` 台灣歷史文化筆記共 24 篇入 index（第 13–36 項），categories 依內容分 taiwan-history／taiwan-culture、兼具雙類。
+
+## v2.0.0–v2.2.0 — 2026-12-15～16（補登）
+
+- 公開版重建為乾淨公開 repo，內容經公開前驗證後分批加入；index 版本逐步升至 v2.3.0，期間 CHANGELOG 未同步，本次一併補登對齊。
+
+## v1.5.0 — 2026-12-12（補登）
+
+- 新增 `SCHEMA.md`：frontmatter 最小集、wikilinks、來源追溯與 Lint 規則生效。
+
 ## v1.1.0 — 2026-12-09（進行中）
 
 第二大腦其他內容分類並推入。

@@ -29,7 +29,7 @@ status: active
 stale_after: 2027-03-15
 lang: zh-TW
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 # 五家 AI 免費版實測紀錄與分工建議
@@ -42,7 +42,7 @@ updated: 2026-12-15
 
 ## 結論先行
 
-- **免費版的正確用法是分工，不是五家問同一件事再投票。**查證找來源以 Perplexity 快速搜尋與 Grok 為先，整理、寫作、推理以 Claude 與 ChatGPT 為先，Google 生態文件以 Gemini 為先；重要結論再走交叉檢查 SOP，開啟來源原文核對。
+- **免費版的正確用法是分工，不是五家問同一件事再投票。**（2026-12-16 補註：用法依任務調整、不寫死——內容查核可多家獨立作答再開原文核對，公開守門重點在隱私與宣稱複查，參與家數依風險與批次規模調整；兩者分工不同，結論都不靠投票決定。）查證找來源以 Perplexity 快速搜尋與 Grok 為先，整理、寫作、推理以 Claude 與 ChatGPT 為先，Google 生態文件以 Gemini 為先；重要結論再走交叉檢查 SOP，開啟來源原文核對。
 - **額度管理先看有百分比的家。**Gemini 有目前用量與每週上限百分比，Grok 有 Weekly included usage 百分比；ChatGPT 有每月上限剩餘百分比；Claude 與 Perplexity 本次實測未找到用量畫面，屬於撞牆才知道的類型，長任務前要先確認當天未大量使用。「本次實測未找到」只描述本次查找結果，不宣稱該功能不存在。
 - **便宜模型先行，強模型留給難題。**簡單題用 Claude Haiku 5.5、Grok 快速、ChatGPT 關閉思考、Gemini 自動、Perplexity 預設快速搜尋；中等以上才切 Claude Sonnet 5.5 或開啟 ChatGPT 思考。Gemini 較強模式、Grok 專家／重型、Perplexity 具名模型在免費版都是付費牆，不碰。
 - **檔案結論只限本次單一 txt 測試檔的單次測試。**本次測試中，五家都讀到了該 txt 檔的內容，途徑不同：Claude、ChatGPT、Gemini 可直接上傳到對話；Grok 與 Perplexity 在本次自動化實測中直接附檔失敗，改走專案檔案／專案來源途徑才穩定讀到。這是操作途徑差異，不是模型讀不懂檔案。此結論不推論到 PDF、試算表、圖片、大檔或多檔情境，格式擴充測試留待 v1.1。
