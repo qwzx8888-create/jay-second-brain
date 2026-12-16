@@ -2,16 +2,19 @@
 title: 鄭南榕與葉菊蘭——言論自由與轉型正義
 type: synthesis
 aliases: []
-categories: [taiwan-history]
+categories: [taiwan-history, taiwan-culture]
 sources:
-  - https://facebook.com/100000282831092/posts/pfbid022fZ921zZuJyPKVfrzLStVyxKEk5iPTkVUcLVGXWfbgKWWA3GCEWdZjqswP48Gqz7l/
+  - title: "鄭南榕與葉菊蘭——「樹先生與花小姐」、言論自由與轉型正義（王南琦 Facebook 貼文）"
+    url: https://facebook.com/100000282831092/posts/pfbid022fZ921zZuJyPKVfrzLStVyxKEk5iPTkVUcLVGXWfbgKWWA3GCEWdZjqswP48Gqz7l/
+    accessed: 2026-12-15
+    type: article
 reviewed:
   by: 交叉查核並核對原始來源
   at: 2026-12-15
 status: active
 lang: zh-TW
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 # 鄭南榕與葉菊蘭——言論自由與轉型正義
@@ -24,7 +27,8 @@ updated: 2026-12-15
 - 1988 刊許世楷憲法草案後以叛亂罪起訴，1989-04-07 自焚於台北市民權東路雜誌社。
 - 留言精華：鄭竹梅本人致謝、基金會官方粉專、法律白話文 Podcast 為外部節目非基金會自製、「侯友宜兒子」串為詮釋對照非新檔案證據。
 
+## 出處與回訪
+- [鄭南榕與葉菊蘭——「樹先生與花小姐」、言論自由與轉型正義（王南琦 Facebook 貼文）](https://facebook.com/100000282831092/posts/pfbid022fZ921zZuJyPKVfrzLStVyxKEk5iPTkVUcLVGXWfbgKWWA3GCEWdZjqswP48Gqz7l/)
+
 ## 相關
 - [[台灣歷史總覽]]
-
-相關：[[taiwan-history-overview]]

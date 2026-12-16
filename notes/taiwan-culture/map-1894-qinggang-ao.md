@@ -2,25 +2,28 @@
 title: 1894 年台灣地圖與「青港澳／蟳管澳／成廣澳」地名考證
 type: synthesis
 aliases: []
-categories: [taiwan-history]
+categories: [taiwan-history, taiwan-art]
 sources:
-  - https://facebook.com/100064220783691/posts/pfbid0hTB6szgGpYiZonqT3kja1SvAp37r5C7G4eQuZrfYZgTES1dXhvtSzoyHqvFLoLusl/
+  - title: "1894 年（明治 27 年）台灣地圖與「青港澳／蟳管澳／成廣澳」地名考證（Facebook 貼文）"
+    url: https://facebook.com/100064220783691/posts/pfbid0hTB6szgGpYiZonqT3kja1SvAp37r5C7G4eQuZrfYZgTES1dXhvtSzoyHqvFLoLusl/
+    accessed: 2026-12-15
+    type: article
 reviewed:
   by: 交叉查核並核對原始來源
   at: 2026-12-15
 status: active
 lang: zh-TW
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 # 1894 年台灣地圖與「青港澳／蟳管澳／成廣澳」地名考證
 
 > 本頁為查核後整理，爭議主張分層標示，不作定論；來源名稱見內文出處節，連結待補者不編造。
 
-## 出處與查證
+## 出處與回訪
 - 照片說明「Geo Mosa／清韓輿地全圖-台灣（局部圖）明治27年」；圖面標籤福建海峽、臺灣海峽（南邊）、淡水治竹塹、土人村落、青港澳、社寮港、豬胊束港皆確實存在，無出版欄入鏡。
-- 留言補讀：辛震旦兩則附圖批評（1879《全臺前後山輿圖》、國會圖書館《日清韓三國輿地全圖》截圖）。
+- 留言補讀：留言者 A（一般留言者遮名）兩則附圖批評（1879《全臺前後山輿圖》、國會圖書館《日清韓三國輿地全圖》截圖）。
 - 查核齊全 7 題＋雲端原文查證。
 
 ## 結論
@@ -33,5 +36,3 @@ updated: 2026-12-15
 
 ## 相關
 - [[台灣歷史總覽]]
-
-相關：[[taiwan-history-overview]]

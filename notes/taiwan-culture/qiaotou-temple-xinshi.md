@@ -2,16 +2,19 @@
 title: 橋頭廟合祀與新市信仰
 type: synthesis
 aliases: []
-categories: [taiwan-culture]
+categories: [taiwan-culture, taiwan-history]
 sources:
-  - https://facebook.com/100045675255543/posts/pfbid0M3LXH5MKHqaTdAWdtZXmz8PSES7XqiDXpwtjAhkVn8PCGc5sRaKakiB8DZEPxQgvl/
+  - title: "為何1898年倒塌的橋頭廟合祀著新市社內與新和幾乎所有的神明（中）（Facebook 貼文）"
+    url: https://facebook.com/100045675255543/posts/pfbid0M3LXH5MKHqaTdAWdtZXmz8PSES7XqiDXpwtjAhkVn8PCGc5sRaKakiB8DZEPxQgvl/
+    accessed: 2026-12-15
+    type: article
 reviewed:
   by: 交叉查核並核對原始來源
   at: 2026-12-15
 status: active
 lang: zh-TW
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 # 橋頭廟合祀與新市信仰
@@ -27,7 +30,7 @@ updated: 2026-12-15
 6. **中壇元帥／媽祖推崇轉換**：明鄭推崇太子爺抗清、清代官方轉推媽祖，查核一致認為無直接政策文獻，屬後人詮釋。
 7. **現代統計**：內政部宗教資訊可核對登記主神，但不能證明歷史主神與配祀；作者統計待逐廟核對。
 
-## 主要出處
+## 出處與回訪
 許忠信 2020 系列貼文；《新市鄉志》；林美容《臺灣人的社會與信仰》；蔡相煇《臺灣的媽祖與王爺》；臺南市政府文化局鷲嶺廟資料；新市區公所姓氏資料；內政部全國宗教資訊網；《臺南縣市寺廟大觀》（永安宮沿革）。
 
 ## 未決
@@ -35,5 +38,3 @@ updated: 2026-12-15
 
 ## 相關
 - [[台灣歷史總覽]]
-
-相關：[[taiwan-history-overview]]

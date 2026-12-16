@@ -1,12 +1,20 @@
 ---
 title: 台灣古蹟保存論述與恆春鯨魚化石
+type: synthesis
+aliases: []
+categories: [taiwan-history, taiwan-culture, taiwan-art]
+sources:
+  - title: "台灣古蹟與古生物遺跡保存不受重視——後殖民與「中華民國 3.0」論述（蔡依橙的閱讀筆記，Facebook 貼文）"
+    url: https://facebook.com/100063505729998/posts/pfbid04zsFnM1Vamup9Xfm1xrgmmqumB9SCrBHmdYioJgnJXADSBLphxWTkhdTAbUSSYwTl/
+    accessed: 2026-12-15
+    type: article
+reviewed:
+  by: AI 團隊交叉查核（Claude、ChatGPT、Grok、Perplexity 四家，Gemini 跳過，矛盾進原文查證）
+  at: 2026-12-15
 status: active
 lang: zh-TW
 created: 2026-12-15
-updated: 2026-12-15
-categories: [taiwan-culture]
-sources:
-  - https://facebook.com/100063505729998/posts/pfbid04zsFnM1Vamup9Xfm1xrgmmqumB9SCrBHmdYioJgnJXADSBLphxWTkhdTAbUSSYwTl/
+updated: 2026-12-16
 ---
 
 # 台灣古蹟保存論述與恆春鯨魚化石
@@ -16,4 +24,8 @@ sources:
 - 十三行1955發現、1989八里污水廠搶救、1992公告。鵝鑾鼻鯨顎骨鳥居、台大未參與/清華積極查無可靠證據。石牌分界碑、東安古橋、惠來停滯、圓山泊犬2019被偷大致屬實。
 - 中華民國1.0-4.0為作者自創框架非學界定論。入圖鯨魚化石恆春史前；全台論述不建單一圖。回訪入口蔡依橙保留。
 
-相關：[[taiwan-history-overview]]
+## 出處與回訪
+- [台灣古蹟與古生物遺跡保存不受重視——後殖民與「中華民國 3.0」論述（蔡依橙的閱讀筆記，Facebook 貼文）](https://facebook.com/100063505729998/posts/pfbid04zsFnM1Vamup9Xfm1xrgmmqumB9SCrBHmdYioJgnJXADSBLphxWTkhdTAbUSSYwTl/)
+
+## 相關
+- [[台灣歷史總覽]]

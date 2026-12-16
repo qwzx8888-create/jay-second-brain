@@ -2,16 +2,19 @@
 title: 日治時期漢文詞彙／戶仁豆
 type: synthesis
 aliases: []
-categories: [taiwan-culture]
+categories: [taiwan-culture, taiwan-history]
 sources:
-  - https://facebook.com/groups/Taigisia/permalink/3016597491750754/
+  - title: "日治時期漢文詞彙／戶仁豆（Taigisia 社團貼文）"
+    url: https://facebook.com/groups/Taigisia/permalink/3016597491750754/
+    accessed: 2026-12-15
+    type: article
 reviewed:
   by: 交叉查核並核對原始來源
   at: 2026-12-15
 status: active
 lang: zh-TW
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 # 日治時期漢文詞彙／戶仁豆
@@ -29,7 +32,8 @@ updated: 2026-12-15
 ## 未決
 - 詞彙表照片佚失：逐詞內容、出處書名年代未知。若日後取得照片原檔，補轉錄再修訂。
 
+## 出處與回訪
+- [日治時期漢文詞彙／戶仁豆（Taigisia 社團貼文）](https://facebook.com/groups/Taigisia/permalink/3016597491750754/)
+
 ## 相關
 - [[台灣歷史總覽]]
-
-相關：[[taiwan-history-overview]]

@@ -4,14 +4,17 @@ type: comparison
 aliases: []
 categories: [taiwan-history]
 sources:
-  - https://facebook.com/100002405527117/posts/pfbid0dXoKt3KVxJ5h7rjtTbSJLxfzoksNPfU6FLHkD1BfY3wwufpqqiAj2TPaHvcXwLnxl/
+  - title: "石岡一郎與花岡一郎——主動／被動改日本名對比（林裕人 Facebook 貼文）"
+    url: https://facebook.com/100002405527117/posts/pfbid0dXoKt3KVxJ5h7rjtTbSJLxfzoksNPfU6FLHkD1BfY3wwufpqqiAj2TPaHvcXwLnxl/
+    accessed: 2026-12-15
+    type: article
 reviewed:
   by: AI 團隊交叉查核（四家（Gemini 額度跳過），矛盾進原文查證）
   at: 2026-12-15
 status: active
 lang: zh-TW
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 # 石岡一郎與花岡一郎
@@ -26,10 +29,8 @@ updated: 2026-12-15
 - 有據：花岡一郎（1908–1930-10-27），賽德克荷戈社，原名拼寫 Nobing／Nomin 並存，1921 年改名，台中師範講習科畢業，霧社巡查兼蕃童教育所教師；霧社事件當日留遺書自殺，妻兒同死。花岡二郎無血緣。
 - 留言婦聯會數字（5 萬戶、390 億等）各家不一、不可直接採用，僅作留言史觀記錄。
 
-## 出處
+## 出處與回訪
 國家圖書館臺灣歷史人物小傳「花岡一郎」；霧社事件研究；蔣中正振武學校紀錄（1908–1910）。
 
 ## 相關
 - [[台灣歷史總覽]]
-
-相關：[[taiwan-history-overview]]
