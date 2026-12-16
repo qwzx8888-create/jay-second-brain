@@ -1,6 +1,6 @@
 # jay-second-brain 第二大腦總目錄
 
-> 版本：v2.4.1（2026-12-16 規則修正：PR #7 台灣文化 24 篇 sources 物件格式與四類重標 merge、map_entries 詞彙表 v1 入 SCHEMA、決策紀錄文字清理；前版 v2.4.0 categories 詞彙表、sources 格式、私人佇列交接、版本同步檢查）｜本頁是入口，先讀這頁與 `SCHEMA.md`，再點進各檔案。
+> 版本：v2.5.0（2026-12-16 台灣文化批次 3 九篇入 index 第 38–46 項，PR #9 merge；前版 v2.4.1 map_entries 詞彙表 v1 與 24 篇修正）｜本頁是入口，先讀這頁與 `SCHEMA.md`，再點進各檔案。
 > 本 repo 只含經公開前驗證的公開內容。內容授權 CC BY-SA 4.0（見 `LICENSE`）。
 
 ## 知識分類
@@ -58,6 +58,15 @@
 | 35 | 茶金的商戰與姜阿新 | `notes/taiwan-culture/tea-gold-business-war.md` | 公開版 |
 | 36 | 流麻溝十五號觀後感與綠島女政治犯 | `notes/taiwan-culture/untold-herstory-review.md` | 公開版 |
 | 37 | 五家 AI 免費版實測紀錄與分工建議 | `guides/ai-team-free-record.md` | 公開版 |
+| 38 | 黑熊學院民防包與揹裝原則 | `notes/taiwan-culture/kuma-academy-civil-defense-pack.md` | 公開版 |
+| 39 | 林宅血案、家博與轉型正義 | `notes/taiwan-culture/lin-family-massacre-james-boag.md` | 公開版 |
+| 40 | 東本願寺與張秀哲二二八被抓經過 | `notes/taiwan-culture/higashi-honganji-chang-hsiu-che-228.md` | 公開版 |
+| 41 | 二二八前夕：二二七、二七部隊與紀念 | `notes/taiwan-culture/chou-wan-yao-228-eve.md` | 公開版 |
+| 42 | 張超英回憶：宮前町九十番地與二二八 | `notes/taiwan-culture/chang-chao-ying-memoir-228.md` | 公開版 |
+| 43 | 陳澄波遺書與和平談判前夕 | `notes/taiwan-culture/chen-cheng-po-farewell-letter.md` | 公開版 |
+| 44 | 228 民俗紀念：魷魚糜、教師節與詩人節倡議 | `notes/taiwan-culture/228-folk-commemoration.md` | 公開版 |
+| 45 | 楊逵〈二二七慘案真因〉與自由路上藝術節 | `notes/taiwan-culture/yang-kuei-227.md` | 公開版 |
+| 46 | 台灣民主歌曲歌單與語言政治 | `notes/taiwan-culture/taiwan-democracy-songs.md` | 公開版 |
 
 入口與規範檔：`README.md`（repo 說明）、`SCHEMA.md`（frontmatter 與寫入規範）、`CHANGELOG.md`（版本紀錄）、`LICENSE`（CC BY-SA 4.0）。
 

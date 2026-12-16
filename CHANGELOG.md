@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.5.0 — 2026-12-16
+
+- PR #9 merge：台灣文化批次 3 九篇入 `notes/taiwan-culture/`（黑熊學院、林宅血案、東本願寺、二二八前夕、張超英、陳澄波遺書、228 民俗、楊逵二二七、台灣民主歌曲），index 第 38–46 項；在世個人抗爭自述一篇依維護者決定只留私人、未入公開。照 v2.4.1：sources 物件格式、四類 categories、留言遮名、出處與回訪 9/9，publish_gate 第一關 grep 私人 pattern 零命中，事實抽查修正後 merge。
+- `index.md` 版本升 v2.5.0，與本檔一致。
+
 ## v2.4.1 — 2026-12-16
 
 - PR #7 merge：`notes/taiwan-culture/` 24 篇 sources 全轉物件格式（33 筆，原 31 筆 URL 全保留、總覽補登 2 筆）、categories 四類重標、新 9 篇補 type／aliases／reviewed、wikilinks 全雙向、留言遮名修正、出處與回訪 24/24；已知缺口列 P2 追蹤。
