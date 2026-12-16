@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.4.1 — 2026-12-16
+
+- PR #7 merge：`notes/taiwan-culture/` 24 篇 sources 全轉物件格式（33 筆，原 31 筆 URL 全保留、總覽補登 2 筆）、categories 四類重標、新 9 篇補 type／aliases／reviewed、wikilinks 全雙向、留言遮名修正、出處與回訪 24/24；已知缺口列 P2 追蹤。
+- `SCHEMA.md` 新增 map_entries 時期／區域詞彙表 v1：時期 id 對照（`prehistoric` 子層、`protohistoric` 原史標籤層、`dutch-spanish`、`ming-zheng`、`qing`、`japanese-era`、`postwar-roc` 顯示名保留使用者用詞並註明專業對應與爭議）、政權軸＋族群軸雙軸、region id 前綴慣例、詞彙表版本化治理、欄位最小集與名稱對照、region_ids 隨批次回補健檢列管。
+- `SCHEMA.md` 清除 log.md 文字殘留：公開 repo 現無 log 檔，決策紀錄改記 CHANGELOG 與 PR 說明，log 檔標明未來規劃。
+- `index.md` 版本升 v2.4.1，與本檔一致。
+
 ## v2.4.0 — 2026-12-16
 
 規則修正（依 repo 規則盤點與維護者同意事項）：
