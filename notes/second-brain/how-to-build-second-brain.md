@@ -34,7 +34,7 @@ stale_after: 2027-03-17
 lang: zh-TW
 quality:
   level: L1
-  fact_level: F2
+  fact_level: F3
   publishable: false
 created: 2026-12-08
 updated: 2026-12-17
@@ -47,11 +47,11 @@ reviewed:
 
 > ⚠️ 待簽核：本篇未經維護者人工簽核，`quality.level: L1`、`publishable: false`、`status: draft`；簽核前不作定版或公開宣稱，內容以查證日期與附錄等級為準。
 
-> 本頁是編譯知識，不是任何單一來源的搬運：方法骨架取自 Tiago Forte 的 Building a Second Brain（CODE＋PARA）與 Zettelkasten 社群入門，工具現況另行查證，AI 顧問的實務建議與原文主張分開標示。主文只收 F1／F2 主張；矛盾、舊說與未裁決事項在附錄。事實等級定義見 SCHEMA 品質系統（v2.8.0）。
+> 本頁是編譯知識，不是任何單一來源的搬運：方法骨架取自 Tiago Forte 的 Building a Second Brain（CODE＋PARA）與 Zettelkasten 社群入門，工具現況另行查證，AI 顧問的實務建議與原文主張分開標示。主文含 F3 單機構主張（嚴門降級）；本頁 L1 draft、publishable false。矛盾、舊說與未裁決事項在附錄。事實等級定義見 SCHEMA 品質系統（v2.8.0）。
 
 ## 背景：第二大腦解決什麼問題
 
-「第二大腦」指把記憶與整理外包給數位系統，讓人腦專注在思考與產出。Forte 的方法（Building a Second Brain，2022 年出書）核心是 CODE 四步——Capture（擷取）、Organize（組織）、Distill（提煉）、Express（表達）——搭配 PARA 四類歸檔（Projects、Areas、Resources、Archives）[F2：Forte Labs 官方 PARA 頁與 BASB 官方站一致]。Zettelkasten（卡片盒）則是另一條傳統：原子化筆記加雙向連結，讓主題群集自然浮現，入門文件強調連結重於預設分類[F2：zettelkasten.de 入門頁]。
+「第二大腦」指把記憶與整理外包給數位系統，讓人腦專注在思考與產出。Forte 的方法（Building a Second Brain，2022 年出書）核心是 CODE 四步——Capture（擷取）、Organize（組織）、Distill（提煉）、Express（表達）——搭配 PARA 四類歸檔（Projects、Areas、Resources、Archives）[F3：單一作者 Forte Labs 官方 PARA 頁與 BASB 官方站，嚴門降級]。Zettelkasten（卡片盒）則是另一條傳統：原子化筆記加雙向連結，讓主題群集自然浮現，入門文件強調連結重於預設分類[F3（單一機構／作者，嚴門降級）：zettelkasten.de 入門頁]。
 
 兩者不是同一套理論：PARA 回答「這份資料現在對哪個行動有用」，Zettelkasten 回答「這個想法與哪些想法相連」。混用可以，但要知道自己在用哪一層——歸檔層用 PARA、思考層用原子筆記與連結，是本頁採用的編譯結論，理由見下方對照表。
 
@@ -59,7 +59,7 @@ reviewed:
 
 ### Capture 擷取
 
-設立統一收件匣，靈感、文章、截圖、語音先進同一個地方，只留「有共鳴」的，不在擷取當下做高度分析。Forte 原文的節奏是每週一次批次處理約 10–20 項、幾分鐘內完成[F2]。「每天 5 分鐘清空」「10 秒內存下來」是 AI 顧問的實務建議，不是原文，引用時不可冒充 Forte 主張（見附錄）。
+設立統一收件匣，靈感、文章、截圖、語音先進同一個地方，只留「有共鳴」的，不在擷取當下做高度分析。Forte 原文的節奏是每週一次批次處理約 10–20 項、幾分鐘內完成[F3（單一機構／作者，嚴門降級）]。「每天 5 分鐘清空」「10 秒內存下來」是 AI 顧問的實務建議，不是原文，引用時不可冒充 Forte 主張（見附錄）。
 
 ### Organize 組織：PARA 四類
 
@@ -70,11 +70,11 @@ reviewed:
 | Resources 資源 | 未來可能用到的主題材料 | 目前無對應專案 |
 | Archives 檔案 | 已完成或暫時不用的項目 | 從前三類移入 |
 
-原則是按「行動力」分類，不是按學科分類：先問哪個專案會用到，沒有再問哪個領域，再沒有進資源，都沒有就歸檔或不存[F2：Forte Labs PARA 頁]。PARA 是四個頂層資料夾，各含少量子資料夾；「不超過兩層」「30 秒內找得到」同屬 AI 實務建議，非原文數字。
+原則是按「行動力」分類，不是按學科分類：先問哪個專案會用到，沒有再問哪個領域，再沒有進資源，都沒有就歸檔或不存[F3（單一機構／作者，嚴門降級）：Forte Labs PARA 頁]。PARA 是四個頂層資料夾，各含少量子資料夾；「不超過兩層」「30 秒內找得到」同屬 AI 實務建議，非原文數字。
 
 ### Distill 提煉
 
-每則筆記至少用自己的話寫一句「這對我有什麼用」。漸進式摘要（Progressive Summarization）分階段提煉：先存摘錄，之後再摘要、再標重點，讓未來的自己幾秒內抓到要點[F2]。原子化（一則筆記一個概念）來自 Zettelkasten 傳統，與漸進式摘要互補：前者管筆記粒度，後者管同一則筆記的提煉深度。
+每則筆記至少用自己的話寫一句「這對我有什麼用」。漸進式摘要（Progressive Summarization）分階段提煉：先存摘錄，之後再摘要、再標重點，讓未來的自己幾秒內抓到要點[F3（單一機構／作者，嚴門降級）]。原子化（一則筆記一個概念）來自 Zettelkasten 傳統，與漸進式摘要互補：前者管筆記粒度，後者管同一則筆記的提煉深度。
 
 ### Express 表達
 
@@ -82,7 +82,7 @@ reviewed:
 
 ## 工具現況（as of 2026-12-17）
 
-筆記工具的選擇不是方法本身；Forte 原文提到的有 Notion、Obsidian、Evernote、OneNote、Apple Notes，read-later 工具另有 Readwise Reader、Instapaper 等[F2]。**Pocket 已關閉，不可再推薦**：Mozilla 於 2025-05-22 宣布關閉 Pocket，2025-07-08 服務停止，匯出期限至 2025-10-08，之後帳號資料刪除[F2：TechCrunch 與 Engadget 兩家獨立報導一致，皆引 Mozilla 公告]。舊版筆記把 Pocket 列為推薦 read-later 工具，屬已過時主張（F4），更正記錄在附錄。
+筆記工具的選擇不是方法本身；Forte 原文提到的有 Notion、Obsidian、Evernote、OneNote、Apple Notes，read-later 工具另有 Readwise Reader、Instapaper 等[F3（單一機構／作者，嚴門降級）]。**Pocket 已關閉，不可再推薦**：Mozilla 於 2025-05-22 宣布關閉 Pocket，2025-07-08 服務停止，匯出期限至 2025-10-08，之後帳號資料刪除[F2：TechCrunch 與 Engadget 兩家獨立報導一致，皆引 Mozilla 公告]。舊版筆記把 Pocket 列為推薦 read-later 工具，屬已過時主張（F4），更正記錄在附錄。
 
 選工具的判準（編譯結論）：資料可匯出、格式開放（如 Markdown）、搜尋與連結夠用，比功能多寡重要——工具會關閉（如 Pocket），資料格式不該跟著陪葬。
 
@@ -117,11 +117,11 @@ reviewed:
 
 | claim | 來源編號 | 事實等級 |
 |---|---|---|
-| CODE 四步與 PARA 四類、按行動力分類 | S1 Forte Labs（S2 同作者官方站，independent: false） | F2 |
-| Zettelkasten 原子筆記與雙向連結、連結重於預設分類 | S3 入門頁 | F2 |
-| 每週批次處理約 10–20 項等 Forte 節奏 | S1、S2 | F2；AI 實務建議數字 F3 不冒充原文 |
+| CODE 四步與 PARA 四類、按行動力分類 | S1 Forte Labs（S2 同作者官方站，independent: false） | F3（單一作者，嚴門降級） |
+| Zettelkasten 原子筆記與雙向連結、連結重於預設分類 | S3 入門頁 | F3（單一機構，嚴門降級） |
+| 每週批次處理約 10–20 項等 Forte 節奏 | S1、S2 | F3（單一作者，嚴門降級）；AI 實務建議數字 F3 不冒充原文 |
 | Pocket 2025-05-22 宣布關閉、2025-07-08 停止、匯出至 2025-10-08 | S4、S5 兩家媒體一致引 Mozilla 公告 | F2（官方原文未直接開啟） |
-| 歸檔層 PARA／思考層原子連結分工與自家實作對照 | 本頁編譯結論 | F2（編譯判斷） |
+| 歸檔層 PARA／思考層原子連結分工與自家實作對照 | 本頁編譯結論 | F3（編譯判斷，無第二機構，嚴門降級） |
 
 目的：保存查證過程與等級較低的主張，不與主文知識混同。
 
