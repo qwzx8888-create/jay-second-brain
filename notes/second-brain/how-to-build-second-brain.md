@@ -8,23 +8,28 @@ sources:
     title: The PARA Method（Tiago Forte，Forte Labs）
     type: article
     accessed: 2026-12-17
+    independent: true
   - url: https://www.buildingasecondbrain.com/
     title: Building a Second Brain 官方網站
     type: article
     accessed: 2026-12-17
+    independent: false
   - url: https://zettelkasten.de/introduction
     title: Introduction to the Zettelkasten Method
     type: article
     accessed: 2026-12-17
+    independent: true
   - url: https://techcrunch.com/2025/05/22/mozilla-is-shutting-down-read-it-later-app-pocket/
     title: Mozilla is shutting down read-it-later app Pocket（TechCrunch，2025-05-22）
     type: article
     accessed: 2026-12-17
+    independent: true
   - url: https://www.engadget.com/apps/mozilla-is-shutting-down-its-read-it-later-app-pocket-183247576.html
     title: Mozilla is shutting down its read-it-later app Pocket（Engadget，2025-05-22）
     type: article
     accessed: 2026-12-17
-status: active
+    independent: true
+status: draft
 stale_after: 2027-03-17
 lang: zh-TW
 quality:
@@ -34,11 +39,13 @@ quality:
 created: 2026-12-08
 updated: 2026-12-17
 reviewed:
-  by: 阿文（2026-12-17 依 v2.8.0 品質標準編譯查核）；人工簽核待 YEN
+  by: 阿文（2026-12-17 依 v2.8.0 品質標準編譯查核）；人工簽核待使用者
   at: 2026-12-17
 ---
 
 # 如何建立個人第二大腦知識庫 — CODE、PARA 與 Zettelkasten 編譯版
+
+> ⚠️ 待簽核：本篇未經維護者人工簽核，`quality.level: L1`、`publishable: false`、`status: draft`；簽核前不作定版或公開宣稱，內容以查證日期與附錄等級為準。
 
 > 本頁是編譯知識，不是任何單一來源的搬運：方法骨架取自 Tiago Forte 的 Building a Second Brain（CODE＋PARA）與 Zettelkasten 社群入門，工具現況另行查證，AI 顧問的實務建議與原文主張分開標示。主文只收 F1／F2 主張；矛盾、舊說與未裁決事項在附錄。事實等級定義見 SCHEMA 品質系統（v2.8.0）。
 
@@ -105,6 +112,16 @@ reviewed:
 - Pocket 關閉報導：https://techcrunch.com/2025/05/22/mozilla-is-shutting-down-read-it-later-app-pocket/ 與 https://www.engadget.com/apps/mozilla-is-shutting-down-its-read-it-later-app-pocket-183247576.html （2025-07-08 關閉、匯出至 2025-10-08）
 
 ## 附錄：查證紀錄、矛盾與未裁決
+
+### claim 對帳（主文關鍵主張）
+
+| claim | 來源編號 | 事實等級 |
+|---|---|---|
+| CODE 四步與 PARA 四類、按行動力分類 | S1 Forte Labs（S2 同作者官方站，independent: false） | F2 |
+| Zettelkasten 原子筆記與雙向連結、連結重於預設分類 | S3 入門頁 | F2 |
+| 每週批次處理約 10–20 項等 Forte 節奏 | S1、S2 | F2；AI 實務建議數字 F3 不冒充原文 |
+| Pocket 2025-05-22 宣布關閉、2025-07-08 停止、匯出至 2025-10-08 | S4、S5 兩家媒體一致引 Mozilla 公告 | F2（官方原文未直接開啟） |
+| 歸檔層 PARA／思考層原子連結分工與自家實作對照 | 本頁編譯結論 | F2（編譯判斷） |
 
 目的：保存查證過程與等級較低的主張，不與主文知識混同。
 
