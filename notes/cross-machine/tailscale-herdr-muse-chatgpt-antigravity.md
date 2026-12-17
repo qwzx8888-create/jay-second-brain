@@ -27,6 +27,10 @@ sources:
 status: active
 stale_after: 2027-01-17
 lang: zh-TW
+quality:
+  level: L1
+  fact_level: F2
+  publishable: false
 created: 2026-12-13
 updated: 2026-12-17
 reviewed:
@@ -121,3 +125,4 @@ reviewed:
 - [[notes/ai-cli/herdr-multi-agent|herdr 多 Agent 編排]]
 - [[notes/ai-cli/herdr-roles-dispatch|herdr 角色與自動派工]]
 - [[notes/ai-tools/desktop-commander-mcp-gemini|Desktop Commander + MCP]]
+- [[notes/ai-cli/fcc-team-integration]]

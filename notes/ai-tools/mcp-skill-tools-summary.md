@@ -27,6 +27,10 @@ sources:
 status: draft
 stale_after: 2027-01-17
 lang: zh-TW
+quality:
+  level: L1
+  fact_level: F2
+  publishable: false
 created: 2026-12-12
 updated: 2026-12-17
 reviewed:
@@ -96,3 +100,5 @@ MCP（Model Context Protocol）讓 AI 客戶端以標準方式連接外部工具
 - [[notes/ai-tools/skillops-suite-comparison|SkillOps 三技能對照表]]
 - [[notes/ai-tools/desktop-commander-mcp-gemini|Desktop Commander + MCP]]
 - [[notes/second-brain/how-to-build-second-brain|如何建立個人第二大腦]]
+- [[notes/ai-tools/gradient-descent-to-mingpt]]
+- [[notes/ai-tools/programming-as-foreign-language]]

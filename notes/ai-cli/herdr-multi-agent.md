@@ -23,6 +23,10 @@ sources:
 status: active
 stale_after: 2027-01-17
 lang: zh-TW
+quality:
+  level: L1
+  fact_level: F2
+  publishable: false
 created: 2026-12-08
 updated: 2026-12-17
 reviewed:
@@ -103,3 +107,4 @@ herdr 是編排層，與 FCC、magpie、ECPA、CC-SWITCH 等模型供給／代�
 - [[notes/ai-cli/herdr-roles-dispatch|herdr 角色與自動派工]]
 - [[notes/ai-cli/fcc-team-integration|FCC 免費 AI-CLI 團隊整合]]
 - [[notes/cross-machine/tailscale-herdr-muse-chatgpt-antigravity|Tailscale 跨機整合]]
+- [[notes/ai-tools/mcp-skill-tools-summary]]

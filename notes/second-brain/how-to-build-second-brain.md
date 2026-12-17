@@ -27,6 +27,10 @@ sources:
 status: active
 stale_after: 2027-03-17
 lang: zh-TW
+quality:
+  level: L1
+  fact_level: F2
+  publishable: false
 created: 2026-12-08
 updated: 2026-12-17
 reviewed:
@@ -125,3 +129,6 @@ reviewed:
 
 - [[notes/ai-tools/mcp-skill-tools-summary|MCP、Skill 與工具討論摘要]]
 - [[notes/ai-tools/skillops-suite-comparison|SkillOps 三技能對照表]]
+- [[guides/ai-team-free-record]]
+- [[notes/ai-tools/ai-dilemma-discourse-critique]]
+- [[notes/ai-tools/gemini-notebook-source-anchored-rag]]

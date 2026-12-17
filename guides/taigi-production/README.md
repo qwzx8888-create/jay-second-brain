@@ -18,6 +18,10 @@ sources:
     type: other
 status: active
 lang: zh-TW
+quality:
+  level: L2
+  fact_level: F2
+  publishable: false
 created: 2026-12-10
 reviewed:
   by: Muse（阿文，2026-12-17 口徑統一補強；維護者人工簽核待補）
