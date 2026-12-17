@@ -1,12 +1,12 @@
 ---
 title: 蔡阿信
 type: entity
-aliases: []
+aliases: [蔡阿信]
 categories: [taiwan-history, taiwan-culture, taiwan-literature]
 quality:
-  level: L1
+  level: L2
   fact_level: F2
-  publishable: false
+  publishable: true
 sources:
   - title: "S1 中央研究院臺灣史研究所檔案（林獻堂日記參訪清信醫院，1899–1990）"
     url: https://archives.ith.sinica.edu.tw/collections_con2_en.php?no=130
@@ -91,7 +91,7 @@ sources:
 reviewed:
   by: 五家交叉查核（Claude、ChatGPT、Gemini、Grok、Perplexity 各答 12 題，2026-12-14）並逐條開原文核對；整理：麻糬
   at: 2026-12-14
-  signoff: pending cross-sign（待阿文交叉簽，未簽核、非 publishable）
+  signoff: 阿文交叉簽通過（2026-12-17，三查深度/追溯/重用，PR #19 複核）
 status: active
 lang: zh-TW
 created: 2026-12-15
@@ -100,7 +100,7 @@ updated: 2026-12-17
 
 # 蔡阿信
 
-> 分級與簽核狀態（SCHEMA v2.8.0）：L1×F2，L2 候選。主文關鍵主張逐條對帳見附錄 D；F3 主張在主文明標「轉述等級」、FU 主張主文只用並列／區間講法。人工簽核未過（pending cross-sign，待阿文交叉簽），本篇非 publishable；`status: active` 為既有公開舊頁現況，簽核裁定前不擅自更改，晉升 L2 與 status 處置待交叉簽一併裁決。
+> 分級與簽核狀態（SCHEMA v2.8.0）：L2×F2，條目完成範本。主文關鍵主張逐條對帳見附錄 D；F3 主張在主文明標「轉述等級」、FU 主張主文只用並列／區間講法。人工交叉簽核已過（阿文 2026-12-17），publishable；`status: active` 維持。
 >
 > 查核方法限制：AI 回答本身不作證據；未附連結的精確頁碼與檔案細節標「未證實」，不採入主文。來源編號 S1–S16 對應 frontmatter `sources` 與「出處與回訪」節，`independent` 指不同機構／作者、非互相轉載（同機構多頁、同媒體多篇、維基彙編不計獨立）。
 
@@ -267,7 +267,7 @@ updated: 2026-12-17
 
 ### 附錄 E 分級與硬門檻自評（待交叉簽覆核）
 
-- 雙軸分級：L1×F2（L2 候選）。主文為自足敘事＋時間軸原創轉換，關鍵主張 F1／F2 為主，F3 明標、FU 並列；惟硬門檻 4 人工簽核未過，依品質閘門停 L1、非 publishable，待阿文交叉簽後再判晉升 L2。
+- 雙軸分級：L2×F2。主文為自足敘事＋時間軸原創轉換，關鍵主張 F1／F2 為主，F3 明標、FU 並列；硬門檻 4 人工簽核已過（阿文交叉簽 2026-12-17），晉升 L2、publishable。
 - 硬門檻 1 claim 覆蓋：39／39 = 100%（附錄 D）。
 - 硬門檻 2 獨立來源：sources 16 筆，independent true 10 筆（中研院、教育部 CIRN、Taipei Times、TWiST、學術論文、臺史博、朱真一、臺文館、當年報紙、周婉窈），含機構／學術／原典多筆；同機構、同媒體、維基彙編 6 筆標 false 不計獨立。
 - 硬門檻 3 原創轉換：主文時間軸（異說並列）＋附錄 B 矛盾辯論表，查證後整理。
