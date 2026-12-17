@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.8.9 — 2026-12-17
+
+- SYNC 機械檢查上線（補 v2.8.8「機械檢查未實作」缺口）：新增 `scripts/check_sync_prs.py` 全掃 `jay-second-brain`＋`jay-muse-skills` 全部 open PR（分頁掃完），逐領判定已處理——阿文有 review（非 PENDING）或 issue／review comment 留痕，或掛 `sync:` 前綴處理狀態 label；未處理逐領輸出 FAIL 提醒並 exit 1，結尾對帳開掃領數與編號。每日排程 `.github/workflows/sync-check.yml`（09:00 Asia/Taipei）跑嚴格模式；PR CI 加 `--warn-only` 提醒步（排除本領 PR，不擋 merge）。離線測試 `scripts/test_check_sync_prs.py` 模擬 #80/#81/#82 已處理清單與未處理抓 FAIL；歷史實跑 `--numbers 80,81,82` 三領全 OK（#80/#81 阿文 APPROVED、#82 阿文 comment）。腳本只讀不寫，不自動留言或掛 label。SCHEMA「SYNC 全掃清單」新增第 6 點機械檢查條款。
+
 ## v2.8.8 — 2026-12-17
 
 - SYNC 全掃清單定案（SCHEMA 新增「SYNC 全掃清單」節）：收到「SYNC 看最新更新」或同步／接手／交叉簽任務，先全掃 `jay-second-brain` 與 `jay-muse-skills` 兩 repo 全部 open PR 逐領列清單（分頁掃完、0 領明寫），逐領查 reviews／issue comments／review comments（含未解決 thread），逐領給處置（merge／修正後簽／暫不 merge／已被取代關閉／待作者回覆／待維護者決定），結尾對帳「開掃 N 領 = 處置 N 領」並重掃確認無漏領；清單與處置寫入 PR review／comment 留痕，未查明標未查。`knowledge_quality_gate`、`llm_wiki_maintain` 技能同步同口徑。理由：只看傳話提到或最新那領會漏領，舊 PR 被新版取代後仍 open 無人處置即為實例。

@@ -1,6 +1,6 @@
 # 第二大腦 SCHEMA
 
-- 生效：2026-12-12（v1.5.0）；2026-12-16 修訂（v2.4.0）：categories 詞彙表、sources 物件格式與留言遮名、私人佇列交接、版本一致性檢查；2026-12-16 再修訂（v2.4.1）：map_entries 詞彙表 v1、決策紀錄文字清理；2026-12-17 修訂（v2.8.0）：知識品質分級與條目完成定義（雙軸分級、主文＋附錄、硬門檻、done 與 publishable 拆狀態）；2026-12-17 再修訂（v2.8.1）：遷移期文字清理、CI Lint 執行方式回寫、purpose.md 補齊；2026-12-17 再修訂（v2.8.2–v2.8.4）：推前 L2 自查硬檢查 Q1–Q8、sources `independent` 與 `reviewed.signoff` 入最小集、平台網域口徑、withheld 登記格式；2026-12-17 再修訂（v2.8.5）：signoff 語意定版、公開範圍 Q9 閘門、宣稱與 draft 現況一致；2026-12-17 再修訂（v2.8.6）：審核漏抓補強 Q2 升級／Q9 擴充／Q10–Q13
+- 生效：2026-12-12（v1.5.0）；2026-12-16 修訂（v2.4.0）：categories 詞彙表、sources 物件格式與留言遮名、私人佇列交接、版本一致性檢查；2026-12-16 再修訂（v2.4.1）：map_entries 詞彙表 v1、決策紀錄文字清理；2026-12-17 修訂（v2.8.0）：知識品質分級與條目完成定義（雙軸分級、主文＋附錄、硬門檻、done 與 publishable 拆狀態）；2026-12-17 再修訂（v2.8.1）：遷移期文字清理、CI Lint 執行方式回寫、purpose.md 補齊；2026-12-17 再修訂（v2.8.2–v2.8.4）：推前 L2 自查硬檢查 Q1–Q8、sources `independent` 與 `reviewed.signoff` 入最小集、平台網域口徑、withheld 登記格式；2026-12-17 再修訂（v2.8.5）：signoff 語意定版、公開範圍 Q9 閘門、宣稱與 draft 現況一致；2026-12-17 再修訂（v2.8.6）：審核漏抓補強 Q2 升級／Q9 擴充／Q10–Q13；2026-12-17 再修訂（v2.8.7）：稽核留痕；2026-12-17 再修訂（v2.8.8）：SYNC 全掃清單；2026-12-17 再修訂（v2.8.9）：SYNC 機械檢查腳本與 CI
 - 依據：第二大腦長久架構研究（2026-12-12）與 AI 團隊諮詢（Claude、ChatGPT 獨立回答，Gemini 審查）；使用者 於 2026-12-12 拍板：不搬資料夾、加 aliases、舊頁現在分批補、內容授權 CC BY-SA 4.0、33 條 wikilinks 寫入。
 - 適用對象：Muse、AI 網頁團隊、未來的 CLI 團隊與 DESKTOP APP。任何 agent 寫入第二大腦前先讀本檔、index.md 與 purpose.md（目的與品質原則）。
 
@@ -288,6 +288,7 @@ advisory（警告不硬擋，碼尾 W）：Q5W frontmatter 出現 YEN；Q8W 平�
 3. **逐領處置**：逐領須有一個處置——merge（附簽核結論與證據）／修正後簽（列缺口）／暫不 merge（理由、下一步、負責人）／已被取代關閉（指取代的 PR 與 merge commit）／待作者回覆／待維護者決定。無處置 = SYNC 未完成。
 4. **無漏領確認**：結尾對帳「開掃 N 領 = 處置 N 領」，兩邊編號逐領對；收尾前再重掃一次 open PR，SYNC 期間新開的加入清單處置；對不起來就停下來回報，不得宣稱同步完成。
 5. **留痕**：清單與逐領處置寫入相關 PR 的 review／comment（跨 repo 彙總寫在主 PR），傳話只講「SYNC 看最新更新」，審查內容不經傳話承載；未查的明標未查，未查不等於沒問題。`knowledge_quality_gate` 與 `llm_wiki_maintain` 兩領技能的 SYNC 清單與本節同口徑，改一處須同步三處。
+6. **機械檢查（2026-12-17 定，v2.8.9）**：`scripts/check_sync_prs.py` 全掃兩 repo open PR（分頁掃完），逐領判定已處理——阿文（`ychuang1980517-bit`）有 review（非 PENDING）或 issue／review comment 留痕，或掛 `sync:` 前綴處理狀態 label（如 `sync:waiting-author`、`sync:waiting-maintainer`、`sync:superseded`）；未處理逐領輸出 FAIL 並 exit 1。每日排程 `.github/workflows/sync-check.yml`（09:00 Asia/Taipei）跑嚴格模式 FAIL 提醒；PR CI 跑 `--warn-only` 只提醒不擋（避免新 PR 因其他未處理 PR 被擋死），並排除本領 PR。歷史對帳用 `--numbers 80,81,82`；離線測試 `scripts/test_check_sync_prs.py`。腳本只讀不寫：不自動留言、不自動掛 label，處置仍由人／agent 依上列 1–5 執行並留痕。機械檢查只驗「有無留痕或狀態」，不驗處置品質。
 
 ## Ingest / Query / Lint 流程
 

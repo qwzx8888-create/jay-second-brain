@@ -1,6 +1,6 @@
 # jay-second-brain 第二大腦總目錄
 
-> 版本：v2.8.8（2026-12-17 SYNC 全掃清單定案：SYNC 先全掃兩 repo open PR 逐領列清單、review／comment 全查、逐領處置、無漏領對帳，結論 PR comment 留痕；72 頁全 draft publishable false，L2 達標 1 篇蔡阿信，餘 71 篇 L1 待人工簽核）｜本頁是入口，先讀這頁、`SCHEMA.md` 與 `purpose.md`，再點進各檔案。
+> 版本：v2.8.9（2026-12-17 SYNC 機械檢查上線：scripts/check_sync_prs.py 全掃兩 repo open PR，逐領須有阿文 review/comment 留痕或 sync: 處理狀態 label，未處理 FAIL，每日排程嚴格檢查、PR CI warn-only 提醒；72 頁全 draft publishable false，L2 達標 1 篇蔡阿信，餘 71 篇 L1 待人工簽核）｜本頁是入口，先讀這頁、`SCHEMA.md` 與 `purpose.md`，再點進各檔案。
 > 本 repo 為公開可讀的 draft 知識庫：72 頁全數 draft、publishable false，尚未人工簽核定稿；狀態欄「公開 draft」指可讀與誠實標級，不等於已驗證定稿。內容授權 CC BY-SA 4.0（見 `LICENSE`）。
 
 > **2026-12-17 品質檢討說明（收尾更新）**：台灣文化 43 篇擴寫全數簽 L1 入庫 merge（敏感三篇維持 L1／FU、draft、publishable false，異說並列，未升 L2）；連同批次 5 新增 9 篇，台灣文化共 52 篇，L2 達標 1 篇（蔡阿信範本，L2×FU、publishable false 待人工簽核），其餘 51 篇 L1 待人工簽核、draft、publishable false。舊「待補／待重寫」口徑已由擴寫入庫取代，狀態欄統一標 L1 待簽核。歷史維持誠實標級、異說並列入附錄，不為升 L2 硬找官方證據背書；AI 科技由阿文先推 L2。
