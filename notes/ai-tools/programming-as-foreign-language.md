@@ -8,44 +8,59 @@ sources:
     url: https://www.gvm.com.tw/article/112681
     accessed: 2026-12-16
     type: article
+    independent: true
   - title: 翻轉教育／LINE TODAY 轉載整理（含校方對照觀點）
     url: https://today.line.me/tw/v3/article/QwLkmqg
     accessed: 2026-12-16
     type: article
+    independent: false
   - title: Stanford Digital Economy Lab 2026-01-29 簡報草稿（DRAFT，ADP 資料至 2025-09）
     url: https://thedocs.worldbank.org/en/doc/caacf11a204418727a4640f724bbf3f9-0070062026/original/Ruyu-2.pdf
     accessed: 2026-12-16
     type: other
+    independent: true
   - title: Stanford Digital Economy Lab 修訂版工作論文摘要（2026-08-12，ADP 資料至 2026-06）
     url: https://digitaleconomy.stanford.edu/news/canariesaug26/
     accessed: 2026-12-16
     type: article
+    independent: false
   - title: 美國勞工統計局 BLS 就業投射 2024–34（2026-07-16 發布）
     url: https://www.bls.gov/opub/ted/2026/artificial-intelligence-information-technology-and-employment-2024-34.htm
     accessed: 2026-12-16
     type: dataset
+    independent: true
   - title: 美國勞工統計局 BLS 職業展望手冊 軟體開發者 2025–35 投射
     url: https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm
     accessed: 2026-12-16
     type: dataset
+    independent: false
   - title: NOWnews 報導 104 人力銀行校系明燈圖鑑與薪資統計（媒體轉述，2026-08-17）
     url: https://www.nownews.com/amp/news/6866682
     accessed: 2026-12-16
     type: article
+    independent: false
   - title: 資訊系畢業生每年僅2千人投入資安（ETtoday 轉述立法院質詢與數位產業署調查，2026-12-07）
     url: https://www.ettoday.net/news/20261207/3284694.htm
     accessed: 2026-12-17
     type: article
+    independent: false
 reviewed:
-  by: 阿文開原文查核（2026-12-17）；待 YEN 人工簽核，未簽核
+  by: 阿文開原文查核（2026-12-17）；待使用者人工簽核，未簽核
   at: 2026-12-17
-status: active
+status: draft
 stale_after: 2027-01-17
 lang: zh-TW
 created: 2026-12-16
+quality:
+  level: L1
+  fact_level: F3
+  publishable: false
+updated: 2026-12-17
 ---
 
 # 程式當外文學：程世嘉選系論述與反例
+
+> ⚠️ 待簽核：本篇未經維護者人工簽核，`quality.level: L1`、`publishable: false`、`status: draft`；簽核前不作定版或公開宣稱，內容以查證日期與附錄等級為準。
 
 > 本頁是公開論述的整理與批判，本頁不作選系建議。
 
@@ -70,15 +85,27 @@ iKala 共同創辦人暨執行長程世嘉於 2024 年 5 月公開發文並受�
 
 ## 反例與成立條件
 
-比喻在技能層成立、學科層斷裂：想做演算法、系統、資安、AI 模型或硬體整合的人，數學、作業系統、資料結構等基礎難以靠通識取代；如同外文系不只是學外文，資工系也不只是 coding，還含計算理論與工程方法。跨領域也不是自動加分——沒有任一領域達到可雇用深度時，雜學可能變成每樣都不精，主張需補「一深一廣」。另有倖存者偏誤：主張者本身具資管背景與創業經歷，「不必念資工」對已擁有技術資本的人成本較低。主張較成立的條件是：學生已有領域興趣與專長、目標是用 AI 放大本業而非成為系統建造者，且能以通識或自學取得足夠的程式與 AI 素養。耐久的方法部分——不跟風選系、先問應用場域再學工具、AI 作通識、一深一廣、用實習與作品驗證——可與 [[mcp-skill-tools-summary]] 的工具學習討論互連；錄取分數、失業率、薪資等數據則易過時，須標日期。
+比喻在技能層成立、學科層斷裂：想做演算法、系統、資安、AI 模型或硬體整合的人，數學、作業系統、資料結構等基礎難以靠通識取代；如同外文系不只是學外文，資工系也不只是 coding，還含計算理論與工程方法。跨領域也不是自動加分——沒有任一領域達到可雇用深度時，雜學可能變成每樣都不精，主張需補「一深一廣」。另有倖存者偏誤：主張者本身具資管背景與創業經歷，「不必念資工」對已擁有技術資本的人成本較低。主張較成立的條件是：學生已有領域興趣與專長、目標是用 AI 放大本業而非成為系統建造者，且能以通識或自學取得足夠的程式與 AI 素養。耐久的方法部分——不跟風選系、先問應用場域再學工具、AI 作通識、一深一廣、用實習與作品驗證——可與 [[notes/ai-tools/mcp-skill-tools-summary]] 的工具學習討論互連；錄取分數、失業率、薪資等數據則易過時，須標日期。
 
 ## 台灣端補強：資安人才落差與證據缺口（現況查證）
 
 原頁指出台灣端最大的證據缺口是缺乏公開連續的科系別失業率序列；2026 年 12 月的一則報導提供了另一種台灣數據，性質同樣要先講清。ETtoday 2026-12-07 報導立法院教育及文化委員會質詢：立委林宜瑾指出台灣資訊相關科系每年畢業約 1.7 萬人，真正投入資安產業的僅約 2,000 人，並引述數位產業署 2023 年「資安產業人才需求推估調查」，58.2% 廠商表示人才不足，原因包括人力需求增加但供給不足、畢業生缺乏實務經驗的產學落差、國內資安就業環境不佳與人才流失率高 [ETtoday 報導][pro1]。這組數字是媒體轉述質詢與調查的二手層級（F3），且「投入資安」是特定產業的流向，不是資工畢業生整體就業率；它能支持的結論只有「特定領域存在產學落差與供給不足」，不能支持「資工沒前途」或「不必念資工」任一方向。
 
-把台灣與美國數據並列時，結構差異仍是關鍵：美國 BLS 投射與 Stanford 工作論文談的是軟體開發者與 AI 高暴露職業的總體變化，台灣的半導體與硬體供應鏈使韌體、IC、系統整合與資安的需求結構不同，美國數字不能直接搬用。程世嘉論述的成立條件因此再收緊一條：主張「程式當外文學」對想用 AI 放大本業的人較成立；但對資安、系統、硬體整合這類需要深厚基礎且台灣供給不足的領域，「一深」的深度恰恰是稀缺價值，通識式學習不足以替代。這與原頁「技能層成立、學科層斷裂」的判讀一致，也提醒選系討論要先分清目標產業，再談學位價值。工具學習的耐久方法見 [[mcp-skill-tools-summary]]。
+把台灣與美國數據並列時，結構差異仍是關鍵：美國 BLS 投射與 Stanford 工作論文談的是軟體開發者與 AI 高暴露職業的總體變化，台灣的半導體與硬體供應鏈使韌體、IC、系統整合與資安的需求結構不同，美國數字不能直接搬用。程世嘉論述的成立條件因此再收緊一條：主張「程式當外文學」對想用 AI 放大本業的人較成立；但對資安、系統、硬體整合這類需要深厚基礎且台灣供給不足的領域，「一深」的深度恰恰是稀缺價值，通識式學習不足以替代。這與原頁「技能層成立、學科層斷裂」的判讀一致，也提醒選系討論要先分清目標產業，再談學位價值。工具學習的耐久方法見 [[notes/ai-tools/mcp-skill-tools-summary]]。
 
 ## 附錄：查證紀錄、矛盾辯論與未裁決
+
+### claim 對帳（主文關鍵主張）
+
+| claim | 來源編號 | 事實等級 |
+|---|---|---|
+| 程世嘉反對跟風轉資工、主張程式當外文學與跨領域 | S1 報導轉述（S2 為整理，independent: false） | F3（論述意見） |
+| AI 已普遍超越初階軟體工程師 | S1 轉述作者觀察，無評測方法 | F3 |
+| 22–25 歲軟體開發者就業自高峰下滑近 20%（簡報草稿版） | S3 Stanford DRAFT 簡報 | F2（分版本引用） |
+| AI 高暴露職業相對反事實基準約低 19%、水準跌約 11%（修訂版） | S4（與 S3 同機構，independent: false） | F2（描述性、非因果） |
+| BLS 投射軟體開發者成長 15.8%（2024–34）下修約 10%（2025–35） | S5、S6 BLS（S6 independent: false） | F1（官方投射） |
+| 資工校友肯定 66.7%、韌體／軟體工程師平均年薪 | S7 轉述 104 調查（independent: false） | F3（媒體轉述） |
+| 資訊科系年畢業約 1.7 萬、投入資安約 2,000 人、58.2% 廠商人才不足 | S8 轉述質詢與調查（independent: false） | F3 |
 
 本附錄目的：保存數據版本與證據等級；本頁不作選系建議。
 
@@ -86,7 +113,7 @@ iKala 共同創辦人暨執行長程世嘉於 2024 年 5 月公開發文並受�
 
 - 2026-12-16 原查核：Claude 論證批判（技能層成立、學科層斷裂；T 型深度；數據標日期）。Stanford 兩版與 BLS 兩版投射分版本登記，104 數字標明媒體轉述。
 - 2026-12-17 補強查核（阿文開原文）：ETtoday 2026-12-07 報導核對 1.7 萬／2,000 人與 58.2% 的出處層級，確認為轉述質詢與數位產業署調查，未找到官方原始發布前維持 F3。
-- 人工簽核：待 YEN 簽核，未簽核；status 維持 draft。
+- 人工簽核：待使用者簽核，未簽核；status 維持 draft。
 
 ### 矛盾辯論與 F 等級
 
@@ -117,3 +144,7 @@ iKala 共同創辦人暨執行長程世嘉於 2024 年 5 月公開發文並受�
 - NOWnews（104 調查轉述，2026-08-17）：https://www.nownews.com/amp/news/6866682
 - 查核日期 2026-12-16；數據段落於 stale_after 前配合新學年度重查。
 [pro1]: https://www.ettoday.net/news/20261207/3284694.htm
+
+## 相關
+
+- [[notes/ai-tools/gradient-descent-to-mingpt]]
