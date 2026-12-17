@@ -48,7 +48,7 @@
 | 23 | 橋頭廟合祀與新市信仰 | `notes/taiwan-culture/qiaotou-temple-xinshi.md` | 公開版（待補） |
 | 24 | 認識「羅妹號」，看懂「斯卡羅」01：清國統治範圍與劃界封山 | `notes/taiwan-culture/rover-incident-qing-rule.md` | 公開版（待補） |
 | 25 | 卓杞篤與李仙得三次會面（南岬之盟） | `notes/taiwan-culture/toketok-le-gendre.md` | 公開版（待補） |
-| 26 | 蔡阿信 | `notes/taiwan-culture/tsai-ah-sin.md` | 公開版（待補） |
+| 26 | 蔡阿信 | `notes/taiwan-culture/tsai-ah-sin.md` | 公開版（L2 範本，交叉簽通過） |
 | 27 | 戰國福摩薩頁面盤點 | `notes/taiwan-culture/tsiankok-formosa-page-survey.md` | 公開版（待重寫） |
 | 28 | 蔣介石生平重述查證 | `notes/taiwan-culture/chiang-kai-shek-reassessment.md` | 公開版（待重寫） |
 | 29 | 扯淡地球史與歷史普及 | `notes/taiwan-culture/cunk-on-earth-discussion.md` | 公開版（待重寫） |
