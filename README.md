@@ -4,10 +4,11 @@
 
 本 repo 只含經公開前驗證的公開內容，私人筆記與對話不在此處。內容授權 CC BY-SA 4.0，見 `LICENSE`；第三方引文依其原授權處理。
 
-## 先讀這兩份
+## 先讀這三份
 
-1. `index.md`：總目錄與入口。
-2. `SCHEMA.md`：格式規範，frontmatter、wikilinks、aliases、來源追溯、過期日等規則。
+1. `index.md`：總目錄與入口，含各頁狀態標示。
+2. `SCHEMA.md`：格式規範，frontmatter、wikilinks、aliases、來源追溯、過期日與知識品質規則。
+3. `purpose.md`：為什麼做這個第二大腦——夢想、分層與品質原則（2026-12-17 補齊）。
 
 ## 結構
 
@@ -17,6 +18,7 @@
 - `notes/ai-tools/`：AI 工具解析
 - `notes/cross-machine/`：跨機整合方法
 - `notes/taiwan-culture/`：台灣歷史文化筆記（categories 分 history／culture／literature／art 四類，兼具多列）
+- `purpose.md`：目的與品質原則
 - `CHANGELOG.md`：版本紀錄
 
 分類用兩層：第一層是 PARA，第二層是主題，不要超過兩層。
