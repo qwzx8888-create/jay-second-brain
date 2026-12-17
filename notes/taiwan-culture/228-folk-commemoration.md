@@ -250,3 +250,8 @@ updated: 2026-12-17
 2. `notes/taiwan-culture/march-massacre-oral-history-1947.md` 公開現行版與擴寫草稿版皆尚無反向連結回本篇，待該篇後續修訂補路徑式反向連結。
 3. `notes/taiwan-culture/taiwan-history-overview.md` 公開現行版有路徑式反向連結，其擴寫草稿版目前無回連，待該篇併入時補路徑式反向連結。
 4. 入向連結明文：`notes/taiwan-culture/taiwan-democracy-songs.md` 連向本篇，公開舊版曾有裸名回連、本草稿未保留，待本篇後續修訂補路徑式正向連結。
+
+## 相關連結
+
+- [[notes/taiwan-culture/chen-cheng-po-farewell-letter|chen-cheng-po-farewell-letter]]
+- [[notes/taiwan-culture/chiang-kai-shek-reassessment|chiang-kai-shek-reassessment]]
