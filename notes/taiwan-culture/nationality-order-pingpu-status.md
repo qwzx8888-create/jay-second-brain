@@ -4,8 +4,7 @@ type: synthesis
 aliases: [國籍命令與平埔身分]
 categories: [taiwan-history]
 sources:
-  - title: "原始貼文（國籍命令與平埔身分）"
-    url: "https://facebook.com/100000865406669/posts/pfbid02FTXdEBJV5ugLPzuoTQQVVxaxPEf867fDGsSJz4FNjMWbgH3gdjuuTigScrPcBQABl/"
+  - title: "Facebook 貼文（公開範圍未核實，連結移除）"
     accessed: 2026-12-16
     type: article
   - title: "原住民族文獻：平埔族的身分認定與變遷"
@@ -18,7 +17,7 @@ reviewed:
 status: active
 lang: zh-TW
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # 國籍命令與平埔身分
@@ -29,6 +28,6 @@ updated: 2026-12-16
 
 ## 出處與回訪
 
-出處：個人／粉專／社團原始貼文，連結 https://facebook.com/100000865406669/posts/pfbid02FTXdEBJV5ugLPzuoTQQVVxaxPEf867fDGsSJz4FNjMWbgH3gdjuuTigScrPcBQABl/ ，回訪入口保留，後續盤點來源全部相關內容。
+出處：Facebook 貼文（公開範圍未核實，連結移除）。
 
 相關：[[taiwan-history-overview]] [[kheh-lang-not-hakka-name]]

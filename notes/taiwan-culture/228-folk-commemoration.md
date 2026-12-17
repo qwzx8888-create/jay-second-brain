@@ -26,6 +26,6 @@ updated: 2026-12-16
 
 ## 出處與回訪
 
-機構頁面：成功大學台灣語文測驗中心「228二二八民俗活動」頁面，連結見 sources；系列活動總入口，疑似回訪入口，後續回訪盤點歷年手冊與報導。
+機構頁面：成功大學台灣語文測驗中心「228二二八民俗活動」頁面，連結見 sources。
 
 相關：[[chou-wan-yao-228-eve]]、[[taiwan-democracy-songs]]、[[taiwan-history-overview]]

@@ -4,8 +4,7 @@ type: synthesis
 aliases: [林宅血案, 家博]
 categories: [taiwan-history]
 sources:
-  - title: "Lâu Thiat Uí 貼文「寫在 228 結束前」（2023-02-28）"
-    url: "https://facebook.com/100000082735992/posts/pfbid02KNaNeHkqKw8K8L3pyyEdnGsSKyX2PPi3zwnUzpQrYcctnHWPb3DBFxtXXaxs3JS3l/"
+  - title: "Facebook 貼文（公開範圍未核實，連結移除）"
     accessed: 2026-12-16
     type: article
   - title: "中央社「促轉會重啟調查林宅血案 今將公布調查報告」（2020-02-17）"
@@ -15,13 +14,15 @@ sources:
 reviewed:
   by: 五家交叉查核（Claude、ChatGPT、Gemini、Grok、Perplexity）並核對原始來源
   at: 2026-12-16
-status: active
+status: draft
 lang: zh-TW
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # 林宅血案、家博與轉型正義
+
+> ⚠️ 證據警示（2026-12-17 P0 止血，status 改 draft）：證據強度不足：核心結論壓縮失真、來源為公布前預告稿而非報告本身、敏感金額主張無來源。待重寫，勿作定論引用。
 
 > 本頁為查核後整理，爭議主張分層標示，不作定論。
 
@@ -31,6 +32,6 @@ updated: 2026-12-16
 
 ## 出處與回訪
 
-個人 Lâu Thiat Uí 貼文「寫在 228 結束前」（2023-02-28），作者頁 https://facebook.com/Lioujewei ，連結見 sources；疑似回訪入口，後續回訪盤點其全部相關貼文。
+個人 貼文作者A 貼文「寫在 228 結束前」（2023-02-28）。Facebook 貼文（公開範圍未核實，連結移除）。
 
 相關：[[taiwan-history-overview]]、[[chang-chao-ying-memoir-228]]、[[chen-cheng-po-farewell-letter]]

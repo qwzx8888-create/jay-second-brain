@@ -4,8 +4,7 @@ type: synthesis
 aliases: [臺灣古地名地圖]
 categories: [taiwan-history]
 sources:
-  - title: "原始貼文（臺灣古地名地圖）"
-    url: "https://facebook.com/100064541957853/posts/pfbid02SYLeR5fwUBRXzXd6BAnTSwu4VMAyq3iw3KzZY8ovqVQDRmEhdFeQVLjdgTqL5GLnl/"
+  - title: "Facebook 貼文（公開範圍未核實，連結移除）"
     accessed: 2026-12-16
     type: article
 reviewed:
@@ -14,7 +13,7 @@ reviewed:
 status: active
 lang: zh-TW
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # 臺灣古地名地圖
@@ -25,6 +24,6 @@ updated: 2026-12-16
 
 ## 出處與回訪
 
-出處：個人／粉專／社團原始貼文，連結 https://facebook.com/100064541957853/posts/pfbid02SYLeR5fwUBRXzXd6BAnTSwu4VMAyq3iw3KzZY8ovqVQDRmEhdFeQVLjdgTqL5GLnl/ ，回訪入口保留，後續盤點來源全部相關內容。
+出處：Facebook 貼文（公開範圍未核實，連結移除）。
 
 相關：[[taiwan-history-overview]] [[kheh-lang-not-hakka-name]]

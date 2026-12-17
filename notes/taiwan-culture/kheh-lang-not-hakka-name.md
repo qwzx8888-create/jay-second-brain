@@ -4,8 +4,7 @@ type: synthesis
 aliases: [客人不是客家人]
 categories: [taiwan-culture]
 sources:
-  - title: "原始貼文（客人不是客家人）"
-    url: "https://facebook.com/100006780498774/posts/pfbid07dDSo4s6fJ6UK8rN7HQWWynRmaaNonWMqxeNstza1iA5Re6DHqHxiWBkmV5waJ4Ll/"
+  - title: "Facebook 貼文（公開範圍未核實，連結移除）"
     accessed: 2026-12-16
     type: article
   - title: "教育部客語辭典：土牛溝"
@@ -18,7 +17,7 @@ reviewed:
 status: active
 lang: zh-TW
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # 客人不是客家人
@@ -29,6 +28,6 @@ updated: 2026-12-16
 
 ## 出處與回訪
 
-出處：個人／粉專／社團原始貼文，連結 https://facebook.com/100006780498774/posts/pfbid07dDSo4s6fJ6UK8rN7HQWWynRmaaNonWMqxeNstza1iA5Re6DHqHxiWBkmV5waJ4Ll/ ，回訪入口保留，後續盤點來源全部相關內容。
+出處：Facebook 貼文（公開範圍未核實，連結移除）。
 
 相關：[[taiwan-history-overview]] [[taiwan-old-place-names-map]]

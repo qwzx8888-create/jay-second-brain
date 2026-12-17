@@ -4,8 +4,7 @@ type: synthesis
 aliases: [普通話與繁體中文的語言政策]
 categories: [taiwan-culture]
 sources:
-  - title: "原始貼文（普通話與繁體中文的語言政策）"
-    url: "https://facebook.com/100000081448570/posts/pfbid0XYjJmCQqS6cpM3oSQCw18G8ZkaqUkmzTxzxBbPixqJfNMkpRhVcWTRvLcJeyg9CMl/"
+  - title: "Facebook 貼文（公開範圍未核實，連結移除）"
     accessed: 2026-12-16
     type: article
   - title: "國家語言發展法第11條（全國法規資料庫）"
@@ -18,7 +17,7 @@ reviewed:
 status: active
 lang: zh-TW
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # 普通話與繁體中文的語言政策
@@ -29,6 +28,6 @@ updated: 2026-12-16
 
 ## 出處與回訪
 
-出處：個人／粉專／社團原始貼文，連結 https://facebook.com/100000081448570/posts/pfbid0XYjJmCQqS6cpM3oSQCw18G8ZkaqUkmzTxzxBbPixqJfNMkpRhVcWTRvLcJeyg9CMl/ ，回訪入口保留，後續盤點來源全部相關內容。
+出處：Facebook 貼文（公開範圍未核實，連結移除）。
 
 相關：[[taiwan-history-overview]] [[mother-tongue-rights-public-services]]

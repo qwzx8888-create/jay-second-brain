@@ -7,21 +7,41 @@ sources:
   - url: https://github.com/Alishahryar1/free-claude-code
     title: free-claude-code (FCC)
     accessed: 2026-12-08
-status: active
+status: draft
 stale_after: 2027-03-12
 lang: zh-TW
 created: 2026-12-08
-updated: 2026-12-12
+updated: 2026-12-17
 ---
 
 # FCC 免費 AI-CLI 團隊整合 — 修正版埠號
 
 > 全文版，照 Notion 原文搬過來，未改寫內容。
-> Notion：https://app.notion.com/p/4300788e64e581c99defe7814a9a84dd?pvs=204
+> Notion 原文（連結移除）。
 > NotebookLM「第二大腦」來源 3｜PARA：Resources｜Status：已整理｜整理日期 2026-12-08
 
 整理日期：2026-12-08，交叉檢查日期：2026-12-08 12\:37-12\:43
 來源：Muse 用網頁搜尋查四套工具官方 README／PyPI，再由 Claude、ChatGPT、Gemini、Grok、Perplexity 五家網頁版交叉檢查同一題，Muse 再對原始來源核對埠號。
+
+## ⚠️ 安全警告（2026-12-17 P0 止血，status 改 draft）
+
+本頁 status 已改為 `draft`：在下列安全設定完成並複核前，不維持 `active`，也不建議照「常駐」建議直接部署。
+
+經原始碼核對，FCC 預設值有暴露風險：
+
+- 預設 `HOST=0.0.0.0`，即監聽所有網路介面，不只本機。
+- 預設驗證關閉（Require API Authentication 未開啟）。
+- 預設 token 為公開值，等同沒有秘密可言。
+
+三者疊加時，服務經 Tailscale／區網可被無認證讀取（例如模型清單端點），同網段或 tailnet 內其他裝置不需憑證即可連上。不要把「端點寫 127.0.0.1」誤讀為「只聽本機」：用戶端連 127.0.0.1 與伺服器監聽範圍是兩回事。
+
+啟用／常駐前必須先完成：
+
+1. 在管理介面（本機 `http://127.0.0.1:8082/admin`）把 Server Host 改成 `127.0.0.1`，只聽本機迴路。
+2. 開啟 Require API Authentication。
+3. 把預設 token 換成自訂的強隨機值（不要沿用公開預設值，不要把新 token 寫進公開筆記或 repo）。
+4. 重啟 `fcc-server`，再從另一台同網段／tailnet 裝置驗證：未帶憑證應連不上或被拒，帶正確憑證的本機用戶端應可正常使用。
+5. 之後每次升級 FCC 後複查這三項設定，預設值可能被新版重置。
 
 ## 結論（已修正）
 
@@ -46,7 +66,7 @@ updated: 2026-12-12
 
 ## 推薦架構
 
-主力：FCC，fcc-server 常駐，fcc-claude 當主力寫碼。
+主力：FCC，fcc-server 常駐（前提：已完成上節安全警告的四步設定並驗證只聽本機、驗證開啟、token 已更換；未完成前不要常駐，也不要對區網／Tailscale 暴露），fcc-claude 當主力寫碼。
 備援：magpie 或 EasyCLIProxyAPI，選一個。把另外的免費帳號或訂閱放進去，做成路由群組，例如 group/daily-coding。FCC 某個供應商回 429 或額度用完時，不用換工具，只要把模型改成那個群組名稱。
 手動開關：CC-SWITCH，平常不開路由，只留著當需要切到付費或特殊供應商時一鍵切過去，切完再切回來。
 啟動順序：一次只開一個閘道。先開 FCC 確認 fcc-claude 能跑，再關掉去試 magpie 或 ECPA，最後決定日常主力。不要兩個閘道同時指同一個 \~/.claude/settings.json。

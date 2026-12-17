@@ -25,10 +25,10 @@ updated: 2026-12-16
 
 > 本頁為查核後整理，爭議主張分層標示，不作定論。留言者遮名。
 
-台灣經濟400年課程錄影頻道，回訪入口。本人頻道無法完全證實，逐單元擷取待回訪。
+台灣經濟400年課程錄影頻道。本人頻道無法完全證實，逐單元內容待查證。
 
 ## 出處與回訪
 
-出處：個人／粉專／社團原始貼文，連結 https://www.youtube.com/channel/UCi1UsMM5fJB7NxO3ieu5c2A ，回訪入口保留，後續盤點來源全部相關內容。
+出處：個人／粉專／社團原始貼文，連結 https://www.youtube.com/channel/UCi1UsMM5fJB7NxO3ieu5c2A 。
 
 相關：[[taiwan-history-overview]] [[wu-tsung-min-taiwan-economy-400-years]]
