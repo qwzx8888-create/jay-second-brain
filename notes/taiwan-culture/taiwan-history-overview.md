@@ -258,6 +258,9 @@ updated: 2026-12-17
 
 ## 相關
 
+- [[notes/taiwan-culture/hsu-hsueh-chi-oral-history|許雪姬台灣史40年與口述歷史]]
+- [[notes/taiwan-culture/indigenous-ancient-script-claim|台灣原住民族古文字主張]]
+- [[notes/taiwan-culture/sinkan-manuscripts|新港文書與新港文]]
 - [[notes/taiwan-culture/keelung-before-spanish|大雞籠：西班牙人來到之前的雞籠]]
 - [[notes/taiwan-culture/formosa-eleven-provinces|社邦時代／福爾摩沙十一郡省]]
 - [[notes/taiwan-culture/rover-incident-qing-rule|羅妹號與清國統治範圍]]

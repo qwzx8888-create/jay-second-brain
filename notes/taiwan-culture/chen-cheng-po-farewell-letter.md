@@ -209,6 +209,7 @@ updated: 2026-12-17
 
 ## 相關
 
+- [[notes/taiwan-culture/march-massacre-oral-history-1947|三月大屠殺口述彙編]]
 - [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
 - [[notes/taiwan-culture/228-folk-commemoration|二二八民間紀念]]
 - [[notes/taiwan-culture/march-8-reinforcements-keelung-1947|三月八日增援基隆]]

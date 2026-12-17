@@ -239,6 +239,7 @@ updated: 2026-12-17
 
 ## 相關
 
+- [[notes/taiwan-culture/taiwan-democracy-songs|台灣民主歌曲歌單與語言政治]]
 - [[notes/taiwan-culture/chou-wan-yao-228-eve|周婉窈與二二八前夕]]
 - [[notes/taiwan-culture/march-massacre-oral-history-1947|1947 三月屠殺口述史]]
 - [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]

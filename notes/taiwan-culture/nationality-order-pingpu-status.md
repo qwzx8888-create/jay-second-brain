@@ -280,6 +280,9 @@ updated: 2026-12-17
 
 ## 相關
 
+- [[notes/taiwan-culture/taiwan-baseball-indigenous-players|台灣棒球與原住民球員]]
+- [[notes/taiwan-culture/indigenous-ancient-script-claim|台灣原住民族古文字主張]]
+- [[notes/taiwan-culture/sinkan-manuscripts|新港文書與新港文]]
 - [[notes/taiwan-culture/pingpu-intermarriage-yeh|平埔原住民與漢人通婚研究]]（反向連結待補：目標檔尚無連回本篇，簽核 publishable 前清零）
 - [[notes/taiwan-culture/formosa-betrayed-guangfu|台灣不是中國光復的！？]]（反向連結待補：目標檔尚無連回本篇，簽核 publishable 前清零）
 - [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]（目標檔已有路徑式反向連結連回本篇）
