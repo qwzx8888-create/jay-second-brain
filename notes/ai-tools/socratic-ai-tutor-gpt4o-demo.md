@@ -48,7 +48,7 @@ lang: zh-TW
 created: 2026-12-16
 quality:
   level: L1
-  fact_level: F2
+  fact_level: FU
   publishable: false
 updated: 2026-12-17
 ---
