@@ -300,3 +300,8 @@ updated: 2026-12-17
 1. `notes/taiwan-culture/mandarin-traditional-chinese-language-policy.md` 擴寫草稿版已有路徑式反向連結回本篇，已雙向，無待補。
 2. `notes/taiwan-culture/taiwan-history-overview.md` 公開現行版有路徑式反向連結，其擴寫草稿版目前無回連，待該篇併入時補路徑式反向連結。
 3. 入向連結明文：`notes/taiwan-culture/taiwan-democracy-songs.md` 連向本篇，本篇目前未連回，是否補正向連結待交叉簽核裁決。
+
+## 相關連結
+
+- [[notes/taiwan-culture/kheh-lang-not-hakka-name|kheh-lang-not-hakka-name]]
+- [[notes/taiwan-culture/lin-panlong-taiwan-classics|lin-panlong-taiwan-classics]]

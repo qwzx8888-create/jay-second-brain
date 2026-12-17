@@ -263,3 +263,8 @@ updated: 2026-12-17
 
 1. `notes/taiwan-culture/taiwan-history-overview.md` 公開現行版與擴寫草稿版皆有路徑式反向連結回本篇，已雙向，無待補。
 2. `notes/taiwan-culture/mother-tongue-rights-public-services.md` 擴寫草稿版已有路徑式反向連結回本篇，已雙向，無待補。
+
+## 相關連結
+
+- [[notes/taiwan-culture/hu-ren-dou|hu-ren-dou]]
+- [[notes/taiwan-culture/lin-panlong-taiwan-classics|lin-panlong-taiwan-classics]]

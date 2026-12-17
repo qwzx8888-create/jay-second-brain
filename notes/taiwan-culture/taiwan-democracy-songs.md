@@ -287,3 +287,7 @@ updated: 2026-12-17
 ## 相關條目
 - [[notes/taiwan-culture/wild-lily-era-520|野百合時代與五二〇：1988 年農民運動到傳真社]]
 - [[notes/taiwan-culture/wild-lily-first-night-1990|野百合首夜：1990 年 3 月 16 日中正紀念堂靜坐]]
+
+## 相關連結
+
+- [[notes/taiwan-culture/cheng-nan-jung-yeh-chu-lan|cheng-nan-jung-yeh-chu-lan]]

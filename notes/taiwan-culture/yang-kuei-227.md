@@ -260,3 +260,7 @@ updated: 2026-12-17
 1. `notes/taiwan-culture/chou-wan-yao-228-eve.md` 擴寫草稿版已有路徑式反向連結回本篇，已雙向，無待補。
 2. `notes/taiwan-culture/taiwan-history-overview.md` 公開現行版有路徑式反向連結，其擴寫草稿版目前無回連，待該篇併入時補路徑式反向連結。
 3. `notes/taiwan-culture/cheng-nan-jung-yeh-chu-lan.md` 公開現行版與擴寫草稿版皆尚無反向連結回本篇，待該篇後續修訂補路徑式反向連結。
+
+## 相關連結
+
+- [[notes/taiwan-culture/march-8-reinforcements-keelung-1947|march-8-reinforcements-keelung-1947]]

@@ -76,7 +76,7 @@ updated: 2026-12-17
 
 > 分級與簽核狀態（SCHEMA v2.8.1）：L1×FU，擴寫草稿。主文關鍵主張逐條對帳見附錄 D；F3 主張在主文明標「轉述等級」、FU 主張主文只用並列／未裁決講法，不壓定論。人工簽核未過（pending cross-sign，待阿文交叉簽核），本篇非 publishable；`status: draft`（L1×FU、未簽核、非 publishable，與分級一致；晉升 active 待交叉簽核裁決）。地名查詢工具與資料庫現況為快變事實，標 as-of 2026-12-17，`stale_after: 2027-06-17`，逾期須回訪更新。
 >
-> 查核方法限制：本篇起點是 2023 年 4 月 27 日一則古蹟主題粉專貼文（粉專公開範圍未核實，連結不入公開版），貼文只有一張黑白臺灣地圖與「臺灣古地名」四字，無圖源、繪製年代與選名標準（起點材料存檔）。圖上完整地名未轉錄、留言顯示 234 則僅讀回 80 則頂層（起點材料存檔），本篇不把該圖當證據，只把留言的古今對照主張逐條拿去機構來源重核；核不到的對照降附錄待核，不寫成事實。四家原始回答未存檔（見附錄 A），前版查核摘要僅數十字摘要。一般留言者遮名；AI 回答本身不作證據。來源編號 S1–S10 對應 frontmatter `sources` 與「出處與回訪」節，`independent` 指不同機構／作者、非互相轉載。
+> 查核方法限制：本篇起點線索公開範圍未核實，僅作線索登記，主文只寫公開來源查證部分，起點詳情見「出處與回訪」節。本篇不把起點圖像當證據，只把古今對照主張逐條拿去機構來源重核；核不到的對照降附錄待核，不寫成事實。四家原始回答未存檔（見附錄 A），前版查核摘要僅數十字摘要。一般留言者遮名；AI 回答本身不作證據。來源編號 S1–S10 對應 frontmatter `sources` 與「出處與回訪」節，`independent` 指不同機構／作者、非互相轉載。
 
 ## 主文
 
@@ -252,3 +252,9 @@ updated: 2026-12-17
 
 ## 相關條目
 - [[notes/taiwan-culture/place-name-changes-1920|鐵道部地名對照表與 1920 年地名改正]]
+
+## 相關連結
+
+- [[notes/taiwan-culture/heritage-preservation-taiwan|heritage-preservation-taiwan]]
+- [[notes/taiwan-culture/keelung-before-spanish|keelung-before-spanish]]
+- [[notes/taiwan-culture/map-1894-qinggang-ao|map-1894-qinggang-ao]]

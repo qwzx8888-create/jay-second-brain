@@ -256,3 +256,7 @@ OCW 28 章章名依序為：第 1 章「現在生活真的很好」、第 2 章�
 
 1. `notes/taiwan-culture/wu-tsung-min-taiwan-economy-400-years.md` 擴寫草稿版已有路徑式反向連結回本篇，已雙向，無待補。
 2. `notes/taiwan-culture/taiwan-history-overview.md` 公開現行版有路徑式反向連結，其擴寫草稿版目前無回連，待該篇併入時補路徑式反向連結。
+
+## 相關連結
+
+- [[notes/taiwan-culture/cunk-on-earth-discussion|cunk-on-earth-discussion]]

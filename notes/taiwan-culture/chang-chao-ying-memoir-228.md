@@ -266,7 +266,7 @@ updated: 2026-12-17
 | 33 | 東本願寺看守所、二二八關押、西寧南路36號 | S10 | F3（單源降級） | 主文 |
 | 34 | 1967遷出拆除、原址獅子林等大樓 | S10 | F3（單源降級） | 主文，附錄B註出入 |
 | 35 | 父親密告被捕、營救、僅二人獲釋、遇林陳 | S13（起點材料）、S3 | FU | 主文未裁決，附錄C |
-| 36 | 成因清單：腳踏車、日產、葛敬恩未證；貪污大方向可證 | S13（起點材料）、S6、S11 | FU／F2 | 主文分層，附錄C |
+| 36 | 成因清單：腳踏車、日產、葛敬恩未證；貪污大方向可證 | S13（起點材料）、S6、S11 | FU／F3 | 主文分層，附錄C |
 
 ### 附錄 E 分級與硬門檻自評（待簽核覆核）
 
@@ -288,3 +288,7 @@ updated: 2026-12-17
 1. `notes/taiwan-culture/higashi-honganji-chang-hsiu-che-228.md` 公開現行版為裸名連結，其擴寫草稿版已有路徑式反向連結，待該篇簽核併入後清零。
 2. `notes/taiwan-culture/taiwan-history-overview.md` 公開現行版有路徑式反向連結，其擴寫草稿版目前無回連，待該篇併入時補路徑式反向連結。
 3. `notes/taiwan-culture/march-massacre-oral-history-1947.md` 公開現行版與擴寫草稿版皆尚無反向連結回本篇，待該篇後續修訂補路徑式反向連結。
+
+## 相關連結
+
+- [[notes/taiwan-culture/lin-family-massacre-james-boag|lin-family-massacre-james-boag]]
