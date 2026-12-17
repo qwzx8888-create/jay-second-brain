@@ -8,23 +8,28 @@ sources:
     title: Desktop Commander MCP 官方 repo（wonderwhy-er）
     type: article
     accessed: 2026-12-17
+    independent: true
   - url: https://desktopcommander.app/help/getting-started/connect-to-gemini
     title: Desktop Commander — Connect to Gemini（官方 Help）
     type: article
     accessed: 2026-12-08
+    independent: false
   - url: https://desktopcommander.app/help/security-privacy/use-safely-limit-access
     title: Desktop Commander 安全使用與限制存取（官方 Help）
     type: article
     accessed: 2026-12-08
+    independent: false
   - url: https://geminicli.com/docs/tools/mcp-server/
     title: Gemini CLI MCP servers 官方文件
     type: article
     accessed: 2026-12-08
+    independent: true
   - url: https://www.hiddenlogiclab.com/reviews/desktop-commander-mcp
     title: Desktop Commander MCP 第三方安全評測（2026-12-01 再驗證）
     type: article
     accessed: 2026-12-08
-status: active
+    independent: true
+status: draft
 stale_after: 2027-01-17
 lang: zh-TW
 quality:
@@ -34,11 +39,13 @@ quality:
 created: 2026-12-08
 updated: 2026-12-17
 reviewed:
-  by: 阿文（2026-12-17 依 v2.8.0 品質標準編譯查核）；人工簽核待 YEN
+  by: 阿文（2026-12-17 依 v2.8.0 品質標準編譯查核）；人工簽核待使用者
   at: 2026-12-17
 ---
 
 # Desktop Commander + MCP 讓 AI 存取本機 — 編譯版
+
+> ⚠️ 待簽核：本篇未經維護者人工簽核，`quality.level: L1`、`publishable: false`、`status: draft`；簽核前不作定版或公開宣稱，內容以查證日期與附錄等級為準。
 
 > 本頁由 2026-12-08 查證報告（原 66KB）編譯精簡：主文是可重用的產品知識與安全結論，來源查證摘要與未裁決事項在附錄。查證方式為公開文件核對，未實際安裝執行。涉及第三人社群貼文的細節已遮名並移除個人目錄結構。
 
@@ -88,6 +95,16 @@ MCP（Model Context Protocol）是開放協定：server 暴露 tools／resources
 - 第三方安全評測：https://www.hiddenlogiclab.com/reviews/desktop-commander-mcp
 
 ## 附錄：來源查證摘要、矛盾與未裁決
+
+### claim 對帳（主文關鍵主張）
+
+| claim | 來源編號 | 事實等級 |
+|---|---|---|
+| Desktop Commander 為 MIT 開源 MCP server、可讀寫檔案與執行終端指令 | S1（S2、S3 同機構，independent: false） | F2 |
+| 本地版 stdio／遠端版 Streamable HTTP 傳輸與資料流向差異 | S1、S2 | F2 |
+| Gemini CLI 免費個人服務 2026-06-18 停止、由 Antigravity CLI 接替 | S4 及公告查證紀錄 | F2 |
+| allowedDirectories／blockedCommands 是護欄不是沙箱 | S3 官方安全文件 | F1（官方原文） |
+| 本地安裝預設 allowedDirectories 為空陣列 | S5 第三方評測＋官方文件對照 | F2 |
 
 ### 來源查證摘要（2026-12-08）
 
