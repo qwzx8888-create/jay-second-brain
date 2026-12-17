@@ -1,124 +1,102 @@
 ---
-title: herdr 角色與自動派工 — 修正版（無內建角色，派工靠 lead 用 CLI）
+title: herdr 角色與自動派工 — 無內建角色，派工靠 lead 用 CLI（編譯版）
 type: synthesis
 aliases: []
 categories: [ai-cli, herdr]
 sources:
   - url: https://herdr.dev/tui/docs/agent-automation/
-    title: herdr agent automation
+    title: herdr agent automation 官方文件
+    type: article
+    accessed: 2026-12-09
+  - url: https://herdr.dev/tui/docs/cli-reference/
+    title: herdr CLI reference 官方文件
+    type: article
     accessed: 2026-12-09
   - url: https://herdr.dev/docs/integrations
-    title: herdr integrations
+    title: herdr integrations 官方文件
+    type: article
     accessed: 2026-12-09
+  - url: https://github.com/herdrdev/herdr
+    title: herdr 官方 repo
+    type: article
+    accessed: 2026-12-17
 status: active
-stale_after: 2027-03-12
+stale_after: 2027-01-17
 lang: zh-TW
 created: 2026-12-09
-updated: 2026-12-13
+updated: 2026-12-17
+reviewed:
+  by: 阿文（2026-12-17 依 v2.8.0 品質標準編譯查核）；人工簽核待 YEN
+  at: 2026-12-17
 ---
 
-# herdr 角色與自動派工 — 修正版（無內建角色，派工靠 lead 用 CLI）
+# herdr 角色與自動派工 — 無內建角色，派工靠 lead 用 CLI（編譯版）
 
-> 全文版，照 Notion 原文搬過來，未改寫內容。
-> Notion：https://app.notion.com/p/4310788e64e581eda370c78a3cd82fa5?pvs=204
-> NotebookLM「第二大腦」來源 5｜PARA：Resources｜Status：已整理｜整理日期 2026-12-09
+> 主文只收 F1／F2 主張（官方文件為據）；顧問共識只作查證線索，不作證據——「五家一致」不等於已確認，確認來自開官方原文。分歧與未實測事項在附錄。
 
-整理日期：2026-12-09，交叉檢查日期：2026-12-09 09\:21-09\:31
-來源：Muse 用網頁搜尋查 herdr 官方文件，再由 Claude、ChatGPT、Gemini、Grok、Perplexity 五家網頁版交叉檢查同一題，Muse 再對原始來源核對指令出處與埠號。
+## 結論
 
-## 結論（已修正）
-
-你的理解是對的：herdr TUI v0.9.5 沒有內建 lead、orchestrator、coder、reviewer 角色設定，也沒有任務佇列或自動派工。這些名字只是使用者給窗格／Agent 取的標籤，派工要靠 lead 這個 Agent 自己用 herdr CLI 指揮其他窗格。五家全部一致。
+herdr TUI（查證時點 v0.9.5）沒有內建 lead／orchestrator／coder／reviewer 角色設定，也沒有任務佇列或自動派工[F2：官方 agent-automation 與 CLI 文件]。這些名字是使用者給窗格／Agent 取的標籤；派工靠被指定為 lead 的 Agent 自己用 herdr CLI 指揮其他窗格。orchestrator 與 lead 是同一回事的兩種叫法，官方沒有這兩個概念。
 
 ## herdr 提供什麼、不提供什麼
 
-提供：工作區／分頁／窗格、working／blocked／idle／done／unknown 狀態顯示、CLI 與 socket API。
-不提供：內建角色、任務佇列、自動分配。官方文件說 herdr 可以當自動化層，一個 Agent 可以幫其他 Agent 開工作、看狀態、收結果，但那個會派工的 lead 是用提示詞教出來的，不是 herdr 變出來的。
+| 提供 | 不提供 |
+|---|---|
+| workspaces／tabs／panes 組織 | 內建角色定義 |
+| working／blocked／idle／done／unknown 狀態顯示 | 任務佇列 |
+| CLI 與 socket API（開窗格、發提示、等狀態、讀輸出） | 自動分配／排程 |
+| Agent 別名（rename）與整合（integration）狀態偵測 | 替你寫 lead 的派工邏輯 |
+
+官方文件定位 herdr 為「自動化層」：一個 Agent 可以幫其他 Agent 開工作、看狀態、收結果，但會派工的 lead 是用提示詞與 skill 教出來的，不是 herdr 內建的[F2]。
 
 ## 名字只是別名
 
-Agent 名稱格式是 \[a-z\]\[a-z0-9\_-\]\{0,31\}，在 live Agent 之間要唯一。名稱是目前窗格裡那個 Agent 的方便別名，Agent 結束、被釋放或被取代時就會清除，不會永久改窗格名字。
+Agent 名稱格式為 `[a-z][a-z0-9_-]{0,31}`，在 live Agent 之間須唯一；名稱是目前窗格 Agent 的方便別名，Agent 結束、被釋放或取代時清除，不永久改窗格名[F2：官方 CLI 文件]。
 
-## 要讓 lead 真的會派工，正確步驟
+## 讓 lead 真的會派工：五個步驟
 
-1. 裝 herdr skill，教 lead 怎麼用 herdr CLI：
-npx skills add herdrdev/herdr --skill herdr -g
-也可以用 herdr --skill 印出隨版本附的 skill 檔，貼進 Agent 的指示。skill 開頭就寫：只有 HERDR\_ENV=1 時才能用 herdr CLI，lead 必須先檢查 test "\$\{HERDR\_ENV:-\}" = 1，不在 herdr 窗格裡就要停下來。
-2. 裝整合（選用，但建議裝）：
-herdr integration install claude
-herdr integration install codex
-整合是讓狀態偵測更精準、讓 herdr 能在重開機後恢復同一個 session，不是取代程序偵測。沒裝整合，herdr 還是會用畫面偵測認 Agent。
-3. 切窗格：窗格要先存在，而且要停在 shell 提示字元。agent start 不會自己建窗格，也不會切窗格、移動版面。
-4. 起名：herdr agent rename w1:p2 reviewer，只對已經被偵測到的 Agent 有效。
-5. 給 lead 提示詞：明講用 herdr 指揮、不要發明 MCP、subagent 或 tmux，角色分工、誰只能寫、誰只能看、做完要回報什麼。
+1. **裝 herdr skill** 教 lead 用 CLI：`npx skills add herdrdev/herdr --skill herdr -g`，或用 `herdr --skill` 印出隨版本附的 skill 檔貼進 Agent 指示。skill 的硬規則：只有 `HERDR_ENV=1` 時才能用 herdr CLI，lead 須先檢查，不在 herdr 窗格內就停下[F2]。
+2. **裝整合**（選用但建議）：`herdr integration install claude`、`herdr integration install codex` 等。整合讓狀態偵測更精準、重開機後恢復同一 session；沒裝整合，herdr 仍用畫面／程序偵測認 Agent[F2：官方 integrations 文件]。
+3. **切窗格**：窗格須先存在且停在 shell 提示字元；`agent start` 不自己建窗格、不切版面。
+4. **起名**：`herdr agent rename <pane> reviewer`，只對已被偵測到的 Agent 有效。
+5. **給 lead 提示詞**：明講用 herdr CLI 指揮、不要發明 MCP／subagent／tmux，寫清角色分工、誰能寫誰只能看、做完回報什麼。
 
-## Perplexity 的質疑是錯的（已對原文核對）
+lead 實際會用的指令（官方 CLI reference）：`agent list`、`pane list`、`pane split`、`agent start --kind <kind> --pane <id>`、`agent prompt --wait --timeout`、`agent wait --until blocked`、`agent read --source recent-unwrapped`、`agent send-keys`，以及一般終端用的 `pane run`／`pane wait-output`／`pane read`[F2]。指令細節隨版本變動，以安裝版 `--help` 與官方文件為準。
 
-Perplexity 說官方文件查不到 herdr integration install，也查不到 npx skills add，這是錯的。Muse 直接開了原文：
+## 兩個已確認的坑
 
-- herdr integration install claude／codex 等，官方 Integrations 頁就有，寫明可以在 herdr 設定裡的 integrations 分頁裝，或手動跑指令。
-- npx skills add herdrdev/herdr --skill herdr -g，官方 Agent skill file 頁就有，寫明用 npx skills 安裝，-g 是全域安裝。
+### FCC 繞過坑
 
-## lead 派工實際會用的指令
+`herdr agent start coder --kind codex` 啟動的是原生 codex——`--kind` 選 canonical executable，會繞過 FCC 本機代理（127.0.0.1:8082）[F2：官方 kind 定義＋架構推論；顧問意見分布見附錄，不作證據]。想走 FCC 的做法：在窗格裡直接打 `fcc-codex`，再由 herdr 以程序／畫面偵測認出、rename 後派工。能否辨識取決於 fcc-codex 最後執行的程序是否為 codex，文件無明確保證、未實測（FU），裝好後要實際跑一次確認。
 
-herdr agent list
-herdr pane list
-herdr pane split --current --direction right --cwd "\$PWD" --no-focus
-herdr agent start reviewer --kind codex --pane \<pane-id>
-herdr agent prompt reviewer "Review the current diff" --wait --timeout 120000
-herdr agent wait reviewer --until blocked --timeout 120000
-herdr agent read reviewer --source recent-unwrapped --lines 120
-herdr agent send-keys reviewer esc
-herdr pane run／herdr pane wait-output／herdr pane read
+### Aider 限制（與多 Agent 頁統一說法）
 
-## orchestrator 和 lead 是同一回事
+Aider 不在 herdr 支援表與 kind 清單內，`agent start --kind` 無法啟動它；狀態可能顯示 unknown 或不顯示，`agent prompt --wait` 依賴狀態變化，可能出現 `agent_prompt_stalled`[F2：官方支援表查無 Aider]。只能改用 `pane run`／`pane wait-output`／`pane read` 當一般終端操作，享受不到整合的精準狀態與自動化。**結論：reviewer 不要用 fcc-aider，用 Codex 或 Claude 類受支援的殼。**[[notes/ai-cli/herdr-multi-agent|herdr 多 Agent 編排]]舊版曾推薦 fcc-aider 當 reviewer，已更正統一。
 
-五家一致：herdr 官方沒有這兩個概念，都是指用 CLI 指揮其他窗格的那個 Agent，只是名字不同。
+## lead 提示詞模板（可直接改用）
 
-## FCC 的坑（已確認）
+> 你是 lead，跑在 herdr 裡面。用 herdr CLI 指揮其他 Agent，不要自己發明 MCP、subagent 或 tmux。先確認 HERDR_ENV=1，不是 1 就停下來回報。再跑 herdr agent list，確認 coder 與 reviewer 在不在。角色：coder 負責寫程式、只有它能改檔案；reviewer 負責看 diff、只給意見不改檔案。任務：（寫一句總任務）。流程：叫 coder 做，做完等它 idle，再叫 reviewer 看；reviewer 有意見就叫 coder 改，改完再看一次。最後回報結果與改了哪些檔案。
 
-herdr agent start coder --kind codex 會啟動原生 codex，因為 --kind 是選 canonical executable，會繞過 FCC 本機代理 127.0.0.1:8082。Claude、Grok、Perplexity、ChatGPT 四家確認，Gemini 語氣較保留，說若未經 FCC 包裝或代理設定，可能繞過。
-想走 FCC 的正確做法：在窗格裡直接打 fcc-codex，再由 herdr 以程序／畫面偵測認出、rename 命名後派工。Perplexity 提醒：能否辨識取決於 fcc-codex 最後執行的程序是否為 codex，文件無明確保證、未實測，裝好後要實際跑一次確認狀態顯示。
+## 出處與回訪
 
-## Aider 的限制
+- Agent automation：https://herdr.dev/tui/docs/agent-automation/
+- CLI reference：https://herdr.dev/tui/docs/cli-reference/
+- Integrations：https://herdr.dev/docs/integrations
+- 官方 repo：https://github.com/herdrdev/herdr
 
-五家一致：herdr 支援表與 kind 清單都沒有 Aider，agent start --kind 無法啟動它。狀態可能顯示 unknown 或不顯示；agent prompt --wait 依賴狀態變化，可能出現 agent\_prompt\_stalled。只能改用 pane run／pane wait-output／pane read 當一般終端機操作，無法享受整合帶來的精準狀態與自動化。reviewer 不要用 fcc-aider，用 Codex 或 Claude 比較順。
+## 附錄：查證紀錄、矛盾與未裁決
 
-## 可以直接貼給 lead 的提示詞模板
+### 查證紀錄
 
-你是 lead，跑在 herdr 裡面。用 herdr CLI 指揮其他 Agent，不要自己發明 MCP、subagent 或 tmux。
-先確認 HERDR\_ENV=1，如果不是 1 就停下來跟我說。再跑 herdr agent list，確認 coder 和 reviewer 在不在。
-角色：
+- 2026-12-09：查官方文件，五家 AI 顧問交叉檢查。顧問共識（無內建角色、派工靠 lead）與官方文件一致，但證據是官方文件本身；舊版寫「五家全部一致」作結論依據，違反「投票不能決定真相」，本次改寫。
+- 顧問錯誤一例：曾有顧問稱官方文件查不到 `herdr integration install` 與 `npx skills add`，開原文後確認兩者皆有官方出處（integrations 頁與 agent-skill 頁）——查不到不等於不存在，須開原文。
+- FCC 繞過坑的顧問意見分布：四家肯定、一家保留。保留意見提醒的辨識問題屬實，已列 FU；主文結論立基於 kind 的官方定義，不立基於票數。
 
-- coder：負責寫程式，只能它改檔案
-- reviewer：負責看 diff，只給意見，不要改檔案
-任務：（寫一句總任務）
-流程：你先叫 coder 做，做完等它 idle，再叫 reviewer 看，reviewer 有意見就叫 coder 改，改完再看一次。最後把結果和改了哪些檔案回報給我。
+### 未裁決清單（FU）
 
-## AI 團隊交叉檢查（2026-12-09 09\:21-09\:31）
-
-五家都在私人電腦 Chrome、同一帳號使用者、免費版開新對話問同一題，都有列來源連結，無登入失效、驗證或額度問題。Perplexity 回答後出現升級至 Pro 推銷卡片，但回答已完成，不影響結果。
-
-- Claude：[（私人對話連結已移除）](（私人對話連結已移除）)
-- ChatGPT：[（私人對話連結已移除）](（私人對話連結已移除）)
-- Gemini：[（私人對話連結已移除）](（私人對話連結已移除）)
-- Grok：[（私人對話連結已移除）](（私人對話連結已移除）)
-- Perplexity：[（私人對話連結已移除）](（私人對話連結已移除）)
-共識：沒有內建角色與自動派工，派工靠 lead 用 CLI。分歧只在細節語氣：FCC 繞過問題以 Claude／Grok／Perplexity 最肯定，Gemini 最保留；integration install 與 npx skills add 的官方出處，僅 Perplexity 明確表示查不到，Muse 對原文後確認兩條指令都有官方出處，Perplexity 是錯的。
-
-## 來源（原始來源優先）
-
-- herdr Agent automation：[https://herdr.dev/tui/docs/agent-automation/](https://herdr.dev/tui/docs/agent-automation/)
-- herdr CLI reference：[https://herdr.dev/tui/docs/cli-reference/](https://herdr.dev/tui/docs/cli-reference/)
-- herdr Agents 支援表：[https://herdr.dev/tui/docs/0.8.2/agents/](https://herdr.dev/tui/docs/0.8.2/agents/)
-- herdr Integrations：[https://herdr.dev/docs/integrations](https://herdr.dev/docs/integrations)
-- herdr Agent skill file：[https://herdr.dev/tui/docs/0.9.4/agent-skill/](https://herdr.dev/tui/docs/0.9.4/agent-skill/)
-- herdr skill 原始檔 v0.9.5：[https://raw.githubusercontent.com/herdrdev/herdr/refs/tags/v0.9.5/skills/herdr/SKILL.md](https://raw.githubusercontent.com/herdrdev/herdr/refs/tags/v0.9.5/skills/herdr/SKILL.md)
-
-## 未來規則
-
-以後所有 AI 網頁回答都要列出來源連結，Muse 再開啟連結確認，免費版 AI 胡說的可能性較高，不能只信總結，也不能只信多數。提問前提本身也可能有誤，要先核對前提再問。
-
+- FU：fcc-* 殼在窗格中啟動後，herdr 程序／畫面偵測的實際辨識率未實測。
+- FU：桌面版（herdr-core 軌）的派工模型是否與 TUI 相同，本頁未查證；本頁結論只適用 TUI。
+- FU：版號 v0.9.5 為 2026-12-15 第三方再查證之最新穩定版（見多 Agent 頁附錄）；新版若新增內建角色／佇列，本頁結論須重查，stale_after 2027-01-17。
 
 ## 相關筆記
 
