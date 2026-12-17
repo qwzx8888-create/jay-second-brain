@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.8.7 — 2026-12-17
+
+- 稽核留痕定案（SCHEMA 新增「稽核留痕」節）：所有稽核紀錄、交叉簽結論一律以 GitHub PR review／comment 留痕，本地 validate 摘要附 comment；全庫審核報告以 PR 說明／comment 記範圍、未查項目與處置；維護者只傳話「SYNC 看最新更新」，審查內容不經傳話承載。理由：2026-12-17 全庫審核實測單日 54 次 merge、中位數 1.7 分鐘，交叉審查在 PR 之外留不下可稽核紀錄。本 PR 即首領留痕示範，結論與證據寫在 PR 說明，待交叉 review 後 merge。
+
 ## v2.8.6 — 2026-12-17
 
 - 審核漏抓補強（對照麻糬全庫審核報告）：`scripts/check_docs.py` 與 knowledge_quality_gate validate 同口徑升級——claim 表全查（非只第一張）、Q2 F2 列須 ≥2 家 independent 發布者（取代 Q2W advisory，範本蔡阿信 FAIL 4 可抓）、Q3 覆蓋率 100% 措辭、Q9 公開範圍未核實摘要入主文、Q10 claim 引未登記內部紀錄／標籤、Q11W signoff 語意、Q12W 規則洩漏與流程指紋（含規則檔掃描）、Q13W stale_after 到期懸崖。全庫實測 backlog 94 項／41 檔，CI warn-only 不擋、推前 scope 硬擋。
