@@ -240,3 +240,6 @@ updated: 2026-12-17
 
 1. `notes/taiwan-culture/taiwan-history-overview.md` 公開現行版與擴寫草稿版皆有路徑式反向連結回本篇，已雙向，無待補。
 2. `notes/taiwan-culture/kheh-lang-not-hakka-name.md` 公開現行版為裸名連結，其擴寫草稿版已有路徑式反向連結，待該篇簽核併入後清零。
+
+## 相關條目
+- [[notes/taiwan-culture/place-name-changes-1920|鐵道部地名對照表與 1920 年地名改正]]

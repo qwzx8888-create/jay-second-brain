@@ -284,3 +284,7 @@ updated: 2026-12-17
 1. `notes/taiwan-culture/taiwan-history-overview.md` 已提及本篇，待確認是否為路徑式連結指向本篇檔案（notes/taiwan-culture/heritage-preservation-taiwan），若為裸中文名待改路徑式。
 2. `notes/taiwan-culture/lost-hundred-taiwan-history.md` 尚無反向連結回本篇，待該篇擴寫批次補路徑式反向連結。
 3. `notes/taiwan-culture/taiwan-old-place-names-map.md` 尚無反向連結回本篇，待該篇擴寫批次補路徑式反向連結。
+
+## 相關條目
+- [[notes/taiwan-culture/place-name-changes-1920|鐵道部地名對照表與 1920 年地名改正]]
+- [[notes/taiwan-culture/cabbage-highland-agriculture|高麗菜爆量與高山農業：產季重疊、榮民農場與超限利用]]

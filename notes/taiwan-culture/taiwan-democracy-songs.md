@@ -280,3 +280,7 @@ updated: 2026-12-17
 1. `notes/taiwan-culture/228-folk-commemoration.md` 公開舊版曾有裸名反向連結，其擴寫草稿版目前無回連，待該篇後續修訂補路徑式反向連結。
 2. `notes/taiwan-culture/taiwan-history-overview.md` 公開現行版與擴寫草稿版皆有路徑式反向連結回本篇，已雙向，無待補。
 3. `notes/taiwan-culture/mother-tongue-rights-public-services.md` 公開現行版與擴寫草稿版皆尚無反向連結回本篇，待該篇後續修訂補路徑式反向連結。
+
+## 相關條目
+- [[notes/taiwan-culture/wild-lily-era-520|野百合時代與五二〇：1988 年農民運動到傳真社]]
+- [[notes/taiwan-culture/wild-lily-first-night-1990|野百合首夜：1990 年 3 月 16 日中正紀念堂靜坐]]
