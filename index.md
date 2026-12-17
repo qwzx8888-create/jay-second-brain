@@ -1,7 +1,7 @@
 # jay-second-brain 第二大腦總目錄
 
-> 版本：v2.8.4（2026-12-17 台灣文化擴寫全數簽 L1 入庫、index 狀態同步、4 條 sources private_queue_id 填寫；L2 達標 1 篇蔡阿信，餘 L1 待人工簽核）｜本頁是入口，先讀這頁、`SCHEMA.md` 與 `purpose.md`，再點進各檔案。
-> 本 repo 只含經公開前驗證的公開內容。內容授權 CC BY-SA 4.0（見 `LICENSE`）。
+> 版本：v2.8.5（2026-12-17 全庫審核收尾：README/index 宣稱改與 draft 現況一致、signoff 語意定版、公開範圍 Q9 閘門；72 頁全 draft publishable false，L2 達標 1 篇蔡阿信，餘 71 篇 L1 待人工簽核）｜本頁是入口，先讀這頁、`SCHEMA.md` 與 `purpose.md`，再點進各檔案。
+> 本 repo 為公開可讀的 draft 知識庫：72 頁全數 draft、publishable false，尚未人工簽核定稿；狀態欄「公開 draft」指可讀與誠實標級，不等於已驗證定稿。內容授權 CC BY-SA 4.0（見 `LICENSE`）。
 
 > **2026-12-17 品質檢討說明（收尾更新）**：台灣文化 43 篇擴寫全數簽 L1 入庫 merge（敏感三篇維持 L1／FU、draft、publishable false，異說並列，未升 L2）；連同批次 5 新增 9 篇，台灣文化共 52 篇，L2 達標 1 篇（蔡阿信範本，L2×FU、publishable false 待人工簽核），其餘 51 篇 L1 待人工簽核、draft、publishable false。舊「待補／待重寫」口徑已由擴寫入庫取代，狀態欄統一標 L1 待簽核。歷史維持誠實標級、異說並列入附錄，不為升 L2 硬找官方證據背書；AI 科技由阿文先推 L2。
 
@@ -23,79 +23,79 @@
 
 | # | 標題 | GitHub 路徑 | 狀態 |
 |---|---|---|---|
-| 1 | 如何建立個人第二大腦知識庫 | `notes/second-brain/how-to-build-second-brain.md` | 公開版（L1 待簽核，draft） |
-| 2 | FCC 免費 AI-CLI 團隊整合 | `notes/ai-cli/fcc-team-integration.md` | 公開版（L1 待簽核，draft） |
-| 3 | herdr 多 Agent 編排 | `notes/ai-cli/herdr-multi-agent.md` | 公開版（L1 待簽核，draft） |
-| 4 | herdr 角色與自動派工 | `notes/ai-cli/herdr-roles-dispatch.md` | 公開版（L1 待簽核，draft） |
-| 5 | Tailscale + Herdr 跨機整合 | `notes/cross-machine/tailscale-herdr-muse-chatgpt-antigravity.md` | 公開版（L1 待簽核，draft） |
-| 6 | Desktop Commander + MCP 讓 Gemini 存取本機 | `notes/ai-tools/desktop-commander-mcp-gemini.md` | 公開版（L1 待簽核，draft） |
-| 7 | AI 與人協作 GitHub 指導手冊 | `guides/ai-github-handbook.md` | 公開版（L1 待簽核，draft） |
-| 8 | Taigi Production 台語文生產方法 | `guides/taigi-production/README.md` | 公開版（L1 待簽核，draft） |
-| 9 | SkillOps 三技能精簡對照表 | `notes/ai-tools/skillops-suite-comparison.md` | 公開版（L1 待簽核，draft） |
-| 10 | MCP、Skill 與工具討論摘要 | `notes/ai-tools/mcp-skill-tools-summary.md` | 公開版（L1 待簽核，draft） |
-| 11 | Taigi Production 執行指令 | `guides/taigi-production/Taigi_Production_Runtime_instructions.md` | 公開版（L1 待簽核，draft） |
-| 12 | Taigi Production 規格 v2.0.0 | `guides/taigi-production/Taigi_Production_Specification_v2.0.0_Stable.md` | 公開版（L1 待簽核，draft） |
-| 13 | 台灣歷史總覽 | `notes/taiwan-culture/taiwan-history-overview.md` | 公開版（L1 待簽核，draft） |
-| 14 | 鄭南榕與葉菊蘭——言論自由與轉型正義 | `notes/taiwan-culture/cheng-nan-jung-yeh-chu-lan.md` | 公開版（L1 待簽核，draft） |
-| 15 | 台灣不是中國光復的！？ | `notes/taiwan-culture/formosa-betrayed-guangfu.md` | 公開版（L1 待簽核，draft） |
-| 16 | 社邦時代／福爾摩沙十一郡省 | `notes/taiwan-culture/formosa-eleven-provinces.md` | 公開版（L1 待簽核，draft） |
-| 17 | 許忠信 | `notes/taiwan-culture/hsu-chung-hsin.md` | 公開版（L1 待簽核，draft） |
-| 18 | 日治時期漢文詞彙／戶仁豆 | `notes/taiwan-culture/hu-ren-dou.md` | 公開版（L1 待簽核，draft） |
-| 19 | 石岡一郎與花岡一郎 | `notes/taiwan-culture/ishioka-hanaoka.md` | 公開版（L1 待簽核，draft） |
-| 20 | 大雞籠：西班牙人來到之前的雞籠 | `notes/taiwan-culture/keelung-before-spanish.md` | 公開版（L1 待簽核，draft） |
-| 21 | 立陶宛同意設「台灣代表處」與立陶宛獨立史對照 | `notes/taiwan-culture/lithuania-taiwan-representative-office.md` | 公開版（L1 待簽核，draft） |
-| 22 | 1894 年台灣地圖與「青港澳／蟳管澳／成廣澳」地名考證 | `notes/taiwan-culture/map-1894-qinggang-ao.md` | 公開版（L1 待簽核，draft） |
-| 23 | 橋頭廟合祀與新市信仰 | `notes/taiwan-culture/qiaotou-temple-xinshi.md` | 公開版（L1 待簽核，draft） |
-| 24 | 認識「羅妹號」，看懂「斯卡羅」01：清國統治範圍與劃界封山 | `notes/taiwan-culture/rover-incident-qing-rule.md` | 公開版（L1 待簽核，draft） |
-| 25 | 卓杞篤與李仙得三次會面（南岬之盟） | `notes/taiwan-culture/toketok-le-gendre.md` | 公開版（L1 待簽核，draft） |
-| 26 | 蔡阿信 | `notes/taiwan-culture/tsai-ah-sin.md` | 公開版（L2 範本，交叉簽通過） |
-| 27 | 戰國福摩薩頁面盤點 | `notes/taiwan-culture/tsiankok-formosa-page-survey.md` | 公開版（L1 待簽核，draft） |
-| 28 | 蔣介石生平重述查證 | `notes/taiwan-culture/chiang-kai-shek-reassessment.md` | 公開版（L1 待簽核，draft） |
-| 29 | 扯淡地球史與歷史普及 | `notes/taiwan-culture/cunk-on-earth-discussion.md` | 公開版（L1 待簽核，draft） |
-| 30 | 資料污染：1954綠島新生營照片考證 | `notes/taiwan-culture/data-pollution-green-island-1954.md` | 公開版（L1 待簽核，draft） |
-| 31 | 台灣古蹟保存論述與恆春鯨魚化石 | `notes/taiwan-culture/heritage-preservation-taiwan.md` | 公開版（L1 待簽核，draft） |
-| 32 | 台灣經典與林攀龍 | `notes/taiwan-culture/lin-panlong-taiwan-classics.md` | 公開版（L1 待簽核，draft） |
-| 33 | 失落的台灣歷史百大題材清單 | `notes/taiwan-culture/lost-hundred-taiwan-history.md` | 公開版（L1 待簽核，draft） |
-| 34 | 平埔原住民與漢人通婚研究 | `notes/taiwan-culture/pingpu-intermarriage-yeh.md` | 公開版（L1 待簽核，draft） |
-| 35 | 茶金的商戰與姜阿新 | `notes/taiwan-culture/tea-gold-business-war.md` | 公開版（L1 待簽核，draft） |
-| 36 | 流麻溝十五號觀後感與綠島女政治犯 | `notes/taiwan-culture/untold-herstory-review.md` | 公開版（L1 待簽核，draft） |
-| 37 | 五家 AI 免費版實測紀錄與分工建議 | `guides/ai-team-free-record.md` | 公開版（L1 待簽核，draft） |
-| 38 | 黑熊學院民防包與揹裝原則 | `notes/taiwan-culture/kuma-academy-civil-defense-pack.md` | 公開版（L1 待簽核，draft） |
-| 39 | 林宅血案、家博與轉型正義 | `notes/taiwan-culture/lin-family-massacre-james-boag.md` | 公開版（L1 待簽核，draft） |
-| 40 | 東本願寺與張秀哲二二八被抓經過 | `notes/taiwan-culture/higashi-honganji-chang-hsiu-che-228.md` | 公開版（L1 待簽核，draft） |
-| 41 | 二二八前夕：二二七、二七部隊與紀念 | `notes/taiwan-culture/chou-wan-yao-228-eve.md` | 公開版（L1 待簽核，draft） |
-| 42 | 張超英回憶：宮前町九十番地與二二八 | `notes/taiwan-culture/chang-chao-ying-memoir-228.md` | 公開版（L1 待簽核，draft） |
-| 43 | 陳澄波遺書與和平談判前夕 | `notes/taiwan-culture/chen-cheng-po-farewell-letter.md` | 公開版（L1 待簽核，draft） |
-| 44 | 228 民俗紀念：魷魚糜、教師節與詩人節倡議 | `notes/taiwan-culture/228-folk-commemoration.md` | 公開版（L1 待簽核，draft） |
-| 45 | 楊逵〈二二七慘案真因〉與自由路上藝術節 | `notes/taiwan-culture/yang-kuei-227.md` | 公開版（L1 待簽核，draft） |
-| 46 | 台灣民主歌曲歌單與語言政治 | `notes/taiwan-culture/taiwan-democracy-songs.md` | 公開版（L1 待簽核，draft） |
-| 47 | 普通話與繁體中文的語言政策 | `notes/taiwan-culture/mandarin-traditional-chinese-language-policy.md` | 公開版（L1 待簽核，draft） |
-| 48 | 三月八日援軍登陸基隆 | `notes/taiwan-culture/march-8-reinforcements-keelung-1947.md` | 公開版（L1 待簽核，draft） |
-| 49 | 母語權利與公共服務 | `notes/taiwan-culture/mother-tongue-rights-public-services.md` | 公開版（L1 待簽核，draft） |
-| 50 | 台灣棒球與原住民球員 | `notes/taiwan-culture/taiwan-baseball-indigenous-players.md` | 公開版（L1 待簽核，draft） |
-| 51 | 吳聰敏台灣經濟四百年 | `notes/taiwan-culture/wu-tsung-min-taiwan-economy-400-years.md` | 公開版（L1 待簽核，draft） |
-| 52 | 臺灣古地名地圖 | `notes/taiwan-culture/taiwan-old-place-names-map.md` | 公開版（L1 待簽核，draft） |
-| 53 | 三月大屠殺口述彙編 | `notes/taiwan-culture/march-massacre-oral-history-1947.md` | 公開版（L1 待簽核，draft） |
-| 54 | 吳聰敏課程影音頻道 | `notes/taiwan-culture/wu-tsung-min-youtube-course.md` | 公開版（L1 待簽核，draft） |
-| 55 | 國籍命令與平埔身分 | `notes/taiwan-culture/nationality-order-pingpu-status.md` | 公開版（L1 待簽核，draft） |
-| 56 | 客人不是客家人 | `notes/taiwan-culture/kheh-lang-not-hakka-name.md` | 公開版（L1 待簽核，draft） |
-| 57 | LaMDA 意識爭議與圖靈測試的邊界 | `notes/ai-tools/lamda-consciousness-turing-test.md` | 公開版（L1 待簽核，draft） |
-| 58 | Gemini Notebook（原 NotebookLM）與來源錨定方法 | `notes/ai-tools/gemini-notebook-source-anchored-rag.md` | 公開版（L1 待簽核，draft） |
-| 59 | 《The A.I. Dilemma》論述與證據分級 | `notes/ai-tools/ai-dilemma-discourse-critique.md` | 公開版（L1 待簽核，draft） |
-| 60 | 從梯度下降到 minGPT：讀原始碼學 Transformer | `notes/ai-tools/gradient-descent-to-mingpt.md` | 公開版（L1 待簽核，draft） |
-| 61 | 蘇格拉底式 AI 家教：從 GPT-4o 示範到家教協定 | `notes/ai-tools/socratic-ai-tutor-gpt4o-demo.md` | 公開版（L1 待簽核，draft） |
-| 62 | OpenAI 與 Johansson 聲音爭議：同意、相似與聲音權利 | `notes/ai-tools/johansson-voice-dispute.md` | 公開版（L1 待簽核，draft） |
-| 63 | 程式當外文學：程世嘉選系論述與反例 | `notes/ai-tools/programming-as-foreign-language.md` | 公開版（L1 待簽核，draft） |
+| 1 | 如何建立個人第二大腦知識庫 | `notes/second-brain/how-to-build-second-brain.md` | 公開 draft（L1 待簽核，draft） |
+| 2 | FCC 免費 AI-CLI 團隊整合 | `notes/ai-cli/fcc-team-integration.md` | 公開 draft（L1 待簽核，draft） |
+| 3 | herdr 多 Agent 編排 | `notes/ai-cli/herdr-multi-agent.md` | 公開 draft（L1 待簽核，draft） |
+| 4 | herdr 角色與自動派工 | `notes/ai-cli/herdr-roles-dispatch.md` | 公開 draft（L1 待簽核，draft） |
+| 5 | Tailscale + Herdr 跨機整合 | `notes/cross-machine/tailscale-herdr-muse-chatgpt-antigravity.md` | 公開 draft（L1 待簽核，draft） |
+| 6 | Desktop Commander + MCP 讓 Gemini 存取本機 | `notes/ai-tools/desktop-commander-mcp-gemini.md` | 公開 draft（L1 待簽核，draft） |
+| 7 | AI 與人協作 GitHub 指導手冊 | `guides/ai-github-handbook.md` | 公開 draft（L1 待簽核，draft） |
+| 8 | Taigi Production 台語文生產方法 | `guides/taigi-production/README.md` | 公開 draft（L1 待簽核，draft） |
+| 9 | SkillOps 三技能精簡對照表 | `notes/ai-tools/skillops-suite-comparison.md` | 公開 draft（L1 待簽核，draft） |
+| 10 | MCP、Skill 與工具討論摘要 | `notes/ai-tools/mcp-skill-tools-summary.md` | 公開 draft（L1 待簽核，draft） |
+| 11 | Taigi Production 執行指令 | `guides/taigi-production/Taigi_Production_Runtime_instructions.md` | 公開 draft（L1 待簽核，draft） |
+| 12 | Taigi Production 規格 v2.0.0 | `guides/taigi-production/Taigi_Production_Specification_v2.0.0_Stable.md` | 公開 draft（L1 待簽核，draft） |
+| 13 | 台灣歷史總覽 | `notes/taiwan-culture/taiwan-history-overview.md` | 公開 draft（L1 待簽核，draft） |
+| 14 | 鄭南榕與葉菊蘭——言論自由與轉型正義 | `notes/taiwan-culture/cheng-nan-jung-yeh-chu-lan.md` | 公開 draft（L1 待簽核，draft） |
+| 15 | 台灣不是中國光復的！？ | `notes/taiwan-culture/formosa-betrayed-guangfu.md` | 公開 draft（L1 待簽核，draft） |
+| 16 | 社邦時代／福爾摩沙十一郡省 | `notes/taiwan-culture/formosa-eleven-provinces.md` | 公開 draft（L1 待簽核，draft） |
+| 17 | 許忠信 | `notes/taiwan-culture/hsu-chung-hsin.md` | 公開 draft（L1 待簽核，draft） |
+| 18 | 日治時期漢文詞彙／戶仁豆 | `notes/taiwan-culture/hu-ren-dou.md` | 公開 draft（L1 待簽核，draft） |
+| 19 | 石岡一郎與花岡一郎 | `notes/taiwan-culture/ishioka-hanaoka.md` | 公開 draft（L1 待簽核，draft） |
+| 20 | 大雞籠：西班牙人來到之前的雞籠 | `notes/taiwan-culture/keelung-before-spanish.md` | 公開 draft（L1 待簽核，draft） |
+| 21 | 立陶宛同意設「台灣代表處」與立陶宛獨立史對照 | `notes/taiwan-culture/lithuania-taiwan-representative-office.md` | 公開 draft（L1 待簽核，draft） |
+| 22 | 1894 年台灣地圖與「青港澳／蟳管澳／成廣澳」地名考證 | `notes/taiwan-culture/map-1894-qinggang-ao.md` | 公開 draft（L1 待簽核，draft） |
+| 23 | 橋頭廟合祀與新市信仰 | `notes/taiwan-culture/qiaotou-temple-xinshi.md` | 公開 draft（L1 待簽核，draft） |
+| 24 | 認識「羅妹號」，看懂「斯卡羅」01：清國統治範圍與劃界封山 | `notes/taiwan-culture/rover-incident-qing-rule.md` | 公開 draft（L1 待簽核，draft） |
+| 25 | 卓杞篤與李仙得三次會面（南岬之盟） | `notes/taiwan-culture/toketok-le-gendre.md` | 公開 draft（L1 待簽核，draft） |
+| 26 | 蔡阿信 | `notes/taiwan-culture/tsai-ah-sin.md` | 公開 draft（L2 範本，交叉簽通過） |
+| 27 | 戰國福摩薩頁面盤點 | `notes/taiwan-culture/tsiankok-formosa-page-survey.md` | 公開 draft（L1 待簽核，draft） |
+| 28 | 蔣介石生平重述查證 | `notes/taiwan-culture/chiang-kai-shek-reassessment.md` | 公開 draft（L1 待簽核，draft） |
+| 29 | 扯淡地球史與歷史普及 | `notes/taiwan-culture/cunk-on-earth-discussion.md` | 公開 draft（L1 待簽核，draft） |
+| 30 | 資料污染：1954綠島新生營照片考證 | `notes/taiwan-culture/data-pollution-green-island-1954.md` | 公開 draft（L1 待簽核，draft） |
+| 31 | 台灣古蹟保存論述與恆春鯨魚化石 | `notes/taiwan-culture/heritage-preservation-taiwan.md` | 公開 draft（L1 待簽核，draft） |
+| 32 | 台灣經典與林攀龍 | `notes/taiwan-culture/lin-panlong-taiwan-classics.md` | 公開 draft（L1 待簽核，draft） |
+| 33 | 失落的台灣歷史百大題材清單 | `notes/taiwan-culture/lost-hundred-taiwan-history.md` | 公開 draft（L1 待簽核，draft） |
+| 34 | 平埔原住民與漢人通婚研究 | `notes/taiwan-culture/pingpu-intermarriage-yeh.md` | 公開 draft（L1 待簽核，draft） |
+| 35 | 茶金的商戰與姜阿新 | `notes/taiwan-culture/tea-gold-business-war.md` | 公開 draft（L1 待簽核，draft） |
+| 36 | 流麻溝十五號觀後感與綠島女政治犯 | `notes/taiwan-culture/untold-herstory-review.md` | 公開 draft（L1 待簽核，draft） |
+| 37 | 五家 AI 免費版實測紀錄與分工建議 | `guides/ai-team-free-record.md` | 公開 draft（L1 待簽核，draft） |
+| 38 | 黑熊學院民防包與揹裝原則 | `notes/taiwan-culture/kuma-academy-civil-defense-pack.md` | 公開 draft（L1 待簽核，draft） |
+| 39 | 林宅血案、家博與轉型正義 | `notes/taiwan-culture/lin-family-massacre-james-boag.md` | 公開 draft（L1 待簽核，draft） |
+| 40 | 東本願寺與張秀哲二二八被抓經過 | `notes/taiwan-culture/higashi-honganji-chang-hsiu-che-228.md` | 公開 draft（L1 待簽核，draft） |
+| 41 | 二二八前夕：二二七、二七部隊與紀念 | `notes/taiwan-culture/chou-wan-yao-228-eve.md` | 公開 draft（L1 待簽核，draft） |
+| 42 | 張超英回憶：宮前町九十番地與二二八 | `notes/taiwan-culture/chang-chao-ying-memoir-228.md` | 公開 draft（L1 待簽核，draft） |
+| 43 | 陳澄波遺書與和平談判前夕 | `notes/taiwan-culture/chen-cheng-po-farewell-letter.md` | 公開 draft（L1 待簽核，draft） |
+| 44 | 228 民俗紀念：魷魚糜、教師節與詩人節倡議 | `notes/taiwan-culture/228-folk-commemoration.md` | 公開 draft（L1 待簽核，draft） |
+| 45 | 楊逵〈二二七慘案真因〉與自由路上藝術節 | `notes/taiwan-culture/yang-kuei-227.md` | 公開 draft（L1 待簽核，draft） |
+| 46 | 台灣民主歌曲歌單與語言政治 | `notes/taiwan-culture/taiwan-democracy-songs.md` | 公開 draft（L1 待簽核，draft） |
+| 47 | 普通話與繁體中文的語言政策 | `notes/taiwan-culture/mandarin-traditional-chinese-language-policy.md` | 公開 draft（L1 待簽核，draft） |
+| 48 | 三月八日援軍登陸基隆 | `notes/taiwan-culture/march-8-reinforcements-keelung-1947.md` | 公開 draft（L1 待簽核，draft） |
+| 49 | 母語權利與公共服務 | `notes/taiwan-culture/mother-tongue-rights-public-services.md` | 公開 draft（L1 待簽核，draft） |
+| 50 | 台灣棒球與原住民球員 | `notes/taiwan-culture/taiwan-baseball-indigenous-players.md` | 公開 draft（L1 待簽核，draft） |
+| 51 | 吳聰敏台灣經濟四百年 | `notes/taiwan-culture/wu-tsung-min-taiwan-economy-400-years.md` | 公開 draft（L1 待簽核，draft） |
+| 52 | 臺灣古地名地圖 | `notes/taiwan-culture/taiwan-old-place-names-map.md` | 公開 draft（L1 待簽核，draft） |
+| 53 | 三月大屠殺口述彙編 | `notes/taiwan-culture/march-massacre-oral-history-1947.md` | 公開 draft（L1 待簽核，draft） |
+| 54 | 吳聰敏課程影音頻道 | `notes/taiwan-culture/wu-tsung-min-youtube-course.md` | 公開 draft（L1 待簽核，draft） |
+| 55 | 國籍命令與平埔身分 | `notes/taiwan-culture/nationality-order-pingpu-status.md` | 公開 draft（L1 待簽核，draft） |
+| 56 | 客人不是客家人 | `notes/taiwan-culture/kheh-lang-not-hakka-name.md` | 公開 draft（L1 待簽核，draft） |
+| 57 | LaMDA 意識爭議與圖靈測試的邊界 | `notes/ai-tools/lamda-consciousness-turing-test.md` | 公開 draft（L1 待簽核，draft） |
+| 58 | Gemini Notebook（原 NotebookLM）與來源錨定方法 | `notes/ai-tools/gemini-notebook-source-anchored-rag.md` | 公開 draft（L1 待簽核，draft） |
+| 59 | 《The A.I. Dilemma》論述與證據分級 | `notes/ai-tools/ai-dilemma-discourse-critique.md` | 公開 draft（L1 待簽核，draft） |
+| 60 | 從梯度下降到 minGPT：讀原始碼學 Transformer | `notes/ai-tools/gradient-descent-to-mingpt.md` | 公開 draft（L1 待簽核，draft） |
+| 61 | 蘇格拉底式 AI 家教：從 GPT-4o 示範到家教協定 | `notes/ai-tools/socratic-ai-tutor-gpt4o-demo.md` | 公開 draft（L1 待簽核，draft） |
+| 62 | OpenAI 與 Johansson 聲音爭議：同意、相似與聲音權利 | `notes/ai-tools/johansson-voice-dispute.md` | 公開 draft（L1 待簽核，draft） |
+| 63 | 程式當外文學：程世嘉選系論述與反例 | `notes/ai-tools/programming-as-foreign-language.md` | 公開 draft（L1 待簽核，draft） |
 
-| 64 | 鐵道部地名對照表與 1920 年地名改正 | `notes/taiwan-culture/place-name-changes-1920.md` | 公開版（L1 待簽核，draft） |
-| 65 | 野百合時代與五二〇：1988 年農民運動到傳真社 | `notes/taiwan-culture/wild-lily-era-520.md` | 公開版（L1 待簽核，draft） |
-| 66 | 野百合首夜：1990 年 3 月 16 日中正紀念堂靜坐 | `notes/taiwan-culture/wild-lily-first-night-1990.md` | 公開版（L1 待簽核，draft） |
-| 67 | 228 條福爾摩沙課綱／島嶼文題材清單：南島觀史的倡議與證據分層 | `notes/taiwan-culture/austronesian-view-curriculum.md` | 公開版（L1 待簽核，draft） |
-| 68 | 高麗菜爆量與高山農業：產季重疊、榮民農場與超限利用 | `notes/taiwan-culture/cabbage-highland-agriculture.md` | 公開版（L1 待簽核，draft） |
-| 69 | 獅頭社事件（1875）：牡丹社事件後的大龜文社戰役 | `notes/taiwan-culture/shitoushe-incident-1875.md` | 公開版（L1 待簽核，draft） |
-| 70 | 許雪姬台灣史40年與口述歷史 | `notes/taiwan-culture/hsu-hsueh-chi-oral-history.md` | 公開版（L1 待簽核，draft） |
-| 71 | 台灣原住民族古文字主張 | `notes/taiwan-culture/indigenous-ancient-script-claim.md` | 公開版（L1 待簽核，draft） |
-| 72 | 新港文書與新港文 | `notes/taiwan-culture/sinkan-manuscripts.md` | 公開版（L1 待簽核，draft） |
+| 64 | 鐵道部地名對照表與 1920 年地名改正 | `notes/taiwan-culture/place-name-changes-1920.md` | 公開 draft（L1 待簽核，draft） |
+| 65 | 野百合時代與五二〇：1988 年農民運動到傳真社 | `notes/taiwan-culture/wild-lily-era-520.md` | 公開 draft（L1 待簽核，draft） |
+| 66 | 野百合首夜：1990 年 3 月 16 日中正紀念堂靜坐 | `notes/taiwan-culture/wild-lily-first-night-1990.md` | 公開 draft（L1 待簽核，draft） |
+| 67 | 228 條福爾摩沙課綱／島嶼文題材清單：南島觀史的倡議與證據分層 | `notes/taiwan-culture/austronesian-view-curriculum.md` | 公開 draft（L1 待簽核，draft） |
+| 68 | 高麗菜爆量與高山農業：產季重疊、榮民農場與超限利用 | `notes/taiwan-culture/cabbage-highland-agriculture.md` | 公開 draft（L1 待簽核，draft） |
+| 69 | 獅頭社事件（1875）：牡丹社事件後的大龜文社戰役 | `notes/taiwan-culture/shitoushe-incident-1875.md` | 公開 draft（L1 待簽核，draft） |
+| 70 | 許雪姬台灣史40年與口述歷史 | `notes/taiwan-culture/hsu-hsueh-chi-oral-history.md` | 公開 draft（L1 待簽核，draft） |
+| 71 | 台灣原住民族古文字主張 | `notes/taiwan-culture/indigenous-ancient-script-claim.md` | 公開 draft（L1 待簽核，draft） |
+| 72 | 新港文書與新港文 | `notes/taiwan-culture/sinkan-manuscripts.md` | 公開 draft（L1 待簽核，draft） |
 
 入口與規範檔：`README.md`（repo 說明）、`SCHEMA.md`（frontmatter 與寫入規範）、`purpose.md`（目的與品質原則）、`CHANGELOG.md`（版本紀錄）、`LICENSE`（CC BY-SA 4.0）。
 
