@@ -7,29 +7,43 @@ sources:
   - url: https://www.mol.gov.tw/1607/1632/1633/99195/post
     title: 勞動部最低工資審議新聞稿（自 116 年 1 月 1 日起月薪 30,900 元、時薪 205 元）
     accessed: 2026-12-15
+    type: other
   - url: https://claude.ai
     title: Claude 官方入口
     accessed: 2026-12-15
+    type: other
   - url: https://chatgpt.com
     title: ChatGPT 官方入口
     accessed: 2026-12-15
+    type: other
   - url: https://gemini.google.com
     title: Gemini 官方入口
     accessed: 2026-12-15
+    type: other
   - url: https://grok.com
     title: Grok 官方入口
     accessed: 2026-12-15
+    type: other
   - url: https://www.perplexity.ai
     title: Perplexity 官方入口
     accessed: 2026-12-15
+    type: other
+  - title: About the transition from Gems to skills（Gemini Apps Help，Google 官方）
+    url: https://support.google.com/gemini/answer/18560919?hl=en-IN
+    accessed: 2026-12-17
+    type: article
+  - title: Gemini Gems Are Removed December 17（PromptSaver，依 Google 說明頁整理）
+    url: https://promptsaver.com/blog/gemini-gems-to-skills
+    accessed: 2026-12-17
+    type: article
 reviewed:
-  by: Muse
-  at: 2026-12-15
+  by: Muse（阿文；2026-12-15 實測彙整，2026-12-17 開 Google 官方說明頁核對 Gems 移除；維護者人工簽核待補）
+  at: 2026-12-17
 status: active
-stale_after: 2027-03-15
+stale_after: 2027-01-17
 lang: zh-TW
 created: 2026-12-15
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # 五家 AI 免費版實測紀錄與分工建議
@@ -60,6 +74,20 @@ updated: 2026-12-16
 | Gemini | Google 生態、技能（SKILL） | 模式「自動」為免費預設，較強模式皆帶鎖。Gem 已轉為「技能」，新增 Gem 已停用；技能要在每個對話前以 @ 選用，可疊加。用量頁有目前用量與每週上限百分比。連結直接讀取在 Level 3 實測失敗。 |
 | Grok | X 搜尋、快速查證 | 模型「快速」為免費預設，自動／專家／重型需要 SuperGrok。總覽頁有 Weekly included usage 百分比。X 搜尋實測可用、無付費牆，回來的是摘要，重要結論要回 X 原文核對。 |
 | Perplexity | 查證、附來源連結 | 預設模型免費可用，11 個具名模型全帶鎖，點下去是升級窗，證實免費版真的不能用。快速搜尋無限制；專業搜尋額度兩處記載不一致：2026-12-11 實測畫面顯示每天 5 次，2026-12-15 外部查核 Perplexity Help Center 方案表則記每天 3 次，不寫成固定規則，以當下畫面與官方方案表為準。本次實測未找到用量畫面。 |
+
+## Gemini Gems 移除與備份警告（2026-12-17 查證，F1）
+
+Google 官方說明頁（Gemini Apps Help「About the transition from Gems to skills」，2026-12-17 開原文核對）明載：個人 Google 帳號（18 歲以上）Gems 於 **2026-11-17 轉為唯讀**（可開啟、不可使用／編輯／新增），**2026-12-17 自 Gemini Apps 移除**，之後無法再存取；Workspace 商業／企業／非營利帳號 2027-03、教育帳號 2027-06 才轉換。移除時 Google 會自動把 Gem 重建為 skill，支援的知識檔案與分享權限一併轉移。來源：https://support.google.com/gemini/answer/18560919?hl=en-IN
+
+**備份警告（附檔不會全部跟著走）：**
+
+- skill 檔案總量上限 **100 MB**；超過時自動移除最大檔案直到符合上限。
+- 以下檔案類型不轉移：GitHub 檔案、音訊、影片、舊版 Office（.doc／.xls／.ppt）、壓縮檔（.zip／.tar／.7z／.rar／.gz／.tgz）。
+- 個人帳號須在 **2026-12-17 之前**自行下載不轉移的檔案；移除後 Gem 與其檔案在 Gemini Apps 內不再可用，無法補下載。
+- 多數 Gem 預設工具（Create video、Create music、Canvas、Deep Research、Guided Learning）目前不支援 skill。
+- 操作原則：不要把任何 AI 平台的專案／Gem／技能附檔當唯一副本；指令與知識檔案在本機或知識庫留一份，平台轉換只當便利，不當備份。本文 Level 2 實測「技能附檔曾讀不到」即為前兆，附檔型技能寫入後要開新對話驗證讀得到。
+
+二手整理（PromptSaver，2026-12-15 更新，依 Google 說明頁）與官方頁日期一致，作旁證：https://promptsaver.com/blog/gemini-gems-to-skills
 
 ## Level 0 盤點（2026-12-11 18:03–18:08）
 
@@ -188,8 +216,8 @@ Level 7 不是再問一題，而是用真實任務跑完整流程：把 Level 0 
 
 ## 維護責任與複查流程
 
-- **維護者**：本文由知識庫維護者負責維護（不列私人姓名與聯絡方式）。維護者負責追蹤本文的 stale_after（2027-03-15）與各家重大改版訊息。
-- **複查時機**：最遲於 stale_after（2027-03-15）之前完成一次複查；若任一家出現重大改版（介面、模型、額度算法、免費邊界或方案表變更），應提前複查，不等到期。
+- **維護者**：本文由知識庫維護者負責維護（不列私人姓名與聯絡方式）。維護者負責追蹤本文的 stale_after（2027-01-17）與各家重大改版訊息。
+- **複查時機**：最遲於 stale_after（2027-01-17）之前完成一次複查；若任一家出現重大改版（介面、模型、額度算法、免費邊界或方案表變更），應提前複查，不等到期。
 - **複查範圍**：至少重跑 Level 0（盤點）、Level 5（額度管理）與 Level 6（交叉檢查 SOP）；Level 6 複查時應換題目，避免只重複同一題。
 - **複查方法**：開啟各家官方來源（官方入口、Help Center 方案表等）與當下畫面逐項核對；數字不一致時並列記載並標日期，不寫成固定規則。複查後更新本文的實測日期、百分比、額度與價格數字，舊數字保留日期標示或移除，不冒充現況；同時更新 frontmatter 的 updated 與 stale_after。
 - **核准門檻**：一般數字更新由維護者直接修訂並記錄；重大改版（結論、定位或分工建議改變）須經知識庫擁有者核准後才發布。公開前仍須走 Level 7 的公開盤點。
@@ -212,7 +240,7 @@ Level 7 不是再問一題，而是用真實任務跑完整流程：把 Level 0 
 - Level 2 個人化驗證中，Claude、ChatGPT、Gemini 三家因全域指示已有相同內容，屬非完全隔離（全域污染），重測時應改用與全域指示不同的測試語。
 - Gemini 技能附檔曾讀不到，疑為捷徑而非本體；附檔型技能需逐一開新對話驗證。
 - Gemini GitHub 連接器入口在 2026-12-14 清單中找不到，暫不處理，需要時再查。
-- 各家模型名稱、額度算法、價格與免費邊界會變動；本指南 stale_after 為 2027-03-15，屆時或有重大改版時應依「維護責任與複查流程」複查 Level 0、Level 5 與 Level 6。
+- 各家模型名稱、額度算法、價格與免費邊界會變動；本指南 stale_after 為 2027-01-17（2026-12-17 自三個月縮短為一個月：AI 工具頁波動快，Gems 移除即為例），屆時或有重大改版時應依「維護責任與複查流程」複查 Level 0、Level 5 與 Level 6。
 - 本指南只涵蓋五家免費版網頁版實測，不涵蓋付費方案、API、CLI 團隊與桌面應用程式。
 
 ### v1.1 待補清單
@@ -223,3 +251,16 @@ Level 7 不是再問一題，而是用真實任務跑完整流程：把 Level 0 
 - 查詢鏡像工具評估：評估索引／查詢鏡像工具在分工中的定位，細節不寫入公開版。
 - 撞牆訊息紀錄：各家額度耗盡時的訊息原文與重設時刻，有畫面證據才補。
 - 個人化完全隔離重測：以與全域指示不同的測試語重跑 Level 2。
+
+
+## 出處與回訪
+
+- Google 官方（Gems 轉 skills）：https://support.google.com/gemini/answer/18560919?hl=en-IN
+- 勞動部最低工資新聞稿（Level 6 原文）：https://www.mol.gov.tw/1607/1632/1633/99195/post
+- 五家官方入口見 frontmatter sources（入口只證明服務存在，不證明額度與功能細節，細節以本文實測日期標示為準）。
+
+## 附錄：查證紀錄與未裁決（事實等級低於主文）
+
+- 查證紀錄：2026-12-11 至 2026-12-15 五家免費版實測（Level 0–6）；2026-12-17 開 Google 官方說明頁核對 Gems 移除日期、100 MB 上限與不轉移檔案清單（F1），二手整理一篇作旁證（F2 合計）。
+- 矛盾並列：Perplexity 專業搜尋額度實測畫面（每天 5 次）與 Help Center 方案表（每天 3 次）不一致，未裁決，不寫成固定規則。
+- 未裁決（FU）：①skill 呼叫方式官方頁寫「輸入 `/`（即將改為 `@`）」，本文實測記以 @ 選用，兩說並列，以當下畫面為準；②Claude／Perplexity 用量畫面本次未找到，不宣稱不存在；③維護者人工簽核待補。
