@@ -96,3 +96,5 @@ MCP（Model Context Protocol）讓 AI 客戶端以標準方式連接外部工具
 - [[notes/ai-tools/skillops-suite-comparison|SkillOps 三技能對照表]]
 - [[notes/ai-tools/desktop-commander-mcp-gemini|Desktop Commander + MCP]]
 - [[notes/second-brain/how-to-build-second-brain|如何建立個人第二大腦]]
+- [[notes/ai-tools/gradient-descent-to-mingpt|從梯度下降到 minGPT：讀原始碼學 Transformer]]
+- [[notes/ai-tools/programming-as-foreign-language|程式當外文學：程世嘉選系論述與反例]]

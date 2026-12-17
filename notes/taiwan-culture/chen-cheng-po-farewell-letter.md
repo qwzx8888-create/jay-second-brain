@@ -30,6 +30,8 @@ updated: 2026-12-17
 
 ## 出處與回訪
 
+- 來源連結（frontmatter sources 首筆）：https://collections.culture.tw/Object?RNO=MjAxNi4wNDAuMDAwMQ==&SYSUID=11
+
 個人 貼文作者A 貼文「陳澄波遺書予囝婿蒲添生」。Facebook 貼文（公開範圍未核實，連結移除）。
 
-相關：[[taiwan-history-overview]]、[[lin-family-massacre-james-boag]]
+相關：[[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]、[[notes/taiwan-culture/lin-family-massacre-james-boag|林宅血案、家博與轉型正義]]

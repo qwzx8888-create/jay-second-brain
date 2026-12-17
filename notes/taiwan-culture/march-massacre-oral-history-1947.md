@@ -30,9 +30,11 @@ updated: 2026-12-17
 
 ## 出處與回訪
 
+- 來源連結（frontmatter sources 首筆）：http://228memorialmuseum.gov.taipei/cp.aspx?n=A672EB3DBE05B336
+
 出處：Facebook 貼文（公開範圍未核實，連結移除）。
 
-相關：[[taiwan-history-overview]] [[march-8-reinforcements-keelung-1947]]
+相關：[[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]] [[notes/taiwan-culture/march-8-reinforcements-keelung-1947|三月八日援軍登陸基隆]]
 
 ## 附錄：修正註記（2026-12-17 P0 止血）
 

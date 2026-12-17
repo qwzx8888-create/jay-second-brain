@@ -125,3 +125,6 @@ reviewed:
 
 - [[notes/ai-tools/mcp-skill-tools-summary|MCP、Skill 與工具討論摘要]]
 - [[notes/ai-tools/skillops-suite-comparison|SkillOps 三技能對照表]]
+- [[guides/ai-team-free-record|五家 AI 免費版實測紀錄與分工建議]]
+- [[notes/ai-tools/ai-dilemma-discourse-critique|《The A.I. Dilemma》論述與證據分級]]
+- [[notes/ai-tools/gemini-notebook-source-anchored-rag|Gemini Notebook（原 NotebookLM）與來源錨定方法（RAG 類比）]]

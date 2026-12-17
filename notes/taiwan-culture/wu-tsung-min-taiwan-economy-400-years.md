@@ -30,6 +30,8 @@ updated: 2026-12-17
 
 ## 出處與回訪
 
+- 來源連結（frontmatter sources 首筆）：https://isbn.ncl.edu.tw/NEW_ISBNNet/main_DisplayRecord_Popup.php?&Pact=view&Pkey=1111230*0014&KeepThis=true&TB_iframe=true&width=780&height=400
+
 出處：Facebook 貼文（公開範圍未核實，連結移除）。
 
-相關：[[taiwan-history-overview]] [[wu-tsung-min-youtube-course]]
+相關：[[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]] [[notes/taiwan-culture/wu-tsung-min-youtube-course|吳聰敏課程影音頻道]]

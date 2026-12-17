@@ -30,9 +30,11 @@ updated: 2026-12-17
 
 ## 出處與回訪
 
+- 來源連結（frontmatter sources 首筆）：https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A3%92%E7%90%83%E5%8F%B2
+
 出處：Facebook 貼文（公開範圍未核實，連結移除）。
 
-相關：[[taiwan-history-overview]] [[taiwan-history-overview]]
+相關：[[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]] [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
 
 ## 附錄：修正註記（2026-12-17 P0 止血）
 

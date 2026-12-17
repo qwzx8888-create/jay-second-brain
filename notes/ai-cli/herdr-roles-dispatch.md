@@ -102,3 +102,4 @@ Aider 不在 herdr 支援表與 kind 清單內，`agent start --kind` 無法啟�
 
 - [[notes/ai-cli/herdr-multi-agent|herdr 多 Agent 編排]]
 - [[notes/ai-cli/fcc-team-integration|FCC 免費 AI-CLI 團隊整合]]
+- [[notes/cross-machine/tailscale-herdr-muse-chatgpt-antigravity|Tailscale + herdr 跨裝置 AI 協作 — 編譯版（通用情境）]]

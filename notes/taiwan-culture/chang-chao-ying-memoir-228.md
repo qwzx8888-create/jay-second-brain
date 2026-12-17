@@ -32,9 +32,11 @@ updated: 2026-12-17
 
 ## 出處與回訪
 
+- 來源連結（frontmatter sources 首筆）：https://jinwenlib.just.edu.tw/bookDetail.do?id=66930
+
 個人 段X宇 轉貼《宮前町九十番地》摘錄（2023-03-01）。Facebook 貼文（公開範圍未核實，連結移除）。
 
-相關：[[higashi-honganji-chang-hsiu-che-228]]、[[lin-family-massacre-james-boag]]、[[taiwan-history-overview]]
+相關：[[notes/taiwan-culture/higashi-honganji-chang-hsiu-che-228|東本願寺與張秀哲二二八被抓經過]]、[[notes/taiwan-culture/lin-family-massacre-james-boag|林宅血案、家博與轉型正義]]、[[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
 
 ## 附錄：修正註記（2026-12-17 P0 止血）
 

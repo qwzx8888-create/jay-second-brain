@@ -52,7 +52,7 @@ updated: 2026-12-17
 > 定位說明：本文暫以「實測紀錄與分工建議」為題，只整理已完成的實測與由此得出的分工建議；完整的精通操作手冊留待 v1.1 補齊，本文不宣稱已涵蓋全部操作細節。
 > 範圍：Claude、ChatGPT、Gemini、Grok、Perplexity 五家免費版網頁版，2026-12-11 至 2026-12-15 以免費版帳號實測。
 > 注意：模型名稱、額度百分比、重設時間與價格都是快變事實，本文一律標明實測日期，不把舊數字當成現況；使用前請以各家當下畫面為準。AI 自述（例如模型自稱名稱）不當成已證實事實，投票也不能決定真相。單次、單題的成功只證明該次該題的結果，不推論為普遍能力。
-> 相關頁面：[[AI 與人協作 GitHub 指導手冊]]、[[如何建立個人第二大腦知識庫 — 六家 AI 共識整理]]
+> 相關頁面：[[guides/ai-github-handbook|AI 與人協作 GitHub 指導手冊]]、[[notes/second-brain/how-to-build-second-brain|如何建立個人第二大腦知識庫 — 六家 AI 共識整理]]
 
 ## 結論先行
 
@@ -264,3 +264,10 @@ Level 7 不是再問一題，而是用真實任務跑完整流程：把 Level 0 
 - 查證紀錄：2026-12-11 至 2026-12-15 五家免費版實測（Level 0–6）；2026-12-17 開 Google 官方說明頁核對 Gems 移除日期、100 MB 上限與不轉移檔案清單（F1），二手整理一篇作旁證（F2 合計）。
 - 矛盾並列：Perplexity 專業搜尋額度實測畫面（每天 5 次）與 Help Center 方案表（每天 3 次）不一致，未裁決，不寫成固定規則。
 - 未裁決（FU）：①skill 呼叫方式官方頁寫「輸入 `/`（即將改為 `@`）」，本文實測記以 @ 選用，兩說並列，以當下畫面為準；②Claude／Perplexity 用量畫面本次未找到，不宣稱不存在；③維護者人工簽核待補。
+
+## 相關條目
+
+- [[notes/ai-tools/gemini-notebook-source-anchored-rag|Gemini Notebook（原 NotebookLM）與來源錨定方法（RAG 類比）]]
+- [[notes/ai-tools/johansson-voice-dispute|OpenAI 與 Johansson 聲音爭議：同意、相似與聲音權利]]
+- [[notes/ai-tools/lamda-consciousness-turing-test|LaMDA 意識爭議與圖靈測試的邊界]]
+- [[notes/ai-tools/socratic-ai-tutor-gpt4o-demo|蘇格拉底式 AI 家教：從 GPT-4o 示範到家教協定]]

@@ -103,3 +103,4 @@ herdr 是編排層，與 FCC、magpie、ECPA、CC-SWITCH 等模型供給／代�
 - [[notes/ai-cli/herdr-roles-dispatch|herdr 角色與自動派工]]
 - [[notes/ai-cli/fcc-team-integration|FCC 免費 AI-CLI 團隊整合]]
 - [[notes/cross-machine/tailscale-herdr-muse-chatgpt-antigravity|Tailscale 跨機整合]]
+- [[notes/ai-tools/mcp-skill-tools-summary|MCP、Skill 與工具討論摘要 — 方法萃取（2026-12-12 快照，draft）]]

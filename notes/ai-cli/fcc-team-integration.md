@@ -109,3 +109,4 @@ CLI 分工（評估建議）：主力殼做規劃與重構，快速殼做小改�
 - [[notes/ai-cli/herdr-multi-agent|herdr 多 Agent 編排]]
 - [[notes/ai-cli/herdr-roles-dispatch|herdr 角色與自動派工]]
 - [[notes/cross-machine/tailscale-herdr-muse-chatgpt-antigravity|Tailscale 跨機整合]]
+- [[notes/ai-tools/mcp-skill-tools-summary|MCP、Skill 與工具討論摘要 — 方法萃取（2026-12-12 快照，draft）]]

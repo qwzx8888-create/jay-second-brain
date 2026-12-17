@@ -121,3 +121,4 @@ reviewed:
 - [[notes/ai-cli/herdr-multi-agent|herdr 多 Agent 編排]]
 - [[notes/ai-cli/herdr-roles-dispatch|herdr 角色與自動派工]]
 - [[notes/ai-tools/desktop-commander-mcp-gemini|Desktop Commander + MCP]]
+- [[notes/ai-cli/fcc-team-integration|FCC 免費 AI-CLI 團隊整合 — 紙上評估與安全警告（draft）]]

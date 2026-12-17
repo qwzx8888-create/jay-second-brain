@@ -28,6 +28,8 @@ updated: 2026-12-17
 
 ## 出處與回訪
 
+- 來源連結（frontmatter sources 首筆）：https://ihc.cip.gov.tw/EJournal/EJournalCat/51
+
 出處：Facebook 貼文（公開範圍未核實，連結移除）。
 
-相關：[[taiwan-history-overview]] [[kheh-lang-not-hakka-name]]
+相關：[[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]] [[notes/taiwan-culture/kheh-lang-not-hakka-name|客人不是客家人]]

@@ -30,4 +30,4 @@ updated: 2026-12-17
 - Facebook 貼文（公開範圍未核實，連結移除）
 
 ## 相關
-- [[台灣歷史總覽]]
+- [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]

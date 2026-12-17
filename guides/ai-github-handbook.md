@@ -147,4 +147,8 @@ Codespaces 是雲端託管開發環境，以 dev container 檔案做 configurati
 - **權限風險（F3）**：PR／issue 隱藏指令劫持 CI agent 的案例來自 2026 年第三方研究整理，主文只採其防禦原則（最小權限、workflow 變更逐行審、fork 不給 secret），案例細節待開原文再入主文。
 - **未裁決清單**：①各 AI coding 工具現行版本／價格官方核對；②Codespaces／Actions 現行額度；③維護者人工簽核（硬門檻第 4 項）待補，簽核前本篇分級為 L2 候選、非 publishable 定版宣稱。
 
-相關頁面：[[五家 AI 免費版實測紀錄與分工建議]]
+相關頁面：[[guides/ai-team-free-record|五家 AI 免費版實測紀錄與分工建議]]
+
+## 相關條目
+
+- [[notes/ai-tools/gradient-descent-to-mingpt|從梯度下降到 minGPT：讀原始碼學 Transformer]]

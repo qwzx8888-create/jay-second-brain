@@ -29,7 +29,7 @@ updated: 2026-12-17
 - [「台灣經典」的人、事、物——蔡榮芳《知識人的想望與行徑》與林攀龍（周婉窈推薦，Facebook 貼文）](https://facebook.com/1677205205/posts/pfbid02pFK7xCcjsYPzR8h6Hstv7yDRoEJ9EoJoHmHinjejsXkTriVHBeFW6Yyvah2e1ZYvl/)
 
 ## 相關
-- [[台灣歷史總覽]]
+- [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
 
 ## 附錄：修正註記（2026-12-17 P0 止血）
 

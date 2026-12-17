@@ -31,6 +31,8 @@ updated: 2026-12-16
 
 ## 出處與回訪
 
+- 來源連結（frontmatter sources 首筆）：https://facebook.com/100063469460005/posts/pfbid02LzQr2E9MN9dNbpRcFnTg9BV1aVZP7eA51rzrEsnekbMFdKk9yhXtaTFT1ZH4HCRl/
+
 粉專「阿雞 GLOJ」貼文「台灣製作的民主歌曲推薦徵集」（2023），連結見 sources；作者表示會繼續更新整理。
 
-相關：[[228-folk-commemoration]]、[[taiwan-history-overview]]
+相關：[[notes/taiwan-culture/228-folk-commemoration|228 民俗紀念：魷魚糜、教師節與詩人節倡議]]、[[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]

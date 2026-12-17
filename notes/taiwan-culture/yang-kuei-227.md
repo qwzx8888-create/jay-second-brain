@@ -31,6 +31,8 @@ updated: 2026-12-16
 
 ## 出處與回訪
 
+- 來源連結（frontmatter sources 首筆）：https://facebook.com/100071484453278/posts/pfbid04rgDWP3Vo2EUojEuaUd64MMv1G4NhCpCPZShZfMvd1PMXRMHy9pu4F47E83Mpik9l/
+
 粉專「好民文化行動」貼文「二二八還是二二七」，連結見 sources；自由路上藝術節系列主辦粉專。
 
-相關：[[chou-wan-yao-228-eve]]、[[taiwan-history-overview]]
+相關：[[notes/taiwan-culture/chou-wan-yao-228-eve|二二八前夕：二二七、二七部隊與紀念]]、[[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]

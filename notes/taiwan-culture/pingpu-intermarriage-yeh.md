@@ -29,4 +29,4 @@ updated: 2026-12-16
 - [平埔原住民與漢人通婚有多普遍——葉高華《新史學》論文與族群認定論述（Facebook 貼文）](https://facebook.com/1315217275/posts/pfbid0soHUptax3uLzgiqCmVTVCDg83R1GtZdeDwMUdb4GYj9t1RV2EgUQbsKv8oFYwaNKl/)
 
 ## 相關
-- [[台灣歷史總覽]]
+- [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]

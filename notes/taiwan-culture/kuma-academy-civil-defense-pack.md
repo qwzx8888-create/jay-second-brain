@@ -33,9 +33,11 @@ updated: 2026-12-17
 
 ## 出處與回訪
 
+- 來源連結（frontmatter sources 首筆）：https://facebook.com/100075864113287/posts/pfbid02FEyAmdsJUrGhYAVGY9V8y1ffgzZytSL23KWFEKhqz2EMM3ixkWXmuqbkj6ujidyHl/
+
 粉專「黑熊學院」貼文（2022-12-22），連結見 sources；粉專系列。
 
-相關：[[taiwan-history-overview]]
+相關：[[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
 
 ## 附錄：修正註記（2026-12-17 P0 止血）
 

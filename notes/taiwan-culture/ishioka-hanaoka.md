@@ -32,7 +32,9 @@ updated: 2026-12-16
 - 留言婦聯會數字（5 萬戶、390 億等）各家不一、不可直接採用，僅作留言史觀記錄。
 
 ## 出處與回訪
+- 來源連結（frontmatter sources 首筆）：https://facebook.com/100002405527117/posts/pfbid0dXoKt3KVxJ5h7rjtTbSJLxfzoksNPfU6FLHkD1BfY3wwufpqqiAj2TPaHvcXwLnxl/
+
 國家圖書館臺灣歷史人物小傳「花岡一郎」；霧社事件研究；蔣中正振武學校紀錄（1908–1910）。
 
 ## 相關
-- [[台灣歷史總覽]]
+- [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]

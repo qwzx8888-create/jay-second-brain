@@ -28,6 +28,8 @@ updated: 2026-12-16
 
 ## 出處與回訪
 
+- 來源連結（frontmatter sources 首筆）：https://ctlt.twl.ncku.edu.tw/taiwan/228/
+
 機構頁面：成功大學台灣語文測驗中心「228二二八民俗活動」頁面，連結見 sources。
 
-相關：[[chou-wan-yao-228-eve]]、[[taiwan-democracy-songs]]、[[taiwan-history-overview]]
+相關：[[notes/taiwan-culture/chou-wan-yao-228-eve|二二八前夕：二二七、二七部隊與紀念]]、[[notes/taiwan-culture/taiwan-democracy-songs|台灣民主歌曲歌單與語言政治]]、[[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]

@@ -32,7 +32,9 @@ updated: 2026-12-16
 - 粉專本人親自經營無平台認證佐證；回訪／授權走服務處、立法院、成大公開管道，揭露政治身分。
 
 ## 出處與回訪
+- 來源連結（frontmatter sources 首筆）：https://facebook.com/hsuchunghsin
+
 成大法律系教師頁；台灣新世紀文教基金會履歷表；立法院委員資料；許忠信粉專實查（2026-12-15）；國家圖書館書目（查核引）。
 
 ## 相關
-- [[台灣歷史總覽]]
+- [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]

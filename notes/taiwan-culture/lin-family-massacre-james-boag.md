@@ -34,6 +34,8 @@ updated: 2026-12-17
 
 ## 出處與回訪
 
+- 來源連結（frontmatter sources 首筆）：https://www.cna.com.tw/news/aipl/202002170060.aspx
+
 個人 貼文作者A 貼文「寫在 228 結束前」（2023-02-28）。Facebook 貼文（公開範圍未核實，連結移除）。
 
-相關：[[taiwan-history-overview]]、[[chang-chao-ying-memoir-228]]、[[chen-cheng-po-farewell-letter]]
+相關：[[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]、[[notes/taiwan-culture/chang-chao-ying-memoir-228|張超英回憶：宮前町九十番地與二二八]]、[[notes/taiwan-culture/chen-cheng-po-farewell-letter|陳澄波遺書與和平談判前夕]]

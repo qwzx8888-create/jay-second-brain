@@ -31,5 +31,5 @@ updated: 2026-12-16
 - [失落的台灣歷史百大（實列 200 項）英雄史詩與南島奇幻題材清單（Facebook 貼文）](https://facebook.com/100063748490386/posts/pfbid02hai8FzVfHXVv7B1J4ou3RQjQVmj6eZddKngqPDFwZLrPyQ9Xrwv5VCCobwu1HLrsl/)
 
 ## 相關
-- [[台灣歷史總覽]]
-- [[社邦時代／福爾摩沙十一郡省]]
+- [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
+- [[notes/taiwan-culture/formosa-eleven-provinces|社邦時代／福爾摩沙十一郡省]]

@@ -34,7 +34,9 @@ updated: 2026-12-16
 - 作者政治修辭（華腦、灰姑娘陷阱、台灣獨立只是時間問題、立陶宛為前輩認同等）與留言主權論戰（台澎主權未定、2758、台灣關係法等各方主張）僅作史觀記錄，不作事實結論；立陶宛決策動機以官方經貿多元化說法為據。
 
 ## 出處與回訪
+- 來源連結（frontmatter sources 首筆）：https://facebook.com/100044467688284/posts/pfbid02FUqdpcMnE2m3mr5h7afhxHtsLgyE4bGTLxSiixojuQfu3WyTgPN3DRTpkuUMP6RNl/
+
 外交部 2021-07-20 宣布與 11-18 開館（Taipei Times／CNA 轉述）；立陶宛公投官方數字（投票率 84.74%、贊成 90.47%）與一月事件 14 死（Lituanus／立陶宛國會資料）；1942 年中美財政援助協議原文（全國法規資料庫 law.moj.gov.tw，1942-03-21 簽署，5 億美元信用、條款延後）；巴拿馬斷交 2017-06-13（CNA）；成大南榕廣場命名爭議（2013 票選、2014-01-15 校務會議取消命名）。
 
 ## 相關
-- [[台灣歷史總覽]]
+- [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]

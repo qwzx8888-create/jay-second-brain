@@ -30,6 +30,12 @@ updated: 2026-12-17
 
 ## 出處與回訪
 
+- 來源連結（frontmatter sources 首筆）：https://hakkadict.moe.edu.tw/static/resource/建築/113_025_土牛溝.pdf
+
 出處：Facebook 貼文（公開範圍未核實，連結移除）。
 
-相關：[[taiwan-history-overview]] [[taiwan-old-place-names-map]]
+相關：[[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]] [[notes/taiwan-culture/taiwan-old-place-names-map|臺灣古地名地圖]]
+
+## 相關條目
+
+- [[notes/taiwan-culture/nationality-order-pingpu-status|國籍命令與平埔身分]]

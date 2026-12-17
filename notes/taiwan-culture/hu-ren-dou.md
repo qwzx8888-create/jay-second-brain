@@ -38,4 +38,4 @@ updated: 2026-12-16
 - [日治時期漢文詞彙／戶仁豆（Taigisia 社團貼文）](https://facebook.com/groups/Taigisia/permalink/3016597491750754/)
 
 ## 相關
-- [[台灣歷史總覽]]
+- [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]

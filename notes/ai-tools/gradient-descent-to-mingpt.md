@@ -40,13 +40,15 @@ reviewed:
   by: 阿文開原文查核（2026-12-17）；待 YEN 人工簽核，未簽核
   at: 2026-12-17
 status: active
+created: 2026-12-16
+updated: 2026-12-17
 stale_after: 2027-01-17
 lang: zh-TW
 ---
 
 # 從梯度下降到 minGPT：讀原始碼學 Transformer
 
-這頁教一條路：先懂梯度如何算，再讀懂最小 GPT 如何被訓練。minGPT 是教學標本，不是生產實作；骨架不變、配方已變。讀 repo 方法見 [[ai-github-handbook]]，工具脈絡見 [[mcp-skill-tools-summary]]。
+這頁教一條路：先懂梯度如何算，再讀懂最小 GPT 如何被訓練。minGPT 是教學標本，不是生產實作；骨架不變、配方已變。讀 repo 方法見 [[guides/ai-github-handbook|AI 與人協作 GitHub 指導手冊]]，工具脈絡見 [[notes/ai-tools/mcp-skill-tools-summary|MCP、Skill 與工具討論摘要 — 方法萃取（2026-12-12 快照，draft）]]。
 
 ## 第一段：梯度下降與反傳遞
 
@@ -93,7 +95,7 @@ for step in range(3):
     w_t.grad.zero_()   # 清零：梯度預設累加，不清零會把上一步也算進來
 ```
 
-讀 [minGPT repo][gr4] 時把這支片段對照 trainer 的迴圈：清零→前向→loss→backward→step 逐步對應；model 的形狀流動對照 [Zero to Hero 課程][gr5] 由反傳遞建到 GPT 的順序。現況入口則已換代：minGPT 半封存、[nanoGPT][gr6] 標示 deprecated 並指向後繼 [nanochat][gr7]，教學閱讀用 minGPT、要訓練新模型看後繼 repo，兩者不要混為一談。相關工具脈絡見 [[mcp-skill-tools-summary]]，讀 repo 方法見 [[ai-github-handbook]]。
+讀 [minGPT repo][gr4] 時把這支片段對照 trainer 的迴圈：清零→前向→loss→backward→step 逐步對應；model 的形狀流動對照 [Zero to Hero 課程][gr5] 由反傳遞建到 GPT 的順序。現況入口則已換代：minGPT 半封存、[nanoGPT][gr6] 標示 deprecated 並指向後繼 [nanochat][gr7]，教學閱讀用 minGPT、要訓練新模型看後繼 repo，兩者不要混為一談。相關工具脈絡見 [[notes/ai-tools/mcp-skill-tools-summary|MCP、Skill 與工具討論摘要 — 方法萃取（2026-12-12 快照，draft）]]，讀 repo 方法見 [[guides/ai-github-handbook|AI 與人協作 GitHub 指導手冊]]。
 
 ## 附錄：查證紀錄、矛盾辯論與未裁決
 

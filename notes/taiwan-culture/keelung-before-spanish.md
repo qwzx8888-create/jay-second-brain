@@ -33,6 +33,8 @@ updated: 2026-12-16
 8. **地名**：「雞籠」源巴賽語地名音譯（西班牙文 Quilam／Kelang）；「大雞籠嶼」指和平島，雞籠指涉由島／港擴至北台，清代為基隆地區。
 
 ## 出處與回訪
+- 來源連結（frontmatter sources 首筆）：https://www.youtube.com/watch?v=oeP5-ujIE2k
+
 - Borao, *The Spanish Experience in Taiwan 1626-1642*；李毓中譯《西班牙人在艾爾摩沙》
 - 翁佳音《大臺北古地圖考釋》；方豪《臺灣早期史綱》；曹永和《臺灣早期歷史研究》
 - 黃蘭翔〈西班牙時期臺灣的貿易與聚落〉
@@ -49,4 +51,4 @@ updated: 2026-12-16
 - 日商直接到雞籠的證據強度、硫磺貿易量量化，待西班牙帳簿（AGI Contaduría）進一步查證。
 
 ## 相關
-- [[台灣歷史總覽]]
+- [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]

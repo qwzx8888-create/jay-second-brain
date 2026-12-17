@@ -30,6 +30,8 @@ updated: 2026-12-17
 
 ## 出處與回訪
 
+- 來源連結（frontmatter sources 首筆）：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0170143&flno=11
+
 出處：Facebook 貼文（公開範圍未核實，連結移除）。
 
-相關：[[taiwan-history-overview]] [[mandarin-traditional-chinese-language-policy]]
+相關：[[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]] [[notes/taiwan-culture/mandarin-traditional-chinese-language-policy|普通話與繁體中文的語言政策]]

@@ -41,6 +41,8 @@ updated: 2026-12-16
 
 ## 出處與回訪
 
+- 來源連結（frontmatter sources 首筆）：https://gis.rchss.sinica.edu.tw/mapdap/archives/2874/
+
 ## 相關
-- [[台灣歷史總覽]]
-- [[卓杞篤與李仙得三次會面（南岬之盟）]]
+- [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
+- [[notes/taiwan-culture/toketok-le-gendre|卓杞篤與李仙得三次會面（南岬之盟）]]

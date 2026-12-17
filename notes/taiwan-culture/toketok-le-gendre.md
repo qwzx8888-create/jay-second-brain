@@ -36,6 +36,8 @@ updated: 2026-12-16
 
 ## 出處與回訪
 
+- 來源連結（frontmatter sources 首筆）：https://facebook.com/1677205205/posts/pfbid02dVwcLcEGaRuC8GBhJaDARKfNEutrkPUS6JWiZm5pnBNsYmiuYpJ7ChsbgmozXm4tl/
+
 ## 相關
-- [[台灣歷史總覽]]
-- [[認識「羅妹號」，看懂「斯卡羅」01：清國統治範圍與劃界封山]]
+- [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
+- [[notes/taiwan-culture/rover-incident-qing-rule|認識「羅妹號」，看懂「斯卡羅」01：清國統治範圍與劃界封山]]

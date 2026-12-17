@@ -32,7 +32,9 @@ updated: 2026-12-16
 8. 中華民國無具體光復台灣作戰計畫（查核共識）；海軍抗戰損失慘重，數字待海軍史核對。
 
 ## 出處與回訪
+- 來源連結（frontmatter sources 首筆）：https://facebook.com/100009560914734/posts/pfbid0BtuNzibxCabmRPdAFE5Q6BBw7pDCQ5CEX4s34XKXjsCspEZ3wuZjzksucrg1RSgUl/
+
 Kerr 檔案與《Formosa Betrayed》出版資料；FRUS；國史館；一般命令第一號；Easton《China Maritime Report No.42》（2024）；USNI Naval History 2024；KAKEN Kerr 研究；監察院孫立人案；前衛出版社出版沿革。
 
 ## 相關
-- [[台灣歷史總覽]]
+- [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]

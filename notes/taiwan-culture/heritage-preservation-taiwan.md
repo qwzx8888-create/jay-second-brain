@@ -30,7 +30,7 @@ updated: 2026-12-17
 - [台灣古蹟與古生物遺跡保存不受重視——後殖民與「中華民國 3.0」論述（蔡依橙的閱讀筆記，Facebook 貼文）](https://facebook.com/100063505729998/posts/pfbid04zsFnM1Vamup9Xfm1xrgmmqumB9SCrBHmdYioJgnJXADSBLphxWTkhdTAbUSSYwTl/)
 
 ## 相關
-- [[台灣歷史總覽]]
+- [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
 
 ## 附錄：修正註記（2026-12-17 P0 止血）
 

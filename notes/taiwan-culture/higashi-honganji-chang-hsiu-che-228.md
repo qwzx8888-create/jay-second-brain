@@ -33,7 +33,7 @@ updated: 2026-12-17
 
 個人 凌宗魁 摘錄《勿忘臺灣落花夢》貼文（2014-02-27），作者頁 https://facebook.com/PRHA1008 ，連結見 sources。
 
-相關：[[chang-chao-ying-memoir-228]]、[[taiwan-history-overview]]
+相關：[[notes/taiwan-culture/chang-chao-ying-memoir-228|張超英回憶：宮前町九十番地與二二八]]、[[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
 
 ## 附錄：修正註記（2026-12-17 P0 止血）
 

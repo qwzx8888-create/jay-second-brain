@@ -29,4 +29,4 @@ updated: 2026-12-16
 - [《扯淡地球史》推薦——以搞笑假紀錄片嘲諷 BBC 文明紀錄片（蔡依橙 Facebook 貼文）](https://facebook.com/100000010556416/posts/pfbid02g7R6rUQaPVQr7DvtVTy8SWei4cJwyB82qrBdLe7VYh6qdquPym6gtjowet3g5DvZl/)
 
 ## 相關
-- [[台灣歷史總覽]]
+- [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]

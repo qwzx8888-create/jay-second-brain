@@ -33,4 +33,4 @@ updated: 2026-12-16
 - [鄭南榕與葉菊蘭——「樹先生與花小姐」、言論自由與轉型正義（王南琦 Facebook 貼文）](https://facebook.com/100000282831092/posts/pfbid022fZ921zZuJyPKVfrzLStVyxKEk5iPTkVUcLVGXWfbgKWWA3GCEWdZjqswP48Gqz7l/)
 
 ## 相關
-- [[台灣歷史總覽]]
+- [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
