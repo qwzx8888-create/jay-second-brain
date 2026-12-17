@@ -265,6 +265,7 @@ updated: 2026-12-17
 
 ## 相關
 
+- [[notes/taiwan-culture/hsu-hsueh-chi-oral-history|許雪姬台灣史40年與口述歷史]]
 - [[notes/taiwan-culture/yang-kuei-227|楊逵與二二七]]
 - [[notes/taiwan-culture/228-folk-commemoration|二二八民間紀念]]
 - [[notes/taiwan-culture/march-8-reinforcements-keelung-1947|三月八日基隆援軍]]

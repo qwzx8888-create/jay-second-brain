@@ -282,6 +282,7 @@ updated: 2026-12-17
 
 ## 相關
 
+- [[notes/taiwan-culture/taiwan-democracy-songs|台灣民主歌曲歌單與語言政治]]
 - [[notes/taiwan-culture/mandarin-traditional-chinese-language-policy|普通話與繁體中文的語言政策]]
 - [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
 

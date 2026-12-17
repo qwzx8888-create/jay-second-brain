@@ -268,6 +268,9 @@ updated: 2026-12-17
 
 ## 相關
 
+- [[notes/taiwan-culture/228-folk-commemoration|228 民俗紀念]]
+- [[notes/taiwan-culture/chang-chao-ying-memoir-228|張超英回憶與二二八]]
+- [[notes/taiwan-culture/hsu-hsueh-chi-oral-history|許雪姬台灣史40年與口述歷史]]
 - [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
 - [[notes/taiwan-culture/march-8-reinforcements-keelung-1947|三月八日援軍登陸基隆]]
 - [[notes/taiwan-culture/formosa-betrayed-guangfu|被出賣的台灣與光復]]

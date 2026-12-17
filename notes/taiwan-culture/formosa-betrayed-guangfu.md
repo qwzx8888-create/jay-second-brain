@@ -271,6 +271,7 @@ updated: 2026-12-17
 
 ## 相關
 
+- [[notes/taiwan-culture/march-massacre-oral-history-1947|三月大屠殺口述彙編]]
 - [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
 - [[notes/taiwan-culture/hsu-chung-hsin|許忠信]]
 

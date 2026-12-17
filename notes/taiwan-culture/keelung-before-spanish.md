@@ -314,6 +314,7 @@ updated: 2026-12-17
 
 ## 相關
 
+- [[notes/taiwan-culture/indigenous-ancient-script-claim|台灣原住民族古文字主張]]
 - [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]（反向：總覽現有標題式連結「大雞籠：西班牙人來到之前的雞籠」待改路徑式，列批次清單）
 - [[notes/taiwan-culture/lost-hundred-taiwan-history|失落的百年台灣史]]（反向待補：該篇提「雞籠淡水國」證據弱，待補反向連結回本篇）
 - [[notes/taiwan-culture/taiwan-old-place-names-map|台灣舊地名地圖]]（反向待補：地名對照互連，待補反向連結回本篇）

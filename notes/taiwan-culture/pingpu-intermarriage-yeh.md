@@ -207,6 +207,7 @@ updated: 2026-12-17
 
 ## 相關
 
+- [[notes/taiwan-culture/sinkan-manuscripts|新港文書與新港文]]
 - [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
 - [[notes/taiwan-culture/nationality-order-pingpu-status|國籍命令與平埔身分]]
 
