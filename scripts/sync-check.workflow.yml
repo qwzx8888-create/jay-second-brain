@@ -1,0 +1,26 @@
+# 範本：複製到 .github/workflows/sync-check.yml 即啟用每日排程。
+# Muse GitHub App 無 workflows 寫入權限（2026-12-17 實測 403），
+# 須由維護者經 GitHub 網頁貼上；貼上前每日排程未啟用，勿宣稱已上線。
+name: sync-check
+# SYNC 全掃機械檢查（SCHEMA「SYNC 全掃清單」）：每日嚴格模式，
+# 任一 open PR 無阿文 review/comment 留痕且無 sync: 處理狀態 label 即 FAIL 提醒。
+on:
+  schedule:
+    - cron: "0 1 * * *" # 每日 09:00 Asia/Taipei
+  workflow_dispatch:
+permissions:
+  contents: read
+  pull-requests: read
+  issues: read
+jobs:
+  sync-prs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 scripts/test_check_sync_prs.py
+      - run: python3 scripts/check_sync_prs.py
+        env:
+          GH_TOKEN: ${{ github.token }}

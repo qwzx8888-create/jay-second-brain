@@ -2,7 +2,7 @@
 
 ## v2.8.9 — 2026-12-17
 
-- SYNC 機械檢查上線（補 v2.8.8「機械檢查未實作」缺口）：新增 `scripts/check_sync_prs.py` 全掃 `jay-second-brain`＋`jay-muse-skills` 全部 open PR（分頁掃完），逐領判定已處理——阿文有 review（非 PENDING）或 issue／review comment 留痕，或掛 `sync:` 前綴處理狀態 label；未處理逐領輸出 FAIL 提醒並 exit 1，結尾對帳開掃領數與編號。每日排程 `.github/workflows/sync-check.yml`（09:00 Asia/Taipei）跑嚴格模式；PR CI 加 `--warn-only` 提醒步（排除本領 PR，不擋 merge）。離線測試 `scripts/test_check_sync_prs.py` 模擬 #80/#81/#82 已處理清單與未處理抓 FAIL；歷史實跑 `--numbers 80,81,82` 三領全 OK（#80/#81 阿文 APPROVED、#82 阿文 comment）。腳本只讀不寫，不自動留言或掛 label。SCHEMA「SYNC 全掃清單」新增第 6 點機械檢查條款。
+- SYNC 機械檢查上線（補 v2.8.8「機械檢查未實作」缺口）：新增 `scripts/check_sync_prs.py` 全掃 `jay-second-brain`＋`jay-muse-skills` 全部 open PR（分頁掃完），逐領判定已處理——阿文有 review（非 PENDING）或 issue／review comment 留痕，或掛 `sync:` 前綴處理狀態 label；未處理逐領輸出 FAIL 提醒並 exit 1，結尾對帳開掃領數與編號。每日排程 workflow 範本 `scripts/sync-check.workflow.yml`（09:00 Asia/Taipei 嚴格模式）與 PR CI `--warn-only` 提醒步（排除本領 PR，不擋 merge）待維護者貼入 `.github/workflows/` 啟用——Muse GitHub App 無 workflows 寫入權限（實測 403），貼上前排程未啟用。離線測試 `scripts/test_check_sync_prs.py` 模擬 #80/#81/#82 已處理清單與未處理抓 FAIL；歷史實跑 `--numbers 80,81,82` 三領全 OK（#80/#81 阿文 APPROVED、#82 阿文 comment）。腳本只讀不寫，不自動留言或掛 label。SCHEMA「SYNC 全掃清單」新增第 6 點機械檢查條款。
 
 ## v2.8.8 — 2026-12-17
 
