@@ -8,19 +8,22 @@ sources:
     url: https://chhoe.taigi.info/s?s=su&f=e&lmjf=pu&lmj=ka-choa̍h
     accessed: 2026-12-13
     type: other
+    independent: true
   - title: ChhoeTaigi 台語辭典（ka-choa̍h 漢字查證入口）
     url: https://chhoe.taigi.info/s?s=kianpun&f=c&v=ka-choa̍h
     accessed: 2026-12-13
     type: other
+    independent: false
   - title: 教育部《臺灣台語常用詞辭典》（ka-choa̍h 查證入口）
     url: https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=tai_ku&tsha=ka-choa̍h
     accessed: 2026-12-13
     type: other
-status: active
+    independent: true
+status: draft
 lang: zh-TW
 quality:
-  level: L2
-  fact_level: F2
+  level: L1
+  fact_level: F3
   publishable: false
 created: 2026-12-10
 reviewed:
@@ -30,6 +33,8 @@ updated: 2026-12-17
 ---
 
 # Taigi Production 台語文專業產品
+
+> ⚠️ 待簽核：本篇未經維護者人工簽核，`quality.level: L1`、`publishable: false`、`status: draft`；簽核前不作定版或公開宣稱，內容以查證日期與附錄等級為準。
 
 這是 Taigi Production 的規則、解析與校對報告，2026-12-10 推入第二大腦。
 目標：產出忠實、自然、可直接使用的台語文（Hanlo，漢字為主），讓其他 AI 也能照同一套規則輸出台語文。
@@ -83,5 +88,21 @@ updated: 2026-12-17
 
 ## 附錄：查證紀錄與未裁決（事實等級低於主文）
 
+### claim 對帳（主文關鍵主張）
+
+| claim | 來源編號 | 事實等級 |
+|---|---|---|
+| 只做 Eng → Taigi、不直接做 Mandarin → Taigi（本專案規範，非外部事實） | 三件套內部規範（無外部來源） | F3（規範主張，待人工簽核） |
+| 蟑螂台語為虼蚻 ka-choa̍h | S1、S3（S2 與 S1 同機構，independent: false） | F2 |
+| 詞彙查證順序：本地詞彙庫 → ChhoeTaigi → 教育部辭典 | S1、S3 為公開查證入口；本地詞彙庫不在 repo | F3（不可完整重現） |
+| tio̍h-ài 用 POJ 或漢字 | 無定案來源 | FU（未定案） |
+| Hanlo 漢字為主、POJ 輔助、不用台羅（書寫規範） | 三件套內部規範 | F3（規範主張） |
+
 - 2026-12-17 口徑檢討：舊版三件套方向口徑矛盾（README／Runtime 只做 Eng → Taigi，Spec Scope 含 Mandarin 與 other-language），Runtime 殘留私人助理指令句、核心詞彙庫與語料不在 repo 使方法不可完整重用、`tio̍h-ài` 未定案已寫入規則。本批逐項修正或明標限制。
 - 未裁決（FU）：①`tio̍h-ài` 用 POJ 或漢字，待維護者拍板，拍板前三件套一律標未定案；②詞彙庫是否公開或提供公開子集，未定，定案前本方法對外部讀者是「方法可讀、詞彙不可驗」；③維護者人工簽核待補。
+
+## 相關
+
+- [[guides/taigi-production/Taigi_Production_Specification_v2.0.0_Stable]]
+
+- [[guides/taigi-production/Taigi_Production_Runtime_instructions]]

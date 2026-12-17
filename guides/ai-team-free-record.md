@@ -8,49 +8,64 @@ sources:
     title: 勞動部最低工資審議新聞稿（自 116 年 1 月 1 日起月薪 30,900 元、時薪 205 元）
     accessed: 2026-12-15
     type: other
+    independent: true
   - url: https://claude.ai
     title: Claude 官方入口
     accessed: 2026-12-15
     type: other
+    independent: true
   - url: https://chatgpt.com
     title: ChatGPT 官方入口
     accessed: 2026-12-15
     type: other
+    independent: true
   - url: https://gemini.google.com
     title: Gemini 官方入口
     accessed: 2026-12-15
     type: other
+    independent: true
   - url: https://grok.com
     title: Grok 官方入口
     accessed: 2026-12-15
     type: other
+    independent: true
   - url: https://www.perplexity.ai
     title: Perplexity 官方入口
     accessed: 2026-12-15
     type: other
+    independent: true
   - title: About the transition from Gems to skills（Gemini Apps Help，Google 官方）
     url: https://support.google.com/gemini/answer/18560919?hl=en-IN
     accessed: 2026-12-17
     type: article
+    independent: true
   - title: Gemini Gems Are Removed December 17（PromptSaver，依 Google 說明頁整理）
     url: https://promptsaver.com/blog/gemini-gems-to-skills
     accessed: 2026-12-17
     type: article
+    independent: false
+  - url: https://www.mol.gov.tw/1607/28162/28166/28180/99861/28184/29016
+    title: 勞動部歷年最低工資／基本工資調整（115 年 10 月 16 日發布、116 年 1 月 1 日起月薪 30,900 元、時薪 205 元）
+    accessed: 2026-12-17
+    type: other
+    independent: false
 reviewed:
   by: Muse（阿文；2026-12-15 實測彙整，2026-12-17 開 Google 官方說明頁核對 Gems 移除；維護者人工簽核待補）
   at: 2026-12-17
-status: active
+status: draft
 stale_after: 2027-01-17
 lang: zh-TW
 quality:
-  level: L2
-  fact_level: F2
+  level: L1
+  fact_level: F3
   publishable: false
 created: 2026-12-15
 updated: 2026-12-17
 ---
 
 # 五家 AI 免費版實測紀錄與分工建議
+
+> ⚠️ 待簽核：本篇未經維護者人工簽核，`quality.level: L1`、`publishable: false`、`status: draft`；簽核前不作定版或公開宣稱，內容以查證日期與附錄等級為準。
 
 > 版本：公開草稿（2026-12-15，依 v1.0.0 實測紀錄修訂）｜狀態：實測紀錄與分工建議，邊做邊實驗、邊驗證邊修正
 > 定位說明：本文暫以「實測紀錄與分工建議」為題，只整理已完成的實測與由此得出的分工建議；完整的精通操作手冊留待 v1.1 補齊，本文不宣稱已涵蓋全部操作細節。
@@ -200,7 +215,7 @@ Google 官方說明頁（Gemini Apps Help「About the transition from Gems to sk
 測試題五家獨立問、互不餵答案：「2026 年台灣基本工資（最低工資）月薪與時薪各是多少？何時生效？2027 年已公告的又是多少？請列來源連結，不要猜，查不到就說查不到。」
 
 - 五家全部答對，且都沒有把已公告與已生效混在一起，也都沒有說查不到。2026 年月薪 29,500 元、時薪 196 元、2026-01-01 生效；2027 年月薪 30,900 元、時薪 205 元、2027-01-01 生效，公告日 2026-10-16。
-- 開原文核對：勞動部新聞稿寫明自 116 年 1 月 1 日起每月最低工資由 29,500 元調整至 30,900 元、每小時由 196 元調整至 205 元，與五家答案一致。結論不是靠投票決定。來源：https://www.mol.gov.tw/1607/1632/1633/99195/post
+- 開原文核對（引文分工更正）：公告主張改引勞動部歷年最低工資／基本工資調整頁——民國 114 年 10 月 21 日發布、自 115 年 1 月 1 日起月薪 29,500 元、時薪 196 元；民國 115 年 10 月 16 日發布、自 116 年 1 月 1 日起月薪 30,900 元、時薪 205 元，與五家答案一致（S9）。勞動部新聞稿（2026-09-24 發布）只作審議決定證據：審議會決定自 116 年 1 月 1 日起由 29,500 元調整至 30,900 元、196 元調整至 205 元，當時尚待陳報行政院核定，不能單憑新聞稿主張已公告（S1）。結論不是靠投票決定。來源：https://www.mol.gov.tw/1607/28162/28166/28180/99861/28184/29016 ；審議新聞稿：https://www.mol.gov.tw/1607/1632/1633/99195/post
 - 差異在來源品質：Claude 列 8 條來源（1 條重複、實際 7 個網址），全為新聞／其他站、無政府站，並明說沒有直接開啟勞動部官網，是交叉比對新聞報導；ChatGPT 列 6 條，政府 5 條加中央社 1 條，約 1 至 1.5 分鐘；Gemini 明列 3 條，政府 2 條加工商時報 1 條，約十餘秒；Grok 明列 2 條皆政府站，另有「47 個來源」按鈕未展開，已思考 18 秒；Perplexity 明列 5 條皆政府站，另有「16 個來源」按鈕未展開，已完成 1 秒。來源品質差異是本關的主要觀察：同樣答對，證據強度不同，彙整時應標明每家的來源組成。
 
 ### SOP 定版
@@ -260,10 +275,22 @@ Level 7 不是再問一題，而是用真實任務跑完整流程：把 Level 0 
 ## 出處與回訪
 
 - Google 官方（Gems 轉 skills）：https://support.google.com/gemini/answer/18560919?hl=en-IN
-- 勞動部最低工資新聞稿（Level 6 原文）：https://www.mol.gov.tw/1607/1632/1633/99195/post
+- 勞動部歷年最低工資／基本工資調整（Level 6 公告主張依據，S9）：https://www.mol.gov.tw/1607/28162/28166/28180/99861/28184/29016
+- 勞動部最低工資審議新聞稿（Level 6 審議證據，S1，2026-09-24 發布）：https://www.mol.gov.tw/1607/1632/1633/99195/post
 - 五家官方入口見 frontmatter sources（入口只證明服務存在，不證明額度與功能細節，細節以本文實測日期標示為準）。
 
 ## 附錄：查證紀錄與未裁決（事實等級低於主文）
+
+### claim 對帳（主文關鍵主張）
+
+| claim | 來源編號 | 事實等級 |
+|---|---|---|
+| 五家免費版定位、額度畫面、檔案／連結／個人化結果（2026-12-11 至 12-15） | S2–S6 官方入口僅證明服務存在；細節為本文實測紀錄 | F3（單次實測、快變） |
+| Gemini Gems 2026-11-17 唯讀、2026-12-17 移除、100 MB 上限與不轉移檔案 | S7（S8 為依官方頁整理之旁證，independent: false） | F1（官方原典） |
+| 2026 年最低工資月薪 29,500 元、時薪 196 元，2026-01-01 生效 | S9 歷年調整頁 | F1（官方） |
+| 2027 年最低工資月薪 30,900 元、時薪 205 元，2026-10-16 發布、2027-01-01 生效 | S9 歷年調整頁（公告主張）；S1 新聞稿僅作 2026-09-24 審議決定證據 | F1（官方） |
+| Level 6 五家單題全對、來源組成差異 | 本文實測紀錄＋S1／S9 原文核對 | F3（單題單次） |
+| Perplexity 專業搜尋額度每天 5 次（實測畫面）對 3 次（Help Center 方案表） | 本文實測紀錄（兩說並列） | FU（未裁決） |
 
 - 查證紀錄：2026-12-11 至 2026-12-15 五家免費版實測（Level 0–6）；2026-12-17 開 Google 官方說明頁核對 Gems 移除日期、100 MB 上限與不轉移檔案清單（F1），二手整理一篇作旁證（F2 合計）。
 - 矛盾並列：Perplexity 專業搜尋額度實測畫面（每天 5 次）與 Help Center 方案表（每天 3 次）不一致，未裁決，不寫成固定規則。
