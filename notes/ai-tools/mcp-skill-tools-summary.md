@@ -8,37 +8,44 @@ sources:
     title: Desktop Commander MCP 官方 repo
     type: article
     accessed: 2026-12-17
+    independent: true
   - url: https://github.com/AllanYiin/skills/tree/main/skills/
     title: AllanYiin/skills（SkillOps 三技能原始 repo）
     type: article
     accessed: 2026-12-11
+    independent: true
   - url: https://github.com/herdrdev/herdr
     title: herdr 官方 repo
     type: article
     accessed: 2026-12-17
+    independent: true
   - url: https://github.com/Alishahryar1/free-claude-code
     title: free-claude-code 官方 repo
     type: article
     accessed: 2026-12-17
+    independent: true
   - url: https://www.microsoft.com/en-us/research/blog/skillopt-agent-skills-as-trainable-parameters/
     title: SkillOpt — Microsoft Research 官方部落格（skill 優化方法依據）
     type: article
     accessed: 2026-12-17
+    independent: true
 status: draft
 stale_after: 2027-01-17
 lang: zh-TW
 quality:
   level: L1
-  fact_level: F2
+  fact_level: F3
   publishable: false
 created: 2026-12-12
 updated: 2026-12-17
 reviewed:
-  by: 阿文（2026-12-17 依 v2.8.0 品質標準編譯查核）；人工簽核待 YEN
+  by: 阿文（2026-12-17 依 v2.8.0 品質標準編譯查核）；人工簽核待使用者
   at: 2026-12-17
 ---
 
 # MCP、Skill 與工具討論摘要 — 方法萃取（2026-12-12 快照，draft）
+
+> ⚠️ 待簽核：本篇未經維護者人工簽核，`quality.level: L1`、`publishable: false`、`status: draft`；簽核前不作定版或公開宣稱，內容以查證日期與附錄等級為準。
 
 > **狀態說明（維持 draft）**：本頁是 2026-12-10 至 2026-12-12 討論與實測的方法萃取快照，不是工具現況清單。原頁曾列個人環境盤點（已連服務、裝置與遠端控制細節），組合起來構成私人環境地圖，2026-12-17 止血已全數移除，本版只保留通用方法。維持 draft 的理由：內容是時間點快照、工具現況變動快，且逐項主張的原始實測紀錄在私人區、公開版無法逐條對帳——方法可重用，現況結論不可引用。工具現況以各官方文件與當下實測為準。
 
@@ -78,11 +85,21 @@ MCP（Model Context Protocol）讓 AI 客戶端以標準方式連接外部工具
 本頁方法主張的公開依據（逐項實測紀錄在私人區，公開版以相關條目對帳）：
 
 - Desktop Commander 官方 repo：https://github.com/wonderwhy-er/DesktopCommanderMCP （遠端／本地 MCP 授權原則，詳見 [[notes/ai-tools/desktop-commander-mcp-gemini|Desktop Commander + MCP]]）
-- SkillOps 原始 repo：https://github.com/AllanYiin/skills/tree/main/skills/ （skill 生命週期分工）
+- SkillOps 原始 repo：https://github.com/AllanYiin/skills/tree/main/skills/ （skill 生命週期分工；2026-12-17 查核回 404，快照缺口與降級見 [[notes/ai-tools/skillops-suite-comparison|SkillOps 三技能對照表]]）
 - herdr 官方 repo：https://github.com/herdrdev/herdr （編排層，詳見 [[notes/ai-cli/herdr-multi-agent|herdr 多 Agent 編排]]）
 - FCC 官方 repo：https://github.com/Alishahryar1/free-claude-code （模型供給層，詳見 [[notes/ai-cli/fcc-team-integration|FCC 免費 AI-CLI 團隊整合]]）
 
 ## 附錄：查證紀錄、矛盾與未裁決
+
+### claim 對帳（主文關鍵主張）
+
+| claim | 來源編號 | 事實等級 |
+|---|---|---|
+| MCP server 暴露 tools／resources／prompts、stdio 與 Streamable HTTP 傳輸 | S1、S3、S4 官方 repo（詳見相關條目） | F2 |
+| Skill description 即觸發器、上架前 promise／security 兩道稽核 | 本頁方法萃取（實測紀錄在私人區） | F3（公開版無法逐條對帳） |
+| skill 生命週期 creator／evolution／optimizer 分工 | S2（2026-12-17 查核 404，快照缺口） | F3 |
+| 工具評估、盤點三態、遠端授權原則 | 本頁方法萃取 | F3 |
+| 2026-12-12 快照完成事項類型 | 快照紀錄 | F3（過時，不作現況） |
 
 ### 查證與止血紀錄
 

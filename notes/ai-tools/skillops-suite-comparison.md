@@ -8,31 +8,36 @@ sources:
     title: AllanYiin/skills（MIT，三技能原始 repo）
     type: article
     accessed: 2026-12-11
+    independent: true
   - url: https://www.microsoft.com/en-us/research/blog/skillopt-agent-skills-as-trainable-parameters/
     title: SkillOpt — Microsoft Research 官方部落格
     type: article
     accessed: 2026-12-17
+    independent: true
   - url: https://github.com/microsoft/skillopt/blob/HEAD/README.md
     title: microsoft/SkillOpt 官方 repo README
     type: article
     accessed: 2026-12-17
-status: active
+    independent: false
+status: draft
 stale_after: 2027-01-17
 lang: zh-TW
 quality:
   level: L1
-  fact_level: F2
+  fact_level: F3
   publishable: false
 created: 2026-12-11
 updated: 2026-12-17
 reviewed:
-  by: 阿文（2026-12-17 依 v2.8.0 品質標準編譯查核）；人工簽核待 YEN
+  by: 阿文（2026-12-17 依 v2.8.0 品質標準編譯查核）；人工簽核待使用者
   at: 2026-12-17
 ---
 
 # SkillOps 三技能對照 — creator、evolution、optimizer（2026-12-11 快照編譯版）
 
-> 快照聲明：三技能的版本與規模數字是 2026-12-11 讀取上傳檔案包（MIT 授權）核對的快照，之後上游可能已更新；方法結論可重用，數字引用時須標快照日期。主文只收 F1／F2 主張；數字矛盾更正與過時快照在附錄。
+> ⚠️ 待簽核：本篇未經維護者人工簽核，`quality.level: L1`、`publishable: false`、`status: draft`；簽核前不作定版或公開宣稱，內容以查證日期與附錄等級為準。
+
+> 快照聲明：三技能的版本與規模數字是 2026-12-11 讀取上傳檔案包（MIT 授權）核對的快照，之後上游可能已更新；方法結論可重用，數字引用時須標快照日期。**快照缺口（2026-12-17 查核）：主來源 S1（AllanYiin/skills）現回 404，無等價替代來源、無封存快照可公開對帳；三技能主張因此降為 F3 快照層級，`fact_level: F3`，只作方法參考，不作現況或效果宣稱。**數字矛盾更正與過時快照在附錄。
 
 ## 結論
 
@@ -81,11 +86,21 @@ reviewed:
 
 ## 出處與回訪
 
-- 三技能原始 repo：https://github.com/AllanYiin/skills/tree/main/skills/
+- 三技能原始 repo（S1，2026-12-17 查核回 404，快照缺口，見快照聲明）：https://github.com/AllanYiin/skills/tree/main/skills/
 - SkillOpt 官方部落格：https://www.microsoft.com/en-us/research/blog/skillopt-agent-skills-as-trainable-parameters/
 - SkillOpt 官方 repo：https://github.com/microsoft/skillopt/blob/HEAD/README.md
 
 ## 附錄：查證紀錄、矛盾與未裁決
+
+### claim 對帳（主文關鍵主張）
+
+| claim | 來源編號 | 事實等級 |
+|---|---|---|
+| 三技能接棒分工與對照表（版本／規模 2026-12-11 快照） | S1（2026-12-17 查核 404，快照缺口） | F3（快照降級） |
+| creator／evolution 流程與值得借用做法 | S1 快照全文核對紀錄 | F3 |
+| optimizer 方法源自 Microsoft SkillOpt、held-out gate 才採納 | S2 官方部落格（S3 同機構 repo，independent: false） | F2 |
+| SkillOpt benchmark 效果宣稱 | S2 研究自述 | F3（未獨立複現） |
+| 三領合計 163 檔（114＋39＋10） | 快照分項加總 | F3（算術更正，快照數字） |
 
 ### 數字矛盾更正
 
@@ -99,7 +114,7 @@ reviewed:
 
 ### 未裁決清單（FU）
 
-- FU：三技能上游目前版本與規模未再盤點，快照可能已過時（stale_after 2027-01-17）。
+- FU：主來源 S1 已 404 且無等價替代／公開封存快照，三技能上游目前版本與規模無法再盤點；找到可存取來源或快照前維持 F3 快照降級（stale_after 2027-01-17）。
 - FU：61 支 creator 腳本在目標環境的可跑比例未實測。
 
 ## 相關筆記
