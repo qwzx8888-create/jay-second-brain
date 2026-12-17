@@ -8,19 +8,23 @@ sources:
     title: herdr 官方 repo（herdrdev/herdr）
     type: article
     accessed: 2026-12-17
+    independent: true
   - url: https://herdr.dev/
     title: herdr 官網
     type: article
     accessed: 2026-12-17
+    independent: false
   - url: https://herdr.dev/docs/tui/configuration/supported-agents
     title: herdr TUI supported agents 官方文件
     type: article
     accessed: 2026-12-08
+    independent: false
   - url: https://andrew.ooo/posts/herdr-agent-multiplexer-terminal-review/
     title: Herdr Review（第三方，2026-12-15 再查證版號）
     type: article
     accessed: 2026-12-17
-status: active
+    independent: true
+status: draft
 stale_after: 2027-01-17
 lang: zh-TW
 quality:
@@ -30,11 +34,13 @@ quality:
 created: 2026-12-08
 updated: 2026-12-17
 reviewed:
-  by: 阿文（2026-12-17 依 v2.8.0 品質標準編譯查核）；人工簽核待 YEN
+  by: 阿文（2026-12-17 依 v2.8.0 品質標準編譯查核）；人工簽核待使用者
   at: 2026-12-17
 ---
 
 # herdr 多 Agent 編排 — TUI 與桌面版分軌（編譯版）
+
+> ⚠️ 待簽核：本篇未經維護者人工簽核，`quality.level: L1`、`publishable: false`、`status: draft`；簽核前不作定版或公開宣稱，內容以查證日期與附錄等級為準。
 
 > 主文只收 F1／F2 主張；顧問分歧、未核實版號與舊說在附錄。版本與支援清單變動快，安裝前以官網與 `herdr --version` 為準（stale_after 2027-01-17）。
 
@@ -84,6 +90,17 @@ herdr 是編排層，與 FCC、magpie、ECPA、CC-SWITCH 等模型供給／代�
 - 第三方版號再查證：https://andrew.ooo/posts/herdr-agent-multiplexer-terminal-review/ （2026-12-15 查證 v0.9.5 仍為最新穩定版）
 
 ## 附錄：查證紀錄、矛盾與未裁決
+
+### claim 對帳（主文關鍵主張）
+
+| claim | 來源編號 | 事實等級 |
+|---|---|---|
+| herdr 為 AI Agent 終端多工器、單一 Rust 二進位、Apache-2.0 | S1（S2、S3 同機構，independent: false） | F2 |
+| 狀態側邊欄、持久化、CLI／socket API、workspaces→tabs→panes | S1–S3 官方文件 | F2 |
+| TUI 與桌面版兩軌不共用 Agent、僅桌面版用 herdr-core | S2、S3 官方文件 | F2 |
+| TUI v0.9.5 為查證時點最新穩定版 | S4 第三方再查證（2026-12-15） | F2（快變，引用標日期） |
+| Aider 不在支援表、reviewer 不用 fcc-aider | S3 官方支援表 | F2 |
+| 桌面版版號與 session 恢復 | 舊查證，未再核實 | FU |
 
 ### 查證紀錄
 

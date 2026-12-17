@@ -8,33 +8,39 @@ sources:
     title: herdr agent automation 官方文件
     type: article
     accessed: 2026-12-09
+    independent: true
   - url: https://herdr.dev/tui/docs/cli-reference/
     title: herdr CLI reference 官方文件
     type: article
     accessed: 2026-12-09
+    independent: false
   - url: https://herdr.dev/docs/integrations
     title: herdr integrations 官方文件
     type: article
     accessed: 2026-12-09
+    independent: false
   - url: https://github.com/herdrdev/herdr
     title: herdr 官方 repo
     type: article
     accessed: 2026-12-17
-status: active
+    independent: false
+status: draft
 stale_after: 2027-01-17
 lang: zh-TW
 quality:
   level: L1
-  fact_level: F2
+  fact_level: F3
   publishable: false
 created: 2026-12-09
 updated: 2026-12-17
 reviewed:
-  by: 阿文（2026-12-17 依 v2.8.0 品質標準編譯查核）；人工簽核待 YEN
+  by: 阿文（2026-12-17 依 v2.8.0 品質標準編譯查核）；人工簽核待使用者
   at: 2026-12-17
 ---
 
 # herdr 角色與自動派工 — 無內建角色，派工靠 lead 用 CLI（編譯版）
+
+> ⚠️ 待簽核：本篇未經維護者人工簽核，`quality.level: L1`、`publishable: false`、`status: draft`；簽核前不作定版或公開宣稱，內容以查證日期與附錄等級為準。
 
 > 主文只收 F1／F2 主張（官方文件為據）；顧問共識只作查證線索，不作證據——「五家一致」不等於已確認，確認來自開官方原文。分歧與未實測事項在附錄。
 
@@ -89,6 +95,16 @@ Aider 不在 herdr 支援表與 kind 清單內，`agent start --kind` 無法啟�
 - 官方 repo：https://github.com/herdrdev/herdr
 
 ## 附錄：查證紀錄、矛盾與未裁決
+
+### claim 對帳（主文關鍵主張）
+
+| claim | 來源編號 | 事實等級 |
+|---|---|---|
+| herdr TUI 無內建 lead／orchestrator 角色、無任務佇列與自動派工 | S1、S2（S3、S4 同機構，independent: false） | F3（單一機構來源） |
+| Agent 名稱格式與別名清除規則 | S2 官方 CLI 文件 | F3（單源） |
+| 裝 skill／整合、HERDR_ENV=1 硬規則、lead 指令清單 | S1–S3 官方文件 | F3（單源） |
+| --kind 啟動原生 CLI、繞過 FCC 代理 | S2 kind 定義＋架構推論 | F3（推論，未實測） |
+| Aider 不在支援表與 kind 清單 | S3 官方文件查無 | F3（單源） |
 
 ### 查證紀錄
 

@@ -8,37 +8,44 @@ sources:
     title: Tailscale 官方定價頁
     type: article
     accessed: 2026-12-13
+    independent: true
   - url: https://herdr.dev/blog/connecting-the-machines/
     title: herdr Connecting the machines（官方部落格）
     type: article
     accessed: 2026-12-13
+    independent: true
   - url: https://herdr.dev/tui/docs/preview/concepts/
     title: herdr Concepts 官方文件（狀態定義）
     type: article
     accessed: 2026-12-13
+    independent: false
   - url: https://github.com/herdrdev/herdr
     title: herdr 官方 repo
     type: article
     accessed: 2026-12-17
+    independent: false
   - url: https://www.bitdoze.com/tailscale-setup-guide/
     title: Tailscale Setup Guide（第三方教學）
     type: article
     accessed: 2026-12-13
-status: active
+    independent: true
+status: draft
 stale_after: 2027-01-17
 lang: zh-TW
 quality:
   level: L1
-  fact_level: F2
+  fact_level: F3
   publishable: false
 created: 2026-12-13
 updated: 2026-12-17
 reviewed:
-  by: 阿文（2026-12-17 依 v2.8.0 品質標準編譯查核）；人工簽核待 YEN
+  by: 阿文（2026-12-17 依 v2.8.0 品質標準編譯查核）；人工簽核待使用者
   at: 2026-12-17
 ---
 
 # Tailscale + herdr 跨裝置 AI 協作 — 編譯版（通用情境）
+
+> ⚠️ 待簽核：本篇未經維護者人工簽核，`quality.level: L1`、`publishable: false`、`status: draft`；簽核前不作定版或公開宣稱，內容以查證日期與附錄等級為準。
 
 > 本頁由 2026-12-13 的查證報告（原 66KB）編譯精簡：主文是可重用的架構知識，逐主張證據摘要與未裁決事項在附錄。本頁用通用情境描述（私人電腦、手機、可選的第二台主機），不記錄任何特定使用者的裝置組合。產品能力變動快，stale_after 2027-01-17。
 
@@ -91,6 +98,16 @@ reviewed:
 - herdr repo：https://github.com/herdrdev/herdr
 
 ## 附錄：證據摘要、矛盾與未裁決
+
+### claim 對帳（主文關鍵主張）
+
+| claim | 來源編號 | 事實等級 |
+|---|---|---|
+| Tailscale 組成私有 tailnet、MagicDNS 名稱互連、ACL 存取控制 | S1 官方、S5 第三方教學 | F2 |
+| Tailscale SSH 以 tailnet 身分認證、Windows 主機端限制較多 | S5 第三方整理 | F3（官方原文未逐字核對） |
+| herdr 狀態 5 種、兩軌不共用 Agent、無內建角色與自動派工 | S2–S4 herdr 官方（S3、S4 independent: false） | F2 |
+| 最小可行架構與分階段實作順序 | 編譯評估，未實裝驗證 | F3 |
+| 「22 種狀態」說法 | 舊快照數字混淆 | F4（舊說更正） |
 
 目的：原查證報告逐主張的裁決摘要放這裡；主文只留成立且可重用的部分。
 
