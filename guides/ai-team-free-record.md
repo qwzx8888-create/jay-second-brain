@@ -38,7 +38,7 @@ sources:
     url: https://support.google.com/gemini/answer/18560919?hl=en-IN
     accessed: 2026-12-17
     type: article
-    independent: true
+    independent: false
   - title: Gemini Gems Are Removed December 17（PromptSaver，依 Google 說明頁整理）
     url: https://promptsaver.com/blog/gemini-gems-to-skills
     accessed: 2026-12-17
@@ -286,7 +286,7 @@ Level 7 不是再問一題，而是用真實任務跑完整流程：把 Level 0 
 | claim | 來源編號 | 事實等級 |
 |---|---|---|
 | 五家免費版定位、額度畫面、檔案／連結／個人化結果（2026-12-11 至 12-15） | S2–S6 官方入口僅證明服務存在；細節為本文實測紀錄 | F3（單次實測、快變） |
-| Gemini Gems 2026-11-17 唯讀、2026-12-17 移除、100 MB 上限與不轉移檔案 | S7（S8 為依官方頁整理之旁證，independent: false） | F1（官方原典） |
+| Gemini Gems 2026-11-17 唯讀、2026-12-17 移除、100 MB 上限與不轉移檔案 | S7（與 S4 同為 Google 發布，independent: false，嚴門重標；S8 為依官方頁整理之旁證，independent: false） | F1（官方原典） |
 | 2026 年最低工資月薪 29,500 元、時薪 196 元，2026-01-01 生效 | S9 歷年調整頁 | F1（官方） |
 | 2027 年最低工資月薪 30,900 元、時薪 205 元，2026-10-16 發布、2027-01-01 生效 | S9 歷年調整頁（公告主張）；S1 新聞稿僅作 2026-09-24 審議決定證據 | F1（官方） |
 | Level 6 五家單題全對、來源組成差異 | 本文實測紀錄＋S1／S9 原文核對 | F3（單題單次） |

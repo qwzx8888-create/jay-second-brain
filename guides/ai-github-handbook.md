@@ -52,7 +52,7 @@ stale_after: 2027-01-17
 lang: zh-TW
 quality:
   level: L1
-  fact_level: F2
+  fact_level: F3
   publishable: false
 created: 2026-12-09
 updated: 2026-12-17
@@ -136,7 +136,7 @@ Codespaces 是雲端託管開發環境，以 dev container 檔案做 configurati
 | Codespaces 為雲端環境、dev container 設定 | [5] GitHub 官方頁 | F1 |
 | 新手先學 commit／branch／PR 心智模型 | [6] 教學影片（僅標題／描述／章節核對） | F3，僅作學習路徑建議 |
 | CI 關卡組成與「CI 是底線」 | [7] 教學影片＋[8] 實作文章 | F2 |
-| Actions workflow 放 `.github/workflows/` | [8] 實作文章 | F2 |
+| Actions workflow 放 `.github/workflows/` | [8] 實作文章 | F3（單一機構，嚴門降級） |
 
 ## 出處與回訪
 
