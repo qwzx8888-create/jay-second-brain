@@ -21,6 +21,10 @@ reviewed:
   at: 2026-12-17
 status: active
 lang: en
+quality:
+  level: L2
+  fact_level: F2
+  publishable: false
 created: 2026-12-10
 updated: 2026-12-17
 ---

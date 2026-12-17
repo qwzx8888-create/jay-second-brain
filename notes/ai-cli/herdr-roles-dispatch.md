@@ -23,6 +23,10 @@ sources:
 status: active
 stale_after: 2027-01-17
 lang: zh-TW
+quality:
+  level: L1
+  fact_level: F2
+  publishable: false
 created: 2026-12-09
 updated: 2026-12-17
 reviewed:
@@ -102,3 +106,4 @@ Aider 不在 herdr 支援表與 kind 清單內，`agent start --kind` 無法啟�
 
 - [[notes/ai-cli/herdr-multi-agent|herdr 多 Agent 編排]]
 - [[notes/ai-cli/fcc-team-integration|FCC 免費 AI-CLI 團隊整合]]
+- [[notes/cross-machine/tailscale-herdr-muse-chatgpt-antigravity]]

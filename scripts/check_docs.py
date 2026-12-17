@@ -78,11 +78,22 @@ for md in md_files:
                 placeholder_links += 1
     if placeholder_links:
         warnings.append(f"{rel}: {placeholder_links} placeholder link(s) left by redaction")
-    broken_wikilinks = []
-    for target in WIKILINK.findall(text):
+    # wikilink 須解析到實際檔案位置（2026-12-17）：路徑式解析不到=錯誤
+    # （檔名對目錄錯算斷鏈）；裸名解析不到=警告；缺反向連結=警告。
+    no_code = re.sub(r"`[^`]*`", "", re.sub(r"```.*?```", "", text, flags=re.DOTALL))
+    broken_wikilinks, path_broken = [], []
+    for target in WIKILINK.findall(no_code):
         t = target.strip()
-        if t and t not in titles and t not in stems and t != "...":
+        if not t or t == "...":
+            continue
+        if "/" in t:
+            if t not in stems:
+                path_broken.append(t)
+        elif t not in titles and t not in stems:
             broken_wikilinks.append(t)
+    if path_broken:
+        errors.append(f"{rel}: path wikilink not resolving to a real file -> "
+                      + ", ".join(f"[[{t}]]" for t in path_broken[:5]))
     if broken_wikilinks:
         shown = ", ".join(f"[[{t}]]" for t in broken_wikilinks[:5])
         suffix = "" if len(broken_wikilinks) <= 5 else f" (+{len(broken_wikilinks) - 5} more)"

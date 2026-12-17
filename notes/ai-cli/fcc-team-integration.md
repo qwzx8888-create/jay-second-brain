@@ -27,6 +27,10 @@ sources:
 status: draft
 stale_after: 2027-01-17
 lang: zh-TW
+quality:
+  level: L1
+  fact_level: F2
+  publishable: false
 created: 2026-12-08
 updated: 2026-12-17
 reviewed:
@@ -109,3 +113,4 @@ CLI 分工（評估建議）：主力殼做規劃與重構，快速殼做小改�
 - [[notes/ai-cli/herdr-multi-agent|herdr 多 Agent 編排]]
 - [[notes/ai-cli/herdr-roles-dispatch|herdr 角色與自動派工]]
 - [[notes/cross-machine/tailscale-herdr-muse-chatgpt-antigravity|Tailscale 跨機整合]]
+- [[notes/ai-tools/mcp-skill-tools-summary]]

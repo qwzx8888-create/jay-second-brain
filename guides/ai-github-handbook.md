@@ -42,6 +42,10 @@ reviewed:
 status: active
 stale_after: 2027-01-17
 lang: zh-TW
+quality:
+  level: L1
+  fact_level: F2
+  publishable: false
 created: 2026-12-09
 updated: 2026-12-17
 ---
@@ -148,3 +152,8 @@ Codespaces 是雲端託管開發環境，以 dev container 檔案做 configurati
 - **未裁決清單**：①各 AI coding 工具現行版本／價格官方核對；②Codespaces／Actions 現行額度；③維護者人工簽核（硬門檻第 4 項）待補，簽核前本篇分級為 L2 候選、非 publishable 定版宣稱。
 
 相關頁面：[[五家 AI 免費版實測紀錄與分工建議]]
+
+## 相關
+
+- [[notes/ai-tools/gradient-descent-to-mingpt]]
+- [[guides/ai-team-free-record]]
