@@ -26,7 +26,7 @@ status: draft
 lang: en
 quality:
   level: L1
-  fact_level: F3
+  fact_level: FU
   publishable: false
 created: 2026-12-10
 updated: 2026-12-17
