@@ -40,3 +40,7 @@ updated: 2026-12-17
 ## 附錄：修正註記（2026-12-17 P0 止血）
 
 - 二七部隊日期修正依據：檢討報告查核引二二八事件紀念基金會（行政院研究報告）——3月2日為市民大會推謝雪紅為主席，二七部隊 3月6日組織；原「3/2集結」錯誤。
+
+## 相關條目
+
+- [[notes/taiwan-culture/march-8-reinforcements-keelung-1947|march-8-reinforcements-keelung-1947]]

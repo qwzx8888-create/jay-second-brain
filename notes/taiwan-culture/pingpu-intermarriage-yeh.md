@@ -5,7 +5,7 @@ aliases: []
 categories: [taiwan-history, taiwan-culture]
 quality:
   level: L1
-  fact_level: F4
+  fact_level: FU
   publishable: false
 sources:
   - title: "S1 臺灣學術期刊開放取用平台葉高華〈平埔原住民與漢人通婚的歷史人口分析（1905-1945）〉《新史學》33卷4期（2022）頁173-215摘要"

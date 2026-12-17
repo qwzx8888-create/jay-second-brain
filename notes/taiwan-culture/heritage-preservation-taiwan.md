@@ -5,7 +5,7 @@ aliases: []
 categories: [taiwan-history, taiwan-culture, taiwan-art]
 quality:
   level: L1
-  fact_level: F4
+  fact_level: FU
   publishable: false
 sources:
   - title: "S1 國立成功大學〈Over\"whale\"ming discovery!〉（成大與國立自然科學博物館團隊恆春頭溝鯨魚化石挖掘紀錄，2022）"

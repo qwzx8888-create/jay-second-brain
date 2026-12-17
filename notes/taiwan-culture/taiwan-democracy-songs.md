@@ -34,3 +34,7 @@ updated: 2026-12-16
 粉專「阿雞 GLOJ」貼文「台灣製作的民主歌曲推薦徵集」（2023），連結見 sources；作者表示會繼續更新整理。
 
 相關：[[228-folk-commemoration]]、[[taiwan-history-overview]]
+
+## 相關條目
+
+- [[notes/taiwan-culture/cheng-nan-jung-yeh-chu-lan|cheng-nan-jung-yeh-chu-lan]]

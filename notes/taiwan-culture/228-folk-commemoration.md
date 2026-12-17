@@ -31,3 +31,8 @@ updated: 2026-12-16
 機構頁面：成功大學台灣語文測驗中心「228二二八民俗活動」頁面，連結見 sources。
 
 相關：[[chou-wan-yao-228-eve]]、[[taiwan-democracy-songs]]、[[taiwan-history-overview]]
+
+## 相關條目
+
+- [[notes/taiwan-culture/chiang-kai-shek-reassessment|chiang-kai-shek-reassessment]]
+- [[notes/taiwan-culture/chen-cheng-po-farewell-letter|chen-cheng-po-farewell-letter]]

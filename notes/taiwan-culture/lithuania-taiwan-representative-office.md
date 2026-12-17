@@ -326,3 +326,7 @@ updated: 2026-12-17
 - [[notes/taiwan-culture/cheng-nan-jung-yeh-chu-lan|鄭南榕與葉菊蘭——言論自由與轉型正義]]
 
 反向連結待補清單（簽核 publishable 前清零，須改目標檔、不擅自改其他篇）：台灣歷史總覽現以裸標題「立陶宛同意設「台灣代表處」與立陶宛獨立史對照」連回本篇，title 不參與解析、屬斷鏈式反向，待改路徑式連結 notes/taiwan-culture/lithuania-taiwan-representative-office；鄭南榕與葉菊蘭頁尚無反向連結，待補路徑式連結回本篇。
+
+## 相關條目
+
+- [[notes/taiwan-culture/kuma-academy-civil-defense-pack|kuma-academy-civil-defense-pack]]

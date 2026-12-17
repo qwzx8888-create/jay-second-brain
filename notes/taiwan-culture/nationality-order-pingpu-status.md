@@ -283,3 +283,7 @@ updated: 2026-12-17
 - [[notes/taiwan-culture/pingpu-intermarriage-yeh|平埔原住民與漢人通婚研究]]（反向連結待補：目標檔尚無連回本篇，簽核 publishable 前清零）
 - [[notes/taiwan-culture/formosa-betrayed-guangfu|台灣不是中國光復的！？]]（反向連結待補：目標檔尚無連回本篇，簽核 publishable 前清零）
 - [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]（目標檔已有路徑式反向連結連回本篇）
+
+## 相關條目
+
+- [[notes/taiwan-culture/kheh-lang-not-hakka-name|kheh-lang-not-hakka-name]]

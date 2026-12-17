@@ -5,7 +5,7 @@ aliases: []
 categories: [taiwan-history, taiwan-culture]
 quality:
   level: L1
-  fact_level: F4
+  fact_level: FU
   publishable: false
 sources:
   - title: "S1 國家圖書館臺灣記憶《臺灣歷史人物小傳》〈花岡一郎〉（荷戈社、1921 編入埔里小學校、臺中師範講習科、霧社巡查、1930-10-27 遺書自殺）"

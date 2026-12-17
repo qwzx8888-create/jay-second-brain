@@ -275,3 +275,8 @@ updated: 2026-12-17
 - [[notes/taiwan-culture/hsu-chung-hsin|許忠信]]
 
 反向連結待補清單（簽核 publishable 前清零，須改目標檔、不擅自改其他篇）：台灣歷史總覽現以裸標題「台灣不是中國光復的！？」連回本篇，title 不參與解析、屬斷鏈式反向，待改路徑式連結 notes/taiwan-culture/formosa-betrayed-guangfu；許忠信頁現無反向連結，待補路徑式連結回本篇。
+
+## 相關條目
+
+- [[notes/taiwan-culture/nationality-order-pingpu-status|nationality-order-pingpu-status]]
+- [[notes/taiwan-culture/chiang-kai-shek-reassessment|chiang-kai-shek-reassessment]]

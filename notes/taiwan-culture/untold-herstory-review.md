@@ -5,7 +5,7 @@ aliases: [Untold Herstory]
 categories: [taiwan-history, taiwan-culture, taiwan-art]
 quality:
   level: L1
-  fact_level: F4
+  fact_level: FU
   publishable: false
 sources:
   - title: "S1 國家文化記憶庫〈新生訓導處〉（文化部平台，照片來源標國家人權博物館；1951–1965、女生分隊近百人、一人一事與再叛亂案）"

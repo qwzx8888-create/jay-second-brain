@@ -34,3 +34,7 @@ updated: 2026-12-16
 出處：個人／粉專／社團原始貼文，連結 https://www.youtube.com/channel/UCi1UsMM5fJB7NxO3ieu5c2A 。
 
 相關：[[taiwan-history-overview]] [[wu-tsung-min-taiwan-economy-400-years]]
+
+## 相關條目
+
+- [[notes/taiwan-culture/cunk-on-earth-discussion|cunk-on-earth-discussion]]

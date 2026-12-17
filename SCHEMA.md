@@ -183,6 +183,7 @@ python3 scripts/check_docs.py --pre-push --all   # 全庫稽核模式（預期 F
 | Q3 | 缺 claim 對帳表 FAIL：須有 claim／對帳（或主張與來源對照）小節且含 markdown 表格、至少一列主張 | claim 覆蓋 100% 的可查載體 |
 | Q4 | sources 每筆缺 `independent: true/false` FAIL（純 URL 格式同 FAIL）；sources 為空 FAIL | 獨立性逐筆判定，不事後宣稱 |
 | Q5 | 正文（frontmatter 之外，扣 code 區塊）出現角色名 `YEN` FAIL，改「使用者」或角色名 | 公開 repo 用角色名，不用私人稱呼 |
+| Q7 | `fact_level` 最弱主張原則：claim 表有 FU 列（複合列含 FU）而 frontmatter `fact_level` 非 FU FAIL；F4 僅用於已證偽／已過時列（純推論列標 F3），複合列有 FU 改 FU | fact_level 以主文最弱關鍵主張為準，2026-12-17 裁決 |
 | Q6 | wikilink 路徑式解析不到實際檔案 FAIL（全模式硬擋，既有）；裸名解析不到 FAIL（scope 內）；目標條目缺反向連結 FAIL（scope 內，CI 列警告）。反向以解析後檔案判定（路徑式／裸 slug／title／alias 皆可）；連到 index/SCHEMA 等非條目頁免反向 | 雙向連結須解析到實際檔案位置 |
 
 advisory（警告不硬擋，碼尾 W）：Q2W claim 表 F2 列來源引用 <2——範本蔡阿信本身有 3 列 F2 只引單一檔案來源（如清信廣告著錄 S14），單一權威檔案是否足夠 F2 由人工簽核裁決，腳本只提醒不代判；Q5W frontmatter 出現 YEN，建議同步改角色名。
