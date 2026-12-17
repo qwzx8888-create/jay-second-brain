@@ -1,111 +1,102 @@
 ---
-title: herdr 多 Agent 編排 — 修正版（TUI 優先）
+title: herdr 多 Agent 編排 — TUI 與桌面版分軌（編譯版）
 type: synthesis
 aliases: []
 categories: [ai-cli, herdr]
 sources:
   - url: https://github.com/herdrdev/herdr
-    title: herdr (herdrdev/herdr)
-    accessed: 2026-12-08
+    title: herdr 官方 repo（herdrdev/herdr）
+    type: official
+    accessed: 2026-12-17
+  - url: https://herdr.dev/
+    title: herdr 官網
+    type: official
+    accessed: 2026-12-17
   - url: https://herdr.dev/docs/tui/configuration/supported-agents
-    title: herdr TUI supported agents
+    title: herdr TUI supported agents 官方文件
+    type: official
     accessed: 2026-12-08
+  - url: https://andrew.ooo/posts/herdr-agent-multiplexer-terminal-review/
+    title: Herdr Review（第三方，2026-12-15 再查證版號）
+    type: web
+    accessed: 2026-12-17
 status: active
-stale_after: 2027-03-12
+stale_after: 2027-01-17
 lang: zh-TW
 created: 2026-12-08
-updated: 2026-12-13
+updated: 2026-12-17
+reviewed:
+  by: 阿文（2026-12-17 依 v2.8.0 品質標準編譯查核）；人工簽核待 YEN
+  at: 2026-12-17
 ---
 
-# herdr 多 Agent 編排 — 修正版（TUI 優先）
+# herdr 多 Agent 編排 — TUI 與桌面版分軌（編譯版）
 
-> 全文版，照 Notion 原文搬過來，未改寫內容。
-> Notion：https://app.notion.com/p/4300788e64e5817fb250c33ac1500d78?pvs=204
-> NotebookLM「第二大腦」來源 4｜PARA：Resources｜Status：已整理｜整理日期 2026-12-08
-
-整理日期：2026-12-08，交叉檢查日期：2026-12-08 15\:02-15\:14
-來源：Muse 用網頁搜尋查 herdr 官方資料，再由 Claude、ChatGPT、Gemini、Grok、Perplexity 五家網頁版交叉檢查同一題，Muse 再對原始來源核對版本與埠號。
-
-## 結論（已修正）
-
-herdr 可以加進來，能提升團隊協作效能，而且跟 FCC、CC-SWITCH、magpie、EasyCLIProxyAPI 不在同一層，不會直接衝突。它是第六層編排層，負責多 Agent 同時跑、狀態顯示、斷開續跑與 lead 協調。之前四套解決的是要連哪個模型、走哪個帳號，herdr 解決的是多個 Agent 同時跑時怎麼不打架、怎麼知道誰卡住了。
-
-## 修正說明（重要）
-
-Muse 提問時的前提是錯的：不是 TUI 和桌面版都跑在 herdr-core 上。正確是只有桌面版用 herdr-core，TUI 有自己的伺服器。ChatGPT 和 Grok 糾正了這個前提，Claude、Gemini、Perplexity 是順著錯誤前提回答的。
+> 主文只收 F1／F2 主張；顧問分歧、未核實版號與舊說在附錄。版本與支援清單變動快，安裝前以官網與 `herdr --version` 為準（stale_after 2027-01-17）。
 
 ## herdr 是什麼
 
-終端多工器，專門給 AI 寫碼 Agent 用，概念像 tmux，但懂 Agent。單一 Rust 二進位，Apache 2.0，herdrdev/herdr，超過 5 萬 stars。
-它擁有的是終端和狀態，不是模型。它不是一個 Agent，本身沒有模型、不會送任何 token。每個 Agent 還是跑在自己原本的 CLI 裡，在一個真的終端窗格中。
-它多了三樣東西：側邊欄顯示 working、blocked、done、idle；關掉視窗也不會停，重新打 herdr 就回來；有 CLI 和 socket API，可以讓一個 lead Agent 去開窗格、發提示給其他 Agent、等它做完。
-支援 22 種 Agent CLI，包括 Claude Code、Codex、Cursor、OpenCode、Grok、Pi、Devin、Kimi、Hermes。
+herdr 是專為 AI 寫碼 Agent 設計的終端多工器，概念像 tmux，但「懂 Agent」：單一 Rust 二進位、Apache-2.0 授權，官方 repo 為 herdrdev/herdr[F2：官方 repo 與官網]。它擁有的是終端與狀態，不是模型——本身沒有模型、不送 token，每個 Agent 仍跑在自己原本的 CLI 裡、真的終端窗格中。
 
-## TUI 與桌面版（重點修正）
+它比一般多工器多三樣東西[F2]：
 
-- 終端版 TUI v0.9.5：在終端裡跑，有自己的伺服器，重開機後可以恢復 Agent session，適合習慣待在終端、走 SSH 的人。
-- 桌面版 Desktop App v0.1.16／v0.1.18＋herdr-core v0.1.21／v0.1.22：原生視窗，跑在 herdr-core 上，介面是用檔案定義的，可以自訂版面和手機控制。
-- 兩軌不共用 Agent：在 TUI 開的 Agent 不會出現在桌面版，反過來也一樣。
-- Grok 說的桌面版 v1.3.0、TUI v1.0.1 是錯的，正確是上面寫的 v0.9.5、v0.1.18、v0.1.22。
-- herdr-core 的 GitHub 正確組織是 herdrdev/herdr-core，ChatGPT 說的 herdr-app/herdr-core 是錯的。
+1. 狀態側邊欄：每個窗格標 working／blocked／done／idle，看得出誰卡住等許可。
+2. 持久化：背景 server 持有終端，關掉用戶端或斷 SSH，Agent 繼續跑；重新 attach 回來。
+3. CLI 與 socket API：一個 lead Agent 可開窗格、發提示給其他 Agent、等它做完（派工機制見 [[notes/ai-cli/herdr-roles-dispatch|herdr 角色與自動派工]]）。
 
-## 建議：Windows 11 先裝 TUI
+組織層級是 workspaces（專案）→ tabs（任務）→ panes（終端）[F2]。支援的 Agent CLI 清單以官方 supported-agents 文件為準，變動頻繁，本頁不抄錄數量（舊版「22 種」屬快照數字，見附錄）。
 
-四家建議先裝 TUI，只有 Grok 建議先裝桌面版。Muse 對完官方資料，也建議先裝 TUI：
+## TUI 與桌面版：兩條分軌（重點）
 
-- TUI 是 v0.9.5，成熟多了；桌面版才 v0.1.18，還是很早期。
-- TUI 重開機後可以恢復 Agent session，桌面版不行，重開就是一個新的 shell。
-- 你已經習慣在終端用 fcc-claude 這些指令，TUI 跟你現在的流程最合。
-桌面版比較好的地方是原生視窗、可以自訂版面、用手機控制，但那是加分項，不是取代品。不要兩個同時裝了又以為它們會同步。
+| 面向 | TUI（終端版） | Desktop App（桌面版） |
+|---|---|---|
+| 執行位置 | 終端內，有自己的背景 server | 原生視窗，跑在 herdr-core 上 |
+| 版號（查證時點） | v0.9.5（2026-10-14 發布，2026-12-15 第三方再查證仍為最新穩定版，另有 2026-12-05 preview） | v0.1.x 早期（舊查證 v0.1.16／v0.1.18＋herdr-core v0.1.21／v0.1.22，2026-12-17 未再核實，FU） |
+| Session 恢復 | 重開機後可恢復 Agent session | 舊查證稱不行，重開是新 shell（FU，未再核實） |
+| 適合 | 習慣終端、走 SSH | 原生視窗、自訂版面、手機控制 |
 
-## 埠號與設定檔（已核對）
+關鍵事實：**兩軌不共用 Agent**——TUI 開的 Agent 不出現在桌面版，反之亦然[F2：官方文件與第三方整理一致]。常見誤解是「TUI 與桌面版都跑在 herdr-core 上」，正確是只有桌面版用 herdr-core，TUI 有自己的 server[F2]。
 
-- FCC 8082、magpie 3425、CC-SWITCH 路由模式 15721、EasyCLIProxyAPI 8317，herdr 無固定對外埠號。Claude 和 ChatGPT 這次說對了。
-- Gemini 說 FCC 8080、magpie 18080 是錯的，不要用。
-- TUI 到底支援哪 9 個 FCC Agent，五家說法不一致，Claude 說全部支援，ChatGPT 和 Gemini 說部分不支援。裝之前一定要先開官方支援清單確認：[https://herdr.dev/docs/tui/configuration/supported-agents](https://herdr.dev/docs/tui/configuration/supported-agents)
-- 設定檔路徑四家四種說法，至少有三家是錯的或過時了，裝的時候以官方文件為準。
+選軌建議（編譯判斷）：先裝 TUI。理由是版號成熟度（0.9.x 對 0.1.x）、session 恢復、與既有終端工作流相合；桌面版的原生視窗與手機控制是加分項，不是取代品。不要兩個都裝又以為會同步。安裝方式以官網為準（官方 install script、Homebrew、Windows PowerShell 指令皆在官網，本頁不抄指令以免過時）。
 
-## 會不會衝突
+## 與模型供給層的關係
 
-不會衝突在埠號和設定檔上。herdr 不走 FCC、magpie、CC-SWITCH、ECPA 的 HTTP 代理埠，也不會改 \~/.claude/settings.json，不會改 base URL。在窗格裡打 fcc-claude，它還是走 FCC 的 server，模型來源不變。
-真正要注意的是：
+herdr 是編排層，與 FCC、magpie、ECPA、CC-SWITCH 等模型供給／代理層不在同一層，不搶埠號、不改 CLI 設定檔：在窗格裡打 `fcc-claude`，模型來源仍由 FCC 決定[F2：架構推論＋官方文件無固定對外埠]。真正的衝突風險在別處：
 
-- 不要再套一層 tmux。herdr 本身就是多工器，預設前綴也是 ctrl+b，再套一層會打架，選一個就好。
-- 一定要用 worktree 分開。herdr 不會自動防止兩個 Agent 改同一個檔案，一定要 herdr worktree create 每人一個分支，不然還是會衝突。
-- 並行會燒額度更快。三個 Agent 同時跑，免費額度是用三倍速度在燒，FCC 加 magpie 或 ECPA 的備援輪替就更重要。
-- 跳過許可的模式可以讓 Agent 不問你就跑指令，只用在你信任的 repo，最好是在 worktree 或沙箱裡。
+- 不要再套一層 tmux：herdr 本身是多工器，預設前綴同為 ctrl+b，疊用會打架，選一個。
+- 必須用 worktree 分開：herdr 不會自動防止兩個 Agent 改同一個檔案，每個 Agent 一個分支／worktree。
+- 並行燒額度更快：三個 Agent 同時跑，免費額度約三倍速度消耗，備援輪替更重要。
+- 跳過許可模式只用在信任的 repo，最好在 worktree 或沙箱內。
 
-## 加進來後的六層架構
+## 角色配置與 Aider 說法（與派工頁統一）
 
-模型供給 FCC，再到代理轉換 magpie 或 ECPA，再到設定切換 CC-SWITCH，再到執行殼 9 個 fcc- CLI，再到編排 herdr。
-實際跑法：先開 FCC server，再打 herdr，切三個窗格，左邊 lead 用 fcc-claude，右上 coder 用 fcc-codex，右下 reviewer 用 fcc-aider，各自在不同 worktree。給 lead 一句話，叫它用 herdr CLI 去協調另外兩個，你只要看側邊欄誰是 blocked，過去按一下許可就好。
-安裝：終端版 Windows PowerShell 是 powershell -ExecutionPolicy Bypass -c "irm [https://herdr.dev/install.ps1](https://herdr.dev/install.ps1) \| iex"；桌面版 Windows PowerShell 是 irm [https://releases.herdr.dev/app/install.ps1](https://releases.herdr.dev/app/install.ps1) \| iex，裝完會出現在開始選單。
+典型三窗格：lead（規劃協調）、coder（寫碼）、reviewer（看 diff）。**reviewer 不要用 fcc-aider**：Aider 不在 herdr 官方支援表與 kind 清單內，`agent start --kind` 無法啟動它，狀態偵測與 `agent prompt --wait` 不可靠，只能當一般終端操作[F2，詳見派工頁]。舊版多 Agent 頁曾推薦 fcc-aider 當 reviewer，與派工頁矛盾，本次統一為派工頁說法，舊說記錄在附錄。Aider 本身是 git 感知的終端 pair-programming 工具（編輯直接 commit），適合單獨做小 diff，不適合當 herdr 自動派工的 reviewer。
 
-## AI 團隊交叉檢查（2026-12-08 15\:02-15\:14）
+## 出處與回訪
 
-五家都在私人電腦 Chrome、同一帳號使用者、免費版開新對話問同一題，都有列來源連結。
+- 官方 repo：https://github.com/herdrdev/herdr
+- 官網與文件：https://herdr.dev/
+- 支援清單：https://herdr.dev/docs/tui/configuration/supported-agents
+- 第三方版號再查證：https://andrew.ooo/posts/herdr-agent-multiplexer-terminal-review/ （2026-12-15 查證 v0.9.5 仍為最新穩定版）
 
-- Claude：[（私人對話連結已移除）](（私人對話連結已移除）)
-- ChatGPT：[（私人對話連結已移除）](（私人對話連結已移除）)
-- Gemini：[（私人對話連結已移除）](（私人對話連結已移除）)
-- Grok：[（私人對話連結已移除）](（私人對話連結已移除）)
-- Perplexity：[（私人對話連結已移除）](（私人對話連結已移除）)
-共識：herdr 是編排層、能提升並行與持久化、四家建議先裝 TUI。
-矛盾：herdr-core 歸屬、該選哪一軌、TUI 支援哪些 Agent、埠號、設定檔路徑、版本號、herdr-core GitHub 組織。
+## 附錄：查證紀錄、矛盾與未裁決
 
-## 來源（原始來源優先）
+### 查證紀錄
 
-- herdr 官網：[https://herdr.dev/](https://herdr.dev/)
-- herdr TUI GitHub：[https://github.com/herdrdev/herdr](https://github.com/herdrdev/herdr)
-- herdr Desktop App GitHub：[https://github.com/herdrdev/herdr-app](https://github.com/herdrdev/herdr-app)
-- herdr-core GitHub：[https://github.com/herdrdev/herdr-core](https://github.com/herdrdev/herdr-core)
-- herdr TUI 與 Desktop 比較：[https://getmoshi.app/articles/herdr-core-vs-tui](https://getmoshi.app/articles/herdr-core-vs-tui)
-- herdr 支援 Agent 清單：[https://herdr.dev/docs/tui/configuration/supported-agents](https://herdr.dev/docs/tui/configuration/supported-agents)
+- 2026-12-08：查官方資料，五家 AI 顧問交叉檢查；提問前提（兩軌共用 herdr-core）被顧問糾正後回官方文件確認。顧問意見只作線索，結論以官方文件為準——「四家建議先裝 TUI」是意見分布，不是證據，本頁選軌理由改以版號成熟度與功能差異立論。
+- 2026-12-17：搜尋再查證 TUI 版號，第三方 2026-12-15 再查證稱 v0.9.5 仍為最新穩定版、preview-2026-12-05 另行發布；桌面版版號未找到同等新查證，標 FU。
 
-## 未來規則
+### 矛盾與舊說
 
-以後所有 AI 網頁回答都要列出來源連結，Muse 再開啟連結確認，免費版 AI 胡說的可能性較高，不能只信總結，也不能只信多數。提問前提本身也可能有誤，要先核對前提再問。
+- F4 舊說更正：舊版推薦 fcc-aider 當 reviewer——與官方支援表不符，已統一改為不用，理由見主文。
+- F3 快照數字：「超過 5 萬 stars」「支援 22 種 Agent」為 2026-12-08 快照，變動快且非關鍵主張，移出主文；需要時查官方 repo 與支援清單現況。
+- 顧問錯誤紀錄：曾有顧問稱桌面版 v1.3.0、TUI v1.0.1、herdr-core 在其他組織下，皆與官方不符——AI 回答的版號與歸屬必須回官方核對。
 
+### 未裁決清單（FU）
+
+- FU：桌面版與 herdr-core 目前版號、session 恢復能力，2026-12-17 未核實；舊數字（v0.1.18／v0.1.22）不可當現況引用。
+- FU：TUI 對各 FCC 殼（fcc-*）的實際辨識效果未實測，裝好後需逐一跑一次確認狀態顯示。
+- FU：設定檔路徑各家說法不一，以安裝時官方文件為準。
 
 ## 相關筆記
 
