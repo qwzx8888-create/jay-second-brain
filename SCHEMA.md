@@ -1,6 +1,6 @@
 # 第二大腦 SCHEMA
 
-- 生效：2026-12-12（v1.5.0）；2026-12-16 修訂（v2.4.0）：categories 詞彙表、sources 物件格式與留言遮名、私人佇列交接、版本一致性檢查；2026-12-16 再修訂（v2.4.1）：map_entries 詞彙表 v1、決策紀錄文字清理；2026-12-17 修訂（v2.8.0）：知識品質分級與條目完成定義（雙軸分級、主文＋附錄、硬門檻、done 與 publishable 拆狀態）；2026-12-17 再修訂（v2.8.1）：遷移期文字清理、CI Lint 執行方式回寫、purpose.md 補齊
+- 生效：2026-12-12（v1.5.0）；2026-12-16 修訂（v2.4.0）：categories 詞彙表、sources 物件格式與留言遮名、私人佇列交接、版本一致性檢查；2026-12-16 再修訂（v2.4.1）：map_entries 詞彙表 v1、決策紀錄文字清理；2026-12-17 修訂（v2.8.0）：知識品質分級與條目完成定義（雙軸分級、主文＋附錄、硬門檻、done 與 publishable 拆狀態）；2026-12-17 再修訂（v2.8.1）：遷移期文字清理、CI Lint 執行方式回寫、purpose.md 補齊；2026-12-17 再修訂（版本號待維護者於 PR 定）：推前 L2 自查硬檢查 Q1–Q6（`check_docs.py --pre-push` 變更檔硬擋、CI 全庫警告）、sources `independent` 欄位與 `reviewed.signoff` 入最小集
 - 依據：第二大腦長久架構研究（2026-12-12）與 AI 團隊諮詢（Claude、ChatGPT 獨立回答，Gemini 審查）；使用者 於 2026-12-12 拍板：不搬資料夾、加 aliases、舊頁現在分批補、內容授權 CC BY-SA 4.0、33 條 wikilinks 寫入。
 - 適用對象：Muse、AI 網頁團隊、未來的 CLI 團隊與 DESKTOP APP。任何 agent 寫入第二大腦前先讀本檔、index.md 與 purpose.md（目的與品質原則）。
 
@@ -36,9 +36,11 @@ sources:             # 必填；原創/待查標 sources: [] 並在內文說明�
     url: https://example.org/original
     accessed: 2026-12-12
     type: article   # article | book | archive | video | audio | dataset | other
+    independent: true  # 必填 true/false：不同機構/作者、非互相轉載才 true；同機構多頁、同媒體多篇、維基彙編 false（見推前硬檢查 Q2/Q4）
 reviewed:            # 非布林；未審留空，不准填假日期
   by: Muse           # 兩種合格格式：(a) AI 團隊交叉查核（寫明哪幾家）；(b) 編譯者簽核（誰＋日期＋開原文/編譯查核），家數查不到不編造
   at: 2026-12-12
+  signoff: 維護者交叉簽通過（2026-12-17，三查深度/追溯/重用）  # publishable:true 必填；未簽核留空且 publishable 不得 true
 status: active       # active | draft | superseded | retired
 stale_after: 2027-06-12   # 只給快變事實（價格、版本、額度）；timeless 知識省略，不全填
 lang: zh-TW          # BCP 47：zh-TW 台灣華語 | nan-TW 台灣台語 | hak-TW 台灣客語 | en；Hanlo 是書寫策略，另在內文或 categories 註明
@@ -76,7 +78,7 @@ categories 只用下表詞彙，兼具多列；與資料夾分工，不因分類
 
 ## sources 格式、出處與回訪、留言遮名（2026-12-16 定）
 
-- 新批次起 sources 一律物件格式：每筆 `title`、`url`、`accessed`、`type`（外部來源另記授權狀態）；舊頁純 URL 清單分批回補，不一次大改。原創／待查標 `sources: []` 並在內文說明，不編造。
+- 新批次起 sources 一律物件格式：每筆 `title`、`url`、`accessed`、`type`、`independent`（外部來源另記授權狀態）；舊頁純 URL 清單分批回補，不一次大改。原創／待查標 `sources: []` 並在內文說明，不編造。`independent: true` 只給不同機構／不同作者、非互相轉載同一份稿的來源；同機構多頁、同媒體多篇、維基彙編、轉載稿標 `false`，只作線索／旁證，不計獨立來源數。
 - 正文設「出處與回訪」小節，只放能讓人回去查證的入口（原文連結、典藏單位、頁碼／時間碼），不重複 frontmatter 全部欄位：frontmatter 給機器檢查、正文給人回訪。
 - 留言精華放主文附錄，與主文證據分開標示。留言者標示顧隱私：一般留言者不寫全名，用遮名格式（例：黃X士）加日期，不附個人檔案連結；只有公開人物、原作者或專家以公開身分發言、且來源可查證者才寫全名。遮名仍可能被組合識別，公開前驗證要一併檢查來源連結與上下文，高風險件改用「留言者 A」或只摘要不引述。
 
@@ -156,7 +158,34 @@ categories 只用下表詞彙，兼具多列；與資料夾分工，不因分類
 3. **台語改寫閘門**：條目改寫成台語文（nan-TW）前，主文須先是 L2×F1／F2 定版，改寫走 Eng→Taigi Hanlo 規則，改寫後逐條主張對回定版 claim 清單，不在改寫過程順手改事實或降等級；台語版與華語版標明對應版本，一版更正、另一版列待同步。
 4. **讀者糾錯入口**：公開條目須有糾錯管道（repo issue 入口或頁尾說明）；糾錯進來行同一流程：主張登記、查原文、判 F 等級、更正入主文、舊說入附錄標 F4，不直接刪改無記錄；處理結果回覆提出者並記入附錄查證紀錄。
 
-機械檢查分工：CI（`scripts/check_docs.py`）只警告形式問題（主文字數下限、sources 筆數、Facebook-only、缺出處與回訪／附錄、type 與深度矛盾），warn-only 不硬擋，私人 pattern 清單不入公開 CI 腳本；事實正確性與矛盾並陳品質靠三查、顧問與人工簽核，CI 擋不住主文品質本身。
+機械檢查分工：CI（`scripts/check_docs.py` 無參數）警告形式問題（主文字數下限、sources 筆數、Facebook-only、缺出處與回訪／附錄、type 與深度矛盾）並把下述 Q1–Q6 以全庫警告列出 backlog，warn-only 不硬擋，私人 pattern 清單不入公開 CI 腳本；推前自查（`--pre-push`）對本批變更檔把 Q1–Q6 升級硬擋。事實正確性與矛盾並陳品質靠三查、顧問與人工簽核，腳本擋不住主文品質本身。
+
+### 推前 L2 自查硬檢查（2026-12-17 定，Q1–Q6）
+
+病灶實測（2026-12-17，main ca4742e）：全庫 63 篇條目（notes 58＋guides 5）中 62 篇有 Q1–Q6 違規共 379 項，唯一全過的是範本蔡阿信；舊 CI 對此 exit 0 全放行（165 警告、0 錯誤）。若 Q1–Q6 直接套全庫硬擋，台灣文化 43 篇等舊頁會令任何 PR 的 CI 全紅、無人能 merge；故採「變更檔硬檢查、全庫警告」：
+
+- **CI（無參數）**：Q1–Q6 全庫列警告＋backlog 統計（逐碼計數），exit 不受影響，舊頁不擋 PR。
+- **推前必跑（本批條目逐檔列 scope）**，任一 FAIL 不得推、不得開 PR：
+
+```bash
+python3 scripts/check_docs.py --pre-push notes/<...>/<本批條目1>.md notes/<...>/<本批條目2>.md
+# 不帶檔案 = git 變更的 .md（staged/unstaged/untracked）；scope 無 notes//guides/ 條目會明示警告「未硬查任何條目」，不給假 PASS
+python3 scripts/check_docs.py --pre-push --all   # 全庫稽核模式（預期 FAIL，只看 backlog 數字）
+```
+
+- scope 只列本批要晉升／公開的條目（每批上限 3 篇）；僅為補反向連結而改的目標頁不列入 scope（其反向存在由本批條目的 Q6 驗證），避免舊頁 backlog 連坐擋下補連結。反過來說，列入 scope 的檔案就必須全過 Q1–Q6——改舊頁時要嘛一併修到過關、要嘛降 `status: draft` 並誠實標 quality，不准只改錯字就以 active 混過。
+- 技能端同口徑：`knowledge_quality_gate` 的 `validate_quality.py --pre-push --repo-root <repo> <本批檔案...>`，任一不過 exit 1，`--warn-only` 不得覆寫；未加 `--pre-push` 時 Q1–Q6 列 gaps 擋 L2 候選。
+
+| 碼 | 硬檢查（scope 內 FAIL） | 依據 |
+|---|---|---|
+| Q1 | 缺 `quality`（level/fact_level/publishable 任一缺漏或不合法）FAIL；`status: active` 但 publishable:false 或 level L0/L1 或無 quality FAIL；publishable:true 但 level 非 L2、status 非 active、fact_level 非 F1/F2、或 `reviewed.signoff` 缺漏 FAIL | done≠publishable；active 只給 publishable；未簽核不得 publishable |
+| Q2 | `fact_level: F2` 但 sources `independent: true` <2 FAIL（F2 灌水） | F2 定義：至少兩份獨立來源 |
+| Q3 | 缺 claim 對帳表 FAIL：須有 claim／對帳（或主張與來源對照）小節且含 markdown 表格、至少一列主張 | claim 覆蓋 100% 的可查載體 |
+| Q4 | sources 每筆缺 `independent: true/false` FAIL（純 URL 格式同 FAIL）；sources 為空 FAIL | 獨立性逐筆判定，不事後宣稱 |
+| Q5 | 正文（frontmatter 之外，扣 code 區塊）出現角色名 `YEN` FAIL，改「使用者」或角色名 | 公開 repo 用角色名，不用私人稱呼 |
+| Q6 | wikilink 路徑式解析不到實際檔案 FAIL（全模式硬擋，既有）；裸名解析不到 FAIL（scope 內）；目標條目缺反向連結 FAIL（scope 內，CI 列警告）。反向以解析後檔案判定（路徑式／裸 slug／title／alias 皆可）；連到 index/SCHEMA 等非條目頁免反向 | 雙向連結須解析到實際檔案位置 |
+
+advisory（警告不硬擋，碼尾 W）：Q2W claim 表 F2 列來源引用 <2——範本蔡阿信本身有 3 列 F2 只引單一檔案來源（如清信廣告著錄 S14），單一權威檔案是否足夠 F2 由人工簽核裁決，腳本只提醒不代判；Q5W frontmatter 出現 YEN，建議同步改角色名。
 
 ## map_entries 時期／區域詞彙表 v1（2026-12-16 定）
 
@@ -219,7 +248,7 @@ categories 只用下表詞彙，兼具多列；與資料夾分工，不因分類
 
 **Query**：先讀 index.md 找頁，再讀頁；回答附來源連結；查不到就說查不到，不用記憶補。查詢產生的好綜整，經查核後可晉升為 synthesis 頁（這是記憶進知識層的唯一閘門）。
 
-**Lint 執行方式（2026-12-17 回寫現況）**：CI 已上線，PR 觸發 `scripts/check_docs.py`。硬擋項：受控詞彙、版本一致性（index 與 CHANGELOG）、斷鏈、密鑰形狀，任一失敗 PR 不可合併；品質機械檢查（主文字數下限、sources 筆數、Facebook-only、缺出處與回訪／附錄、type 與深度矛盾）為 warn-only 警告，不硬擋、不入私人 pattern。CI 只擋形式，事實正確性靠三查、顧問與人工簽核。本地可先跑同一腳本再開 PR，結果記 PR 說明。
+**Lint 執行方式（2026-12-17 回寫現況）**：CI 已上線，PR 觸發 `scripts/check_docs.py`。硬擋項：受控詞彙、版本一致性（index 與 CHANGELOG）、斷鏈、密鑰形狀，任一失敗 PR 不可合併；品質機械檢查（主文字數下限、sources 筆數、Facebook-only、缺出處與回訪／附錄、type 與深度矛盾）與 Q1–Q6 全庫 backlog 為 warn-only 警告，不硬擋、不入私人 pattern。推前另必跑 `python3 scripts/check_docs.py --pre-push <本批條目...>`（見「推前 L2 自查硬檢查」），FAIL 不得推。CI 與推前腳本只擋形式，事實正確性靠三查、顧問與人工簽核。
 
 **Lint 清單**（定期或大批寫入後跑）：斷鏈、孤兒頁、缺 sources、新頁 sources 是否物件格式、categories 是否在受控詞彙表內、stale_after 已過期、frontmatter 格式、簡體字/Hanlo 語言檢查、公開 repo 誤入私人資訊（帳號、路徑、公司資料）、版本一致性（index 版本與 CHANGELOG 最新版相同；index 版本異動的同一 PR 必須同步 CHANGELOG）。Lint 只出報告與修正 PR，不直接改 main。
 

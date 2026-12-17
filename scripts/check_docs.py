@@ -10,6 +10,15 @@ sources objects missing fields, placeholder links, broken wikilinks,
 expired stale_after) -- known P1/P2 tracked by the hourly lint and the
 daily backfill batch, so phase 1 must not block PRs on them. Promote to
 hard fail once the backlog is cleared.
+Pre-push L2 self-check (2026-12-17, notes/ + guides/ entries, codes
+Q1-Q6): status/quality consistency, F2 independent-source count,
+claim reconciliation table, per-source independent field, role name
+YEN in body, wikilink path resolution + reverse link. Default CI mode
+reports Q1-Q6 as warnings for the whole repo (legacy backlog must not
+break CI); `--pre-push [file...]` makes them hard FAIL for the scoped
+batch files only (no file = git-changed .md; `--pre-push --all` = every
+entry, audit mode). Push only after the scoped run passes; see SCHEMA
+"推前 L2 自查硬檢查".
 Warn only (knowledge quality, SCHEMA v2.8.0, notes/ only): main-text
 length below the floor, fewer than 2 sources, Facebook-only sources,
 missing 出處與回訪 / 附錄 sections, and type: synthesis with a main
@@ -20,7 +29,7 @@ No private patterns are listed here: this file is public. Private-pattern
 checks stay in the local pre-publication gate.
 Vocabulary lists mirror SCHEMA.md; update both in the same PR.
 """
-import datetime, re, sys
+import datetime, re, subprocess, sys
 from collections import Counter
 from pathlib import Path
 
@@ -43,21 +52,63 @@ SOURCE_TYPES = {"article", "book", "archive", "video", "audio", "dataset", "othe
 SOURCE_FIELDS = ("title", "url", "accessed", "type")
 errors, warnings = [], []
 
+# ---- pre-push scope (Q1-Q6 hard only for scoped batch files) ----
+PRE_PUSH = "--pre-push" in sys.argv[1:]
+PRE_ALL = "--all" in sys.argv[1:]
+_scope_args = [a for a in sys.argv[1:] if a not in ("--pre-push", "--all")]
+if _scope_args and not PRE_PUSH:
+    print("usage: check_docs.py [--pre-push [--all | file...]]", file=sys.stderr)
+    sys.exit(2)
+def _git_changed():
+    out = set()
+    for cmd in (["git", "diff", "--name-only", "HEAD"],
+                ["git", "ls-files", "--others", "--exclude-standard"]):
+        try:
+            r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+            out.update(x.strip() for x in r.stdout.splitlines() if x.strip())
+        except OSError:
+            pass
+    return sorted(out)
+if PRE_PUSH and PRE_ALL:
+    scope = None  # every entry
+elif PRE_PUSH and _scope_args:
+    scope = {str(Path(a).resolve().relative_to(ROOT.resolve()))
+             if Path(a).resolve().is_relative_to(ROOT.resolve()) else a
+             for a in _scope_args}
+elif PRE_PUSH:
+    scope = {x for x in _git_changed() if x.endswith(".md")}
+else:
+    scope = set()
+def in_scope(rel):
+    return PRE_PUSH and (scope is None or str(rel) in scope)
+prepush_failures = []  # (rel, code, msg) hard failures in scope
+prepush_backlog = []   # same checks, out of scope / CI mode -> warnings
+
 md_files = [p for p in sorted(ROOT.rglob("*.md")) if ".git" not in p.parts]
 titles, stems = set(), set()
+link_map = {}   # rel-path-noext / stem / title / alias -> Path
+stem_paths = {}
 for md in md_files:
     stems.add(md.stem)
     stems.add(str(md.relative_to(ROOT))[:-3])
+    link_map.setdefault(str(md.relative_to(ROOT))[:-3], md)
+    stem_paths.setdefault(md.stem, []).append(md)
     txt0 = md.read_text(encoding="utf-8", errors="replace")
     m = re.search(r"^title:\s*(.+)$", txt0, re.M)
     if m:
         titles.add(m.group(1).strip().strip('"').strip("'"))
+        link_map.setdefault(m.group(1).strip().strip('"').strip("'"), md)
     am = re.search(r"^aliases:\s*\[(.*)\]", txt0, re.M)
     if am:
         for a in am.group(1).split(","):
             a = a.strip().strip('"').strip("'")
             if a:
                 titles.add(a)
+                link_map.setdefault(a, md)
+
+for _stem, _paths in stem_paths.items():
+    if len(_paths) == 1:
+        link_map.setdefault(_stem, _paths[0])
 
 # Version consistency: index version must equal latest CHANGELOG version.
 idx = (ROOT / "index.md").read_text(encoding="utf-8", errors="replace")
@@ -66,6 +117,160 @@ iv = re.search(r"版本：(v[\d.]+)", idx)
 cv = re.search(r"^## (v[\d.]+)", chg, re.M)
 if iv and cv and iv.group(1) != cv.group(1):
     errors.append(f"version mismatch: index {iv.group(1)} != CHANGELOG {cv.group(1)}")
+
+
+# ---- Q1-Q6 pre-push L2 self-check (notes/ + guides/ entries) ----
+def _fm_block(fm, key):
+    """Indented sub-fields of a frontmatter mapping block, as dict."""
+    m = re.search(rf"^{key}:[ \t]*$", fm, re.M)
+    if not m:
+        return None
+    out = {}
+    for line in fm[m.end():].splitlines():
+        if re.match(r"^[A-Za-z_][\w-]*:", line):
+            break
+        mm = re.match(r"^\s+([\w-]+):\s*(.*?)\s*$", line)
+        if mm:
+            out[mm.group(1)] = mm.group(2).strip('"').strip("'")
+    return out
+
+def _source_items(fm):
+    """sources list items as dicts; plain-URL items -> {'_plain': url}."""
+    src = re.search(r"^sources:[ \t]*(.*)$", fm, re.M)
+    if not src or src.group(1).strip() == "[]":
+        return []
+    if src.group(1).strip():
+        return [{"_plain": src.group(1).strip()}]
+    items, current = [], None
+    for line in fm[src.end():].splitlines():
+        if re.match(r"^[A-Za-z_][\w-]*:", line):
+            break
+        if re.match(r"^\s*-\s+", line):
+            current = [line]; items.append(current)
+        elif current is not None:
+            current.append(line)
+    out = []
+    for lines in items:
+        item = "\n".join(lines)
+        pm = re.match(r"^\s*-\s+(https?://\S+)", item)
+        if pm:
+            out.append({"_plain": pm.group(1)}); continue
+        out.append(dict(re.findall(
+            r"^\s*-?\s*([\w-]+):\s*(.*?)\s*$", item, re.M)))
+    return out
+
+def _claim_table(body):
+    """(found, rows) for a claim/對帳 heading followed by a md table.
+    rows = data-row cell lists (header/separator excluded)."""
+    lines = body.splitlines()
+    for i, line in enumerate(lines):
+        h = re.match(r"^#{1,6}\s+(.*)$", line)
+        if not h or not re.search(r"claim|對帳|主張與來源對照|主張對照",
+                                  h.group(1), re.I):
+            continue
+        rows, seen_sep = [], False
+        for nxt in lines[i + 1:]:
+            if re.match(r"^#{1,6}\s+", nxt) and rows:
+                break
+            if re.match(r"^\|?[\s:|-]+\|?$", nxt) and "-" in nxt:
+                seen_sep = True; continue
+            if nxt.strip().startswith("|"):
+                if seen_sep:
+                    rows.append([c.strip() for c in
+                                 nxt.strip().strip("|").split("|")])
+            elif rows:
+                break
+        if rows:
+            return True, rows
+    return False, []
+
+def q_checks(rel, fm, body, status):
+    """Return [(code, msg)] Q1-Q6 violations for one entry.
+    Claim-row F2 source-count is advisory only (returned as Q2W):
+    the template entry itself has F2 rows resting on one archive
+    source, so that call stays with human sign-off, not the script."""
+    out = []
+    quality = _fm_block(fm, "quality")
+    level = fact = pub = None
+    if quality is None:
+        out.append(("Q1", "缺 quality 欄位（level/fact_level/publishable）"))
+    else:
+        level, fact = quality.get("level"), quality.get("fact_level")
+        pub = quality.get("publishable")
+        if level not in ("L0", "L1", "L2"):
+            out.append(("Q1", f"quality.level 缺漏或不合法：{level!r}"))
+        if fact not in ("F1", "F2", "F3", "F4", "FU"):
+            out.append(("Q1", f"quality.fact_level 缺漏或不合法：{fact!r}"))
+        if pub not in ("true", "false"):
+            out.append(("Q1", f"quality.publishable 缺漏或不合法：{pub!r}"))
+    if status == "active":
+        if pub == "false":
+            out.append(("Q1", "status:active 但 quality.publishable:false"
+                              "（未 publishable 不得 active，應 draft）"))
+        if level in ("L0", "L1"):
+            out.append(("Q1", f"status:active 但 quality.level:{level}"
+                              "（L0/L1 不得 active，應 draft）"))
+        if quality is None:
+            out.append(("Q1", "status:active 但無 quality 分級"
+                              "（未判定不得 active）"))
+    if pub == "true":
+        if level != "L2":
+            out.append(("Q1", f"publishable:true 但 level:{level}（須 L2）"))
+        if status != "active":
+            out.append(("Q1", f"publishable:true 但 status:{status}"
+                              "（一致性：publishable 條目應 active）"))
+        if fact not in ("F1", "F2"):
+            out.append(("Q1", f"publishable:true 但 fact_level:{fact}"
+                              "（主文只收 F1/F2）"))
+        reviewed = _fm_block(fm, "reviewed") or {}
+        if not reviewed.get("signoff"):
+            out.append(("Q1", "publishable:true 但 reviewed.signoff 缺漏"
+                              "（未人工簽核不得 publishable）"))
+    items = _source_items(fm)
+    if not items:
+        out.append(("Q4", "sources 為空，無可追溯來源"))
+    indep_true = 0
+    for n, it in enumerate(items, 1):
+        v = it.get("independent")
+        if v not in ("true", "false"):
+            out.append(("Q4", f"sources[{n}] 缺 independent:true/false"
+                              + ("（純 URL 格式）" if "_plain" in it else "")))
+        elif v == "true":
+            indep_true += 1
+    if fact == "F2" and indep_true < 2:
+        out.append(("Q2", f"fact_level:F2 但 independent:true 僅 "
+                          f"{indep_true} 筆（須 ≥2，F2 灌水）"))
+    found, rows = _claim_table(body)
+    if not found:
+        out.append(("Q3", "缺 claim 對帳表（附錄 claim/對帳小節須含"
+                          "表格且至少一列主張）"))
+    else:
+        for row in rows:
+            cells = " | ".join(row)
+            if re.search(r"\bF2\b", cells):
+                refs = set(re.findall(r"\bS\d+\b|\[\d+\]", cells))
+                if len(refs) < 2:
+                    out.append(("Q2W", "claim 表 F2 列來源引用 <2："
+                                       + cells[:60]))
+    no_code = re.sub(r"`[^`]*`", "",
+                     re.sub(r"```.*?```", "", body, flags=re.DOTALL))
+    yen = [i + 1 for i, ln in enumerate(no_code.splitlines())
+           if re.search(r"\bYEN\b", ln)]
+    if yen:
+        out.append(("Q5", f"正文出現角色名 YEN（body 第 {yen[:5]} 行；"
+                          "改「使用者」或角色名）"))
+    if re.search(r"\bYEN\b", fm):
+        out.append(("Q5W", "frontmatter 出現 YEN（建議同步改角色名，"
+                           "警告不硬擋）"))
+    return out
+
+# Resolved outgoing wikilinks per file (for Q6 reverse-link check).
+outgoing = {}
+for _md in md_files:
+    _txt = _md.read_text(encoding="utf-8", errors="replace")
+    _nc = re.sub(r"`[^`]*`", "", re.sub(r"```.*?```", "", _txt, flags=re.DOTALL))
+    outgoing[_md] = {link_map[t.strip()] for t in WIKILINK.findall(_nc)
+                     if t.strip() in link_map}
 
 today = datetime.date.today()
 for md in md_files:
@@ -105,10 +310,48 @@ for md in md_files:
         shown = ", ".join(f"[[{t}]]" for t in broken_wikilinks[:5])
         suffix = "" if len(broken_wikilinks) <= 5 else f" (+{len(broken_wikilinks) - 5} more)"
         warnings.append(f"{rel}: wikilink target(s) not found -> {shown}{suffix}")
-    if md.name in EXEMPT:
+    # Q6: reverse link must exist (entry targets only; index/SCHEMA etc.
+    # exempt). Hard FAIL in --pre-push scope, backlog warning otherwise.
+    # Bare-name unresolved targets likewise FAIL in scope (cannot verify
+    # reverse); path-style unresolved already hard-fail above in all modes.
+    if rel.parts and rel.parts[0] in ("notes", "guides"):
+        no_reverse = []
+        for dest in sorted(outgoing.get(md, ())):
+            if dest == md:
+                continue
+            drel = dest.relative_to(ROOT)
+            if not drel.parts or drel.parts[0] not in ("notes", "guides"):
+                continue
+            if md not in outgoing.get(dest, ()):
+                no_reverse.append(str(drel)[:-3])
+        q6 = []
+        if no_reverse:
+            q6.append("wikilink 缺反向連結（目標未連回本檔）-> "
+                      + ", ".join(no_reverse[:5]))
+        if broken_wikilinks:
+            q6.append("裸名 wikilink 解析不到實際檔案 -> "
+                      + ", ".join(broken_wikilinks[:5]))
+        for msg in q6:
+            if in_scope(rel):
+                prepush_failures.append((str(rel), "Q6", msg))
+                errors.append(f"{rel}: [Q6] {msg}")
+            else:
+                prepush_backlog.append((str(rel), "Q6", msg))
+                if not PRE_PUSH:
+                    warnings.append(f"{rel}: [Q6] {msg} (pre-push backlog)")
+    if md.name in EXEMPT and not (rel.parts and rel.parts[0] in ("notes", "guides")):
         continue
     if not text.startswith("---\n"):
         warnings.append(f"{rel}: no frontmatter")
+        if rel.parts and rel.parts[0] in ("notes", "guides"):
+            msg = "無 frontmatter，缺 quality/status/sources"
+            if in_scope(rel):
+                prepush_failures.append((str(rel), "Q1", msg))
+                errors.append(f"{rel}: [Q1] {msg}")
+            else:
+                prepush_backlog.append((str(rel), "Q1", msg))
+                if not PRE_PUSH:
+                    warnings.append(f"{rel}: [Q1] {msg} (pre-push backlog)")
         continue
     end = text.find("\n---", 4)
     if end == -1:
@@ -208,6 +451,20 @@ for md in md_files:
     if m and datetime.date.fromisoformat(m.group(1)) < today:
         warnings.append(f"{rel}: stale_after {m.group(1)} expired")
 
+    # Q1-Q5 pre-push L2 self-check (notes/ + guides/ entries).
+    if rel.parts and rel.parts[0] in ("notes", "guides"):
+        for code, msg in q_checks(rel, fm, text[end + 4:], scalar("status")):
+            if code.endswith("W"):  # advisory, never hard
+                if not PRE_PUSH or in_scope(rel):
+                    warnings.append(f"{rel}: [{code}] {msg}")
+            elif in_scope(rel):
+                prepush_failures.append((str(rel), code, msg))
+                errors.append(f"{rel}: [{code}] {msg}")
+            else:
+                prepush_backlog.append((str(rel), code, msg))
+                if not PRE_PUSH:
+                    warnings.append(f"{rel}: [{code}] {msg} (pre-push backlog)")
+
     # Knowledge-quality form warnings (SCHEMA v2.8.0, warn-only, notes/ only).
     # Main text excludes frontmatter and the 出處與回訪 / 附錄 / 相關 sections,
     # so appendix length never inflates main-text depth.
@@ -255,4 +512,22 @@ for w in warnings:
 for e in errors:
     print(f"::error::{e}")
 print(f"checked: {len(warnings)} warnings, {len(errors)} errors")
+if PRE_PUSH:
+    _scope_desc = "all entries" if scope is None else f"{len(scope)} scoped file(s)"
+    _by_code = Counter(c for _, c, _ in prepush_failures)
+    _files = len({f for f, _, _ in prepush_failures})
+    if scope is not None and not any(
+            x.split("/")[0] in ("notes", "guides") for x in scope):
+        print("pre-push WARNING: scope contains no notes//guides/ entry; "
+              "nothing was hard-checked (pass batch files explicitly)")
+    print(f"pre-push L2 self-check ({_scope_desc}): "
+          f"{'FAIL' if prepush_failures else 'PASS'} "
+          f"{len(prepush_failures)} violation(s) in {_files} file(s) "
+          f"{dict(sorted(_by_code.items()))}")
+else:
+    _by_code = Counter(c for _, c, _ in prepush_backlog)
+    _files = len({f for f, _, _ in prepush_backlog})
+    print(f"pre-push backlog (CI warn-only; hard FAIL only via --pre-push "
+          f"on scoped batch files): {len(prepush_backlog)} violation(s) "
+          f"in {_files} file(s) {dict(sorted(_by_code.items()))}")
 sys.exit(1 if errors else 0)

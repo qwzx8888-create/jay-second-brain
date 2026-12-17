@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.8.2 — 2026-12-17
+
+- 麻糬交叉查核阿文自寫 20 篇後修復：未人工簽核篇 status 改 draft 與 publishable false 一致、index 標 L1 待簽核；Taigi 三件與五家指南降 L1（五家 fact 降 F3、工資公告改引勞動部歷年調整頁）；F2 單源灌水降 F3、sources 逐筆 independent 標記、claim 對帳表補滿、角色名統一、handbook 斷鏈修復與狀態揭露移除、LaMDA 參考編號錯位修正、SkillOps 主來源 404 快照缺口明標、gradient 配方段移附錄。
+- 推前 L2 自查硬檢查 Q1–Q6 上線（scripts/check_docs.py --pre-push、SCHEMA 必跑條款）：status/publishable/level 一致、F2 須 independent≥2、claim 對帳表、independent 齊全、角色名、wikilink 路徑與反向；變更檔硬檢查、全庫警告。
+- index 數字更新：台灣文化 L2 達標 1、待補 12、待重寫 30。
+
 ## v2.8.1 — 2026-12-17
 
 - 自寫內容補強（2026-12-17 品質檢討後，阿文自寫 guides 與架構檔照 v2.8.0 標準補強）：`guides/ai-github-handbook.md` 由 81KB 研究報告堆積編譯為手冊主文（照做步驟、QUEST 對照表、主張來源對照）＋附錄研究證據摘要；Taigi 三件套口徑統一只做 Eng → Taigi、移除私人助理指令句、`tio̍h-ài` 標未定案（FU）、詞彙庫不在 repo 明標限制；`guides/ai-team-free-record.md` 補 Gemini Gems 2026-12-17 移除官方查證與附檔備份警告，stale_after 縮短為 2027-01-17。
