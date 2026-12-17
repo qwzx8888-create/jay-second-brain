@@ -6,19 +6,19 @@ categories: [ai-cli, herdr]
 sources:
   - url: https://github.com/herdrdev/herdr
     title: herdr 官方 repo（herdrdev/herdr）
-    type: official
+    type: article
     accessed: 2026-12-17
   - url: https://herdr.dev/
     title: herdr 官網
-    type: official
+    type: article
     accessed: 2026-12-17
   - url: https://herdr.dev/docs/tui/configuration/supported-agents
     title: herdr TUI supported agents 官方文件
-    type: official
+    type: article
     accessed: 2026-12-08
   - url: https://andrew.ooo/posts/herdr-agent-multiplexer-terminal-review/
     title: Herdr Review（第三方，2026-12-15 再查證版號）
-    type: web
+    type: article
     accessed: 2026-12-17
 status: active
 stale_after: 2027-01-17

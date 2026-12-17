@@ -6,23 +6,23 @@ categories: [ai-cli, fcc]
 sources:
   - url: https://github.com/Alishahryar1/free-claude-code
     title: free-claude-code（FCC）官方 repo
-    type: official
+    type: article
     accessed: 2026-12-17
   - url: https://pypi.org/project/free-claude-code/
     title: free-claude-code PyPI 套件頁
-    type: official
+    type: article
     accessed: 2026-12-17
   - url: https://github.com/farion1231/cc-switch
     title: CC-SWITCH 官方 repo
-    type: official
+    type: article
     accessed: 2026-12-17
   - url: https://github.com/yetone/magpie
     title: magpie 官方 repo
-    type: official
+    type: article
     accessed: 2026-12-17
   - url: https://github.com/router-for-me/EasyCLIProxyAPI
     title: EasyCLIProxyAPI 官方 repo
-    type: official
+    type: article
     accessed: 2026-12-17
 status: draft
 stale_after: 2027-01-17

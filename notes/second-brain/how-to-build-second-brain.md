@@ -6,23 +6,23 @@ categories: [second-brain, method]
 sources:
   - url: https://fortelabs.com/blog/para/
     title: The PARA Method（Tiago Forte，Forte Labs）
-    type: official
+    type: article
     accessed: 2026-12-17
   - url: https://www.buildingasecondbrain.com/
     title: Building a Second Brain 官方網站
-    type: official
+    type: article
     accessed: 2026-12-17
   - url: https://zettelkasten.de/introduction
     title: Introduction to the Zettelkasten Method
-    type: official
+    type: article
     accessed: 2026-12-17
   - url: https://techcrunch.com/2025/05/22/mozilla-is-shutting-down-read-it-later-app-pocket/
     title: Mozilla is shutting down read-it-later app Pocket（TechCrunch，2025-05-22）
-    type: news
+    type: article
     accessed: 2026-12-17
   - url: https://www.engadget.com/apps/mozilla-is-shutting-down-its-read-it-later-app-pocket-183247576.html
     title: Mozilla is shutting down its read-it-later app Pocket（Engadget，2025-05-22）
-    type: news
+    type: article
     accessed: 2026-12-17
 status: active
 stale_after: 2027-03-17
