@@ -112,6 +112,8 @@ MCP（Model Context Protocol）讓 AI 客戶端以標準方式連接外部工具
 - FU：快照中各工具的現況（版本、支援平台、額度）未逐項再查證，引用前查官方現況。
 - FU：本頁升 active 的條件未定：需逐項主張補公開可對帳來源，或改寫為純方法頁並移除快照層；待人工簽核時決定。
 
+- 平台口徑（2026-12-17 裁決）：github.com 為平台網域、不算機構；independent 依發布者判定——S1 wonderwhy-er、S2 AllanYiin、S3 herdrdev、S4 Alishahryar1 為不同發布者，可各自 independent: true；同一發布者多 repo 不獨立。
+
 ## 相關筆記
 
 - [[notes/ai-tools/skillops-suite-comparison|SkillOps 三技能對照表]]

@@ -41,7 +41,7 @@ reviewed:
 
 ## 結論
 
-三個 skill 是一組 SkillOps，互相接棒：**建立新 skill → 從失敗改進 → 有數據後系統化優化**。不要只裝其中一個，也不要把整包腳本搬進不相容的環境——借方法，不搬整包[F2：三份 SKILL.md 全文核對]。
+三個 skill 是一組 SkillOps，互相接棒：**建立新 skill → 從失敗改進 → 有數據後系統化優化**。不要只裝其中一個，也不要把整包腳本搬進不相容的環境——借方法，不搬整包[F3：單一發布者三份 SKILL.md 全文核對，嚴門降級]。
 
 ## 對照表（原創轉換，快照 2026-12-11）
 
@@ -59,7 +59,7 @@ reviewed:
 
 ## 1. skill-creator-advanced：建立
 
-流程：界定工作與邊界 → 修正語意結構與證據 → 執行機械 gate → 交付與維護。值得借用的做法[F2]：
+流程：界定工作與邊界 → 修正語意結構與證據 → 執行機械 gate → 交付與維護。值得借用的做法[F3：單一發布者，嚴門降級]：
 
 - `description` 是觸發關鍵：寫清「何時用」與「何時不用」，從大致能用調到穩定觸發且不亂觸發。
 - 主檔要短，長內容放 `references/`（progressive disclosure）；每步有動作、輸入、輸出、驗證。
@@ -70,13 +70,13 @@ reviewed:
 
 ## 2. skill-evolution：從失敗改進
 
-流程：確認證據 → 正規化失敗案例 → 分類根因選 decision route → 最小相容修改 → 轉 eval 與 gate → patch 計畫或 scoped patch → 驗證並更新 lifecycle。2026.8.15 版核心變化[F2]：六條 decision routes（core-patch、lifecycle-governance、tool-environment、safety-stop、optimizer-handoff、creator-handoff）一次只走一條；成功案例不直接升格永久規則（須重複成功、對照或反例 eval，證據不足只能 NO-CHANGE 或 EVAL-ONLY）；安全訊號優先 safety-stop；任一 gate FAIL／BLOCKED 時結論只能 FAIL 或 BLOCKED，局部 PASS 不具放行效力。
+流程：確認證據 → 正規化失敗案例 → 分類根因選 decision route → 最小相容修改 → 轉 eval 與 gate → patch 計畫或 scoped patch → 驗證並更新 lifecycle。2026.8.15 版核心變化[F3：單一發布者，嚴門降級]：六條 decision routes（core-patch、lifecycle-governance、tool-environment、safety-stop、optimizer-handoff、creator-handoff）一次只走一條；成功案例不直接升格永久規則（須重複成功、對照或反例 eval，證據不足只能 NO-CHANGE 或 EVAL-ONLY）；安全訊號優先 safety-stop；任一 gate FAIL／BLOCKED 時結論只能 FAIL 或 BLOCKED，局部 PASS 不具放行效力。
 
 值得借用：失敗先分類（trigger、workflow、tool contract、環境漂移、安全、output contract、drift、eval 缺口、過時知識），一個失敗不推出多個無關修改；修改順序由小到大（no-change → eval-only → description → workflow gate → reference → script → regression gate → handoff → merge／split → deprecate／retire），選能阻止復發且影響面最小者；每個 lesson 對應 patch、eval 或明確 no-change 決定。
 
 ## 3. skill-optimizer：用數據優化
 
-方法來源是 Microsoft SkillOpt：把 skill 文件視為可訓練的文字狀態，target agent 凍結，optimizer 只分析 trajectory 並提出有上限的 add／delete／replace 修改，候選修改須通過 held-out validation gate 才採納[F2：Microsoft Research 官方部落格＋官方 repo 一致；其 benchmark 宣稱屬研究自述，見附錄]。
+方法來源是 Microsoft SkillOpt：把 skill 文件視為可訓練的文字狀態，target agent 凍結，optimizer 只分析 trajectory 並提出有上限的 add／delete／replace 修改，候選修改須通過 held-out validation gate 才採納[F3：單一機構 Microsoft 官方部落格＋官方 repo，嚴門降級；其 benchmark 宣稱屬研究自述，見附錄]。
 
 值得借用：沒有 paired held-out 證據不能宣稱已改善，只能輸出 BENCHMARK-DESIGN 或 CANDIDATE-PATCH；validation／test 不可含 optimizer 用過的 train 例子；每輪只改少數變數，保留舊版與 rollback；被拒修改保存原因作負回饋；採納前須 old baseline 對 candidate 的配對比較，含 pass-rate、成本、延遲、trigger 與鄰近混淆門檻。
 
@@ -98,7 +98,7 @@ reviewed:
 |---|---|---|
 | 三技能接棒分工與對照表（版本／規模 2026-12-11 快照） | S1（2026-12-17 查核 404，快照缺口） | F3（快照降級） |
 | creator／evolution 流程與值得借用做法 | S1 快照全文核對紀錄 | F3 |
-| optimizer 方法源自 Microsoft SkillOpt、held-out gate 才採納 | S2 官方部落格（S3 同機構 repo，independent: false） | F2 |
+| optimizer 方法源自 Microsoft SkillOpt、held-out gate 才採納 | S2 官方部落格（S3 同機構 repo，independent: false） | F3（單一機構，嚴門降級） |
 | SkillOpt benchmark 效果宣稱 | S2 研究自述 | F3（未獨立複現） |
 | 三領合計 163 檔（114＋39＋10） | 快照分項加總 | F3（算術更正，快照數字） |
 
