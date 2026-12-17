@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.8.8 — 2026-12-17
+
+- SYNC 全掃清單定案（SCHEMA 新增「SYNC 全掃清單」節）：收到「SYNC 看最新更新」或同步／接手／交叉簽任務，先全掃 `jay-second-brain` 與 `jay-muse-skills` 兩 repo 全部 open PR 逐領列清單（分頁掃完、0 領明寫），逐領查 reviews／issue comments／review comments（含未解決 thread），逐領給處置（merge／修正後簽／暫不 merge／已被取代關閉／待作者回覆／待維護者決定），結尾對帳「開掃 N 領 = 處置 N 領」並重掃確認無漏領；清單與處置寫入 PR review／comment 留痕，未查明標未查。`knowledge_quality_gate`、`llm_wiki_maintain` 技能同步同口徑。理由：只看傳話提到或最新那領會漏領，舊 PR 被新版取代後仍 open 無人處置即為實例。
+
 ## v2.8.7 — 2026-12-17
 
 - 稽核留痕定案（SCHEMA 新增「稽核留痕」節）：所有稽核紀錄、交叉簽結論一律以 GitHub PR review／comment 留痕，本地 validate 摘要附 comment；全庫審核報告以 PR 說明／comment 記範圍、未查項目與處置；維護者只傳話「SYNC 看最新更新」，審查內容不經傳話承載。理由：2026-12-17 全庫審核實測單日 54 次 merge、中位數 1.7 分鐘，交叉審查在 PR 之外留不下可稽核紀錄。本 PR 即首領留痕示範，結論與證據寫在 PR 說明，待交叉 review 後 merge。
