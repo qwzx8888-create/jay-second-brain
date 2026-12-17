@@ -1,8 +1,8 @@
 # 第二大腦 SCHEMA
 
-- 生效：2026-12-12（v1.5.0）；2026-12-16 修訂（v2.4.0）：categories 詞彙表、sources 物件格式與留言遮名、私人佇列交接、版本一致性檢查；2026-12-16 再修訂（v2.4.1）：map_entries 詞彙表 v1、決策紀錄文字清理；2026-12-17 修訂（v2.8.0）：知識品質分級與條目完成定義（雙軸分級、主文＋附錄、硬門檻、done 與 publishable 拆狀態）
+- 生效：2026-12-12（v1.5.0）；2026-12-16 修訂（v2.4.0）：categories 詞彙表、sources 物件格式與留言遮名、私人佇列交接、版本一致性檢查；2026-12-16 再修訂（v2.4.1）：map_entries 詞彙表 v1、決策紀錄文字清理；2026-12-17 修訂（v2.8.0）：知識品質分級與條目完成定義（雙軸分級、主文＋附錄、硬門檻、done 與 publishable 拆狀態）；2026-12-17 再修訂（v2.8.1）：遷移期文字清理、CI Lint 執行方式回寫、purpose.md 補齊
 - 依據：第二大腦長久架構研究（2026-12-12）與 AI 團隊諮詢（Claude、ChatGPT 獨立回答，Gemini 審查）；使用者 於 2026-12-12 拍板：不搬資料夾、加 aliases、舊頁現在分批補、內容授權 CC BY-SA 4.0、33 條 wikilinks 寫入。
-- 適用對象：Muse、AI 網頁團隊、未來的 CLI 團隊與 DESKTOP APP。任何 agent 寫入第二大腦前先讀本檔與 index.md。
+- 適用對象：Muse、AI 網頁團隊、未來的 CLI 團隊與 DESKTOP APP。任何 agent 寫入第二大腦前先讀本檔、index.md 與 purpose.md（目的與品質原則）。
 
 ## 設計原則
 
@@ -42,6 +42,10 @@ reviewed:            # 非布林；未審留空，不准填假日期
 status: active       # active | draft | superseded | retired
 stale_after: 2027-06-12   # 只給快變事實（價格、版本、額度）；timeless 知識省略，不全填
 lang: zh-TW          # BCP 47：zh-TW 台灣華語 | nan-TW 台灣台語 | hak-TW 台灣客語 | en；Hanlo 是書寫策略，另在內文或 categories 註明
+quality:             # 知識品質最小集（2026-12-17 定）；未判定留空，不編造
+  level: L1          # L0 攝入卡 | L1 查核備忘 | L2 編譯知識
+  fact_level: F2     # 主文最弱關鍵主張：F1 | F2 | F3 | F4 | FU
+  publishable: false # true 須過硬門檻四項（含人工簽核）；done 不等於 publishable
 created: 2026-12-12  # 自動產生，不手填
 updated: 2026-12-12  # 由腳本/git 更新，不手填
 ---
@@ -113,7 +117,7 @@ categories 只用下表詞彙，兼具多列；與資料夾分工，不因分類
 1. 自足敘事：背景、經過、爭議、現況（快變事實標 as-of／`stale_after`）；人物條目有小傳或時間軸，事件有時間、地點、人物；詞彙／清單／地圖題材須實際交付詞彙表／清單／對照表——標題承諾什麼，主文交付什麼。
 2. 主張就近附來源：關鍵主張旁即有來源入口（連結、典藏單位、頁碼／時間碼），不是全篇最後放一節名單就算；`sources` 登記與正文主張一一對應，官方首頁只是入口不是證據。
 3. 原創轉換至少一項（見硬門檻）：時間軸、對照表、證據分層表、關係整理等編譯產物，證明是編譯不是搬運。
-4. wikilinks 實體互連：連實質關係頁（不只連總覽），新頁順手補反向連結或在 PR 說明記待補。
+4. wikilinks 實體互連：連實質關係頁（不只連總覽），新頁順手補反向連結或在 PR 說明記待補。**雙向連結須解析到實際檔案位置**（2026-12-17 定）：路徑式 wikilink（如 `[[notes/ai-tools/xxx|顯示名]]`）的路徑必須對到 repo 內真實存在的檔案，檔名對但目錄錯算斷鏈；裸名 wikilink 須對到全庫唯一 slug 或頁面 title；反向連結的目標檔案須真實存在且能連回本頁。CI／健檢／validate 腳本機械檢查：路徑式解析不到實際檔案為錯誤，缺反向連結為警告待補。
 
 附錄須有：
 
@@ -197,7 +201,7 @@ categories 只用下表詞彙，兼具多列；與資料夾分工，不因分類
 - 格式 `[[穩定頁名]]`，頁名用台灣正體字或 Hanlo 正名；同義異名只留一個正名，其他寫成別名說明，不另開頁。
 - 每頁至少連 1 個相關頁；新頁寫入時順手在被連頁面補反向連結，或至少在 PR 說明記下待補。
 - 改名 = 全 repo 更新連結 + 跑 lint 查斷鏈，同一 PR 完成，不分兩次。
-- 舊頁補連結分批做（見遷移計畫），不一次大改約 48 頁。
+- 舊頁補連結分批做（見「舊頁補強節奏」），不一次大改全庫。
 - 注意：GitHub 網頁不渲染 wikilinks，會顯示 `[[...]]` 原文；這是已知代價，換取 Obsidian/gbrain/未來 DESKTOP 的圖譜材料。33 條 wikilinks 已於 2026-12-12 經 使用者 拍板寫入公開 repo（v1.5.0）。
 
 ## 決策紀錄（2026-12-16 清理：公開 repo 現無 log 檔）
@@ -214,7 +218,9 @@ categories 只用下表詞彙，兼具多列；與資料夾分工，不因分類
 
 **Query**：先讀 index.md 找頁，再讀頁；回答附來源連結；查不到就說查不到，不用記憶補。查詢產生的好綜整，經查核後可晉升為 synthesis 頁（這是記憶進知識層的唯一閘門）。
 
-**Lint**（定期或大批寫入後跑）：斷鏈、孤兒頁、缺 sources、新頁 sources 是否物件格式、categories 是否在受控詞彙表內、stale_after 已過期、frontmatter 格式、簡體字/Hanlo 語言檢查、公開 repo 誤入私人資訊（帳號、路徑、公司資料）、版本一致性（index 版本與 CHANGELOG 最新版相同；index 版本異動的同一 PR 必須同步 CHANGELOG）。Lint 只出報告與修正 PR，不直接改 main。
+**Lint 執行方式（2026-12-17 回寫現況）**：CI 已上線，PR 觸發 `scripts/check_docs.py`。硬擋項：受控詞彙、版本一致性（index 與 CHANGELOG）、斷鏈、密鑰形狀，任一失敗 PR 不可合併；品質機械檢查（主文字數下限、sources 筆數、Facebook-only、缺出處與回訪／附錄、type 與深度矛盾）為 warn-only 警告，不硬擋、不入私人 pattern。CI 只擋形式，事實正確性靠三查、顧問與人工簽核。本地可先跑同一腳本再開 PR，結果記 PR 說明。
+
+**Lint 清單**（定期或大批寫入後跑）：斷鏈、孤兒頁、缺 sources、新頁 sources 是否物件格式、categories 是否在受控詞彙表內、stale_after 已過期、frontmatter 格式、簡體字/Hanlo 語言檢查、公開 repo 誤入私人資訊（帳號、路徑、公司資料）、版本一致性（index 版本與 CHANGELOG 最新版相同；index 版本異動的同一 PR 必須同步 CHANGELOG）。Lint 只出報告與修正 PR，不直接改 main。
 
 ## 污染防護（寫死，不可協商）
 
@@ -223,9 +229,11 @@ categories 只用下表詞彙，兼具多列；與資料夾分工，不因分類
 - GPL/AGPL 專案只用不抄碼（nashsu、inkeep 等），不把其程式碼打包進自有 DESKTOP 或產品。
 - 語言污染防線：L2 寫入必經台灣正體字/Hanlo 規則檢查；摘要品質未確認的工具不自動寫 L2。
 
-## 遷移計畫（全部走 PR）
+## 舊頁補強節奏（2026-12-17 清理遷移期文字）
 
-1. PR 1（v1.5.0，本次）：加 `SCHEMA.md` + `purpose.md` + `LICENSE`（CC BY-SA 4.0），index.md 改真相層說法，12 份主筆記加 33 條 wikilinks。
-2. PR 2 起：舊頁分批補 frontmatter + wikilinks，每批 5–8 頁、一個主題；sources 補不齊的標 `sources: []` + 待查，不編造。順序建議：先 notes/second-brain/（方法論，之後所有頁的範本），再 ai-tools、ai-cli、cross-machine，guides 最後。
-3. 每批跑一次 lint 清單（人工版即可），結果記 PR 說明。
-4. wikilinks 累積到約 100 條或舊頁補完後，重新匯入 gbrain 驗圖譜，再決定語意搜尋。
+原遷移計畫（v1.5.0 起分批補 frontmatter／wikilinks）已由後續版本逐步落實，遷移期文字退場，改記現行節奏：
+
+1. `purpose.md` 已於 2026-12-17（v2.8.1）補齊，先讀順序為 index.md、SCHEMA.md、purpose.md。
+2. 舊頁補 frontmatter、sources 物件格式與 wikilinks 分批走 PR，每批上限 3 篇（品質閘門節奏），sources 補不齊標待查、不編造。
+3. 每批跑 CI Lint（見上），三查結果與已知缺口記 PR 說明。
+4. 圖譜／語意搜尋等衍生層待舊頁補完後再評估，不回寫真相層。

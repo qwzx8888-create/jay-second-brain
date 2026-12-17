@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.8.1 — 2026-12-17
+
+- 自寫內容補強（2026-12-17 品質檢討後，阿文自寫 guides 與架構檔照 v2.8.0 標準補強）：`guides/ai-github-handbook.md` 由 81KB 研究報告堆積編譯為手冊主文（照做步驟、QUEST 對照表、主張來源對照）＋附錄研究證據摘要；Taigi 三件套口徑統一只做 Eng → Taigi、移除私人助理指令句、`tio̍h-ài` 標未定案（FU）、詞彙庫不在 repo 明標限制；`guides/ai-team-free-record.md` 補 Gemini Gems 2026-12-17 移除官方查證與附檔備份警告，stale_after 縮短為 2027-01-17。
+- 新建 `purpose.md`（夢想／分層／品質原則），補齊 SCHEMA 遷移計畫預設而長期缺席的檔案；`README.md` 先讀清單改三份並提 purpose。
+- `SCHEMA.md` 清理遷移期文字（改記舊頁補強節奏）、回寫 CI Lint 執行方式（PR 觸發 `scripts/check_docs.py`，硬擋與 warn-only 分工）。
+- `CHANGELOG.md` 清理 v1.1.0「進行中」與內部里程碑流水帳。
+- `index.md` 版本升 v2.8.1，與本檔一致；自寫補強頁狀態欄更新（待維護者人工簽核）。
+
 ## v2.8.0 — 2026-12-17
 
 - 知識品質制度上線（2026-12-17 台灣文化 43 篇全面品質檢討：達標 0、堪用待補 13、不及格 30）：`SCHEMA.md` 新增「知識品質分級與條目完成定義」——雙軸分級（流程 L0 攝入卡／L1 查核備忘／L2 編譯知識 × 事實 F1–F4／FU，主文只收 L2×F1／F2）、條目結構主文（查證知識）＋附錄（查證紀錄／矛盾辯論／未裁決，事實等級分開寫明目的，矛盾點可作思考分支）、歷史異說保留原則、硬門檻四項（claim 覆蓋 100%、≥2 獨立來源、原創轉換 ≥1、人工簽核）、深度／追溯／重用三查、每批上限 3 篇、done 與 publishable 拆狀態、授權清理／來源封存快照／台語改寫閘門／讀者糾錯入口四項補漏閘門。
@@ -51,20 +59,9 @@
 
 - 新增 `SCHEMA.md`：frontmatter 最小集、wikilinks、來源追溯與 Lint 規則生效。
 
-## v1.1.0 — 2026-12-09（進行中）
+## v1.1.0 — 2026-12-09
 
-第二大腦其他內容分類並推入。
-
-- 新增 `index.md`：第二大腦總目錄，分類與全部 7 項內容對照表。
-- 新增 `notes/second-brain/how-to-build-second-brain.md` 精華版、 `notes/ai-cli/fcc-team-integration.md`、`notes/ai-cli/herdr-multi-agent.md`、`notes/ai-cli/herdr-roles-dispatch.md` 精華版。
-- 新增 `notes/cross-machine/tailscale-herdr-muse-chatgpt-antigravity.md` 全文、`notes/ai-tools/desktop-commander-mcp-gemini.md` 全文。
-- 更新 `README.md`：結構改為分類版。
-
-2026-12-09 M5 已完成：手冊已寫入 Notion（已整理）並加入 NotebookLM 當第 7 個來源，兩題驗證通過，Notion NotebookLM 已打勾，index.md 第 7 項已改為三邊已同步。
-
-2026-12-09 M2、M3 已完成：4 篇 Notion 全文照原文搬入 GitHub，index.md 第 1-4 項已改為全文已推。
-
-待做：無，M1 至 M5 皆已完成；下一則新知識走 M6。
+- 新增 `index.md` 總目錄與內容對照表；第二大腦方法論、AI-CLI、跨機、AI 工具等筆記分類推入；`README.md` 結構改為分類版。
 
 ## v1.0.0 — 2026-12-09
 
