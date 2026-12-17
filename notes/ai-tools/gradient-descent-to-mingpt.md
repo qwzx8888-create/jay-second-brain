@@ -117,11 +117,11 @@ for step in range(3):
 
 | claim | 來源編號 | 事實等級 |
 |---|---|---|
-| 梯度更新式、反傳遞為連鎖律／反向模式自動微分 | S6 CS230、S7 CS231n（同校，S7 independent: false） | F2 |
-| micrograd 約 100 行、minGPT 約 300 行（作者描述） | S3、S2（與 S1 同作者，independent: false） | F2（不作精確宣稱） |
-| minGPT 三檔分工、MIT 授權、2023-01 起 semi-archived | S1、S2 | F2 |
-| nanoGPT 2025-11 標示 deprecated、後繼 nanochat | S5、S8（同作者） | F2 |
-| 一步梯度下降算例數字（w=1→1.8→2.28；η=0.3 時 L=31.36） | 本頁原創手算，可複核 | F2 |
+| 梯度更新式、反傳遞為連鎖律／反向模式自動微分 | S6 CS230、S7 CS231n（同校，S7 independent: false） | F3（同一機構，嚴門降級） |
+| micrograd 約 100 行、minGPT 約 300 行（作者描述） | S3、S2（與 S1 同作者，independent: false） | F3（同一作者，嚴門降級；不作精確宣稱） |
+| minGPT 三檔分工、MIT 授權、2023-01 起 semi-archived | S1、S2 | F3（同一作者，嚴門降級） |
+| nanoGPT 2025-11 標示 deprecated、後繼 nanochat | S5、S8（同作者） | F3（同一作者，嚴門降級） |
+| 一步梯度下降算例數字（w=1→1.8→2.28；η=0.3 時 L=31.36） | 本頁原創手算，可複核 | F3（原創手算無第二機構，嚴門降級） |
 | 2026 年現代配方（RoPE／RMSNorm／SwiGLU／GQA 等）為常見取向 | 逐項一手來源未登記（見附錄） | F3／FU（已移附錄） |
 
 本附錄目的：保存查證過程；算例與程式片段為本頁原創示範，數字可手算複核。
@@ -136,10 +136,10 @@ for step in range(3):
 
 | 主張 | 一方說法（來源） | 另一方說法（來源） | F 等級與裁決 |
 |---|---|---|---|
-| minGPT 約 300 行、micrograd 約 100 行 | 作者描述 [gr4][gr3] | 行數隨版本與計法而異 | F2，寫「作者以約 X 行描述」，不作精確宣稱 |
+| minGPT 約 300 行、micrograd 約 100 行 | 作者描述 [gr4][gr3] | 行數隨版本與計法而異 | F3（同一作者，嚴門降級），寫「作者以約 X 行描述」，不作精確宣稱 |
 | 現代配方（RoPE／RMSNorm／SwiGLU／GQA）是標準配置 | 常見歸納 | 各模型家族取捨不同，MoE／MLA 非通則 | 全稱說法 F3；「常見取向」亦屬 F3／FU，配方細節已移附錄，主文只留限定結論 |
 | loss 下降等於學會 | 直覺講法 | 可能過擬合，須看驗證集 | F4 講法，主文已拆解 |
-| nanoGPT 後繼為 nanochat | nanoGPT README 2025-11 更新 [gr6] | nanochat 定位為完整管線、非逐檔對應 [gr7] | F2：入口換代成立，逐檔對應不主張 |
+| nanoGPT 後繼為 nanochat | nanoGPT README 2025-11 更新 [gr6] | nanochat 定位為完整管線、非逐檔對應 [gr7] | F3（同一作者，嚴門降級）：入口換代成立，逐檔對應不主張 |
 
 ### 現代配方對照（F3／FU，2026-12-17 自主文移入）
 

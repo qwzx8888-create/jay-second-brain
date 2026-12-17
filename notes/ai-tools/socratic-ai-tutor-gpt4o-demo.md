@@ -105,9 +105,9 @@ OpenAI 的 Study Mode 把同一原則產品化：蘇格拉底式提問、鷹架�
 | 示範情境與 Khan 自述（兒子已修微積分、功能未開放一般使用者） | S1 EdSurge | F3（軼事） |
 | GPT-4o 2026-02-13 自 ChatGPT 退役、Custom GPTs 保留至 2026-04-03 | S2 OpenAI Help | F1（官方） |
 | Study Mode 蘇格拉底式提問與鷹架式回應 | S3 OpenAI 官方（與 S2 同機構，independent: false） | F1（官方） |
-| gpt-4o 系列 API 2027-01-14 shutdown、替代 gpt-6-luna | S4 官方 deprecations（同機構） | F1（官方）；92 天通知落差 S7 為 F2、是否違反政策 FU |
-| Kestin 等 194 名學生、AI 家教組增益較大（中位數後測 4.5 對 3.5） | S5 Scientific Reports | F2 |
-| Bastani 等無護欄組撤除 AI 後低約 17%、Tutor 組大致避免 | S6 PNAS | F2 |
+| gpt-4o 系列 API 2027-01-14 shutdown、替代 gpt-6-luna | S4 官方 deprecations（同機構） | F1（官方）；92 天通知落差 S7 為 F3（單一機構，嚴門降級）、是否違反政策 FU |
+| Kestin 等 194 名學生、AI 家教組增益較大（中位數後測 4.5 對 3.5） | S5 Scientific Reports | F3（單一機構，嚴門降級） |
+| Bastani 等無護欄組撤除 AI 後低約 17%、Tutor 組大致避免 | S6 PNAS | F3（單一機構，嚴門降級） |
 
 本附錄目的：保存更正紀錄與證據分級；過時說法保留更正痕跡，不直接刪除。
 
@@ -123,7 +123,7 @@ OpenAI 的 Study Mode 把同一原則產品化：蘇格拉底式提問、鷹架�
 |---|---|---|---|
 | GPT-4o API 繼續提供、未來另行預告 | OpenAI Help 頁（2026-12-16 查核）[r1] | API deprecations 頁明列 2027-01-14 shutdown [soc1] | 舊說 F4（已過時）；新說 F1（官方原典），主文已更正 |
 | 通知期符合官方政策 | 官方政策：一般可用模型至少六個月，安全／合規例外 [soc1] | 獨立整理指實際 92 天、未見例外說明 [soc2] | 日期 F1；是否違反政策 FU，不推論動機 |
-| AI 家教有效 | Kestin 等增益較大 [soc3] | Bastani 等無護欄組撤除後低約 17% [soc4] | 兩者皆 F1／F2，設計條件不同，並列不調和 |
+| AI 家教有效 | Kestin 等增益較大 [soc3] | Bastani 等無護欄組撤除後低約 17% [soc4] | 兩者皆 F3（各自單一機構，嚴門降級），設計條件不同，並列不調和 |
 | 示範證明學習成效 | 影片廣傳印象 | EdSurge 揭露學生背景與功能未開放 [r2] | 示範屬 F3（軼事），成效須看隨機試驗 |
 
 ### 未裁決清單（FU）
