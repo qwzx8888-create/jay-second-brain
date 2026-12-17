@@ -8,37 +8,44 @@ sources:
     title: free-claude-code（FCC）官方 repo
     type: article
     accessed: 2026-12-17
+    independent: true
   - url: https://pypi.org/project/free-claude-code/
     title: free-claude-code PyPI 套件頁
     type: article
     accessed: 2026-12-17
+    independent: false
   - url: https://github.com/farion1231/cc-switch
     title: CC-SWITCH 官方 repo
     type: article
     accessed: 2026-12-17
+    independent: true
   - url: https://github.com/yetone/magpie
     title: magpie 官方 repo
     type: article
     accessed: 2026-12-17
+    independent: true
   - url: https://github.com/router-for-me/EasyCLIProxyAPI
     title: EasyCLIProxyAPI 官方 repo
     type: article
     accessed: 2026-12-17
+    independent: true
 status: draft
 stale_after: 2027-01-17
 lang: zh-TW
 quality:
   level: L1
-  fact_level: F2
+  fact_level: F3
   publishable: false
 created: 2026-12-08
 updated: 2026-12-17
 reviewed:
-  by: 阿文（2026-12-17 依 v2.8.0 品質標準編譯查核）；人工簽核待 YEN
+  by: 阿文（2026-12-17 依 v2.8.0 品質標準編譯查核）；人工簽核待使用者
   at: 2026-12-17
 ---
 
 # FCC 免費 AI-CLI 團隊整合 — 紙上評估與安全警告（draft）
+
+> ⚠️ 待簽核：本篇未經維護者人工簽核，`quality.level: L1`、`publishable: false`、`status: draft`；簽核前不作定版或公開宣稱，內容以查證日期與附錄等級為準。
 
 > **狀態說明**：本頁維持 `draft`。理由有二：一、本頁整合架構屬紙上評估——四套工具的定位與埠號查過官方文件，但推薦架構（FCC 唯一入口＋上游池＋CC-SWITCH 備援）未經完整實裝驗證，不得當已驗證的部署指南；二、FCC 安全設定（見下節）完成並複核前，不應照「常駐」建議部署。主文只收 F1／F2 主張；行銷數字與顧問分歧在附錄標 F3／FU。
 
@@ -88,6 +95,15 @@ CLI 分工（評估建議）：主力殼做規劃與重構，快速殼做小改�
 - EasyCLIProxyAPI：https://github.com/router-for-me/EasyCLIProxyAPI
 
 ## 附錄：查證紀錄、矛盾與未裁決
+
+### claim 對帳（主文關鍵主張）
+
+| claim | 來源編號 | 事實等級 |
+|---|---|---|
+| FCC 當時版本預設 HOST=0.0.0.0、驗證關閉、預設 token 公開（2026-12-09 原始碼核對） | S1（S2 為同一專案 PyPI 頁，independent: false） | F3（單源＋版本時點，現況未複核） |
+| 四套工具定位與埠號 8082／3425／8317／15721 | S1、S3、S4、S5 各官方 repo | F2 |
+| 推薦三層架構（FCC 唯一入口＋上游池＋CC-SWITCH 直接模式） | 編譯評估，無實裝紀錄 | F3（紙上評估） |
+| 供應商數／免費 token 等行銷數字 | S1 README 自述 | F3（廠商自述，不入主文作事實） |
 
 目的：行銷宣稱、顧問分歧與未實裝事項放這裡，不冒充主文事實。
 
