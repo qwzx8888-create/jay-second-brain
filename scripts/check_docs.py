@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""jay-second-brain CI checks (phase 1, updated 2026-12-16 for SCHEMA v2.4.1).
+"""jay-second-brain CI checks (updated 2026-12-17 for SCHEMA v2.8.0).
 
 Hard fail: unparseable frontmatter, broken relative Markdown links,
 generic secret-shaped strings, values outside the SCHEMA controlled
@@ -10,6 +10,12 @@ sources objects missing fields, placeholder links, broken wikilinks,
 expired stale_after) -- known P1/P2 tracked by the hourly lint and the
 daily backfill batch, so phase 1 must not block PRs on them. Promote to
 hard fail once the backlog is cleared.
+Warn only (knowledge quality, SCHEMA v2.8.0, notes/ only): main-text
+length below the floor, fewer than 2 sources, Facebook-only sources,
+missing 出處與回訪 / 附錄 sections, and type: synthesis with a main
+text under 300 chars. These are form indicators only -- passing them
+does not prove an entry is L2 compiled knowledge; the depth/trace/reuse
+review and human sign-off decide that. Quality warnings never block.
 No private patterns are listed here: this file is public. Private-pattern
 checks stay in the local pre-publication gate.
 Vocabulary lists mirror SCHEMA.md; update both in the same PR.
@@ -174,6 +180,48 @@ for md in md_files:
     m = re.search(r"^stale_after:\s*(\d{4}-\d{2}-\d{2})", fm, re.M)
     if m and datetime.date.fromisoformat(m.group(1)) < today:
         warnings.append(f"{rel}: stale_after {m.group(1)} expired")
+
+    # Knowledge-quality form warnings (SCHEMA v2.8.0, warn-only, notes/ only).
+    # Main text excludes frontmatter and the 出處與回訪 / 附錄 / 相關 sections,
+    # so appendix length never inflates main-text depth.
+    if rel.parts and rel.parts[0] == "notes":
+        body = text[end + 4:]
+        main_parts, in_excluded = [], False
+        for line in body.splitlines():
+            heading = re.match(r"^#{1,6}\s+(.*)$", line)
+            if heading:
+                in_excluded = any(k in heading.group(1)
+                                  for k in ("出處與回訪", "附錄", "相關"))
+                if in_excluded:
+                    continue
+            if not in_excluded:
+                main_parts.append(line)
+        main_len = len(re.sub(r"\s", "", "\n".join(main_parts)))
+        if main_len < 500:
+            warnings.append(
+                f"{rel}: quality: main text {main_len} chars (< 500 floor; "
+                "L2 candidate suggests >= 1500)")
+        if scalar("type") == "synthesis" and main_len < 300:
+            warnings.append(
+                f"{rel}: quality: type synthesis but main text only "
+                f"{main_len} chars (< 300)")
+        src_urls = re.findall(r"^\s*-?\s*url:\s*(\S+)", fm, re.M)
+        if not src_urls:  # legacy plain-URL source items
+            src_urls = re.findall(r"^\s*-\s+(https?://\S+)", fm, re.M)
+        if len(src_urls) < 2:
+            warnings.append(
+                f"{rel}: quality: sources {len(src_urls)} (< 2 independent "
+                "sources required)")
+        if src_urls and all("facebook.com" in u for u in src_urls):
+            warnings.append(
+                f"{rel}: quality: Facebook-only sources "
+                f"({len(src_urls)}); an institutional/original source is required")
+        if not re.search(r"^#{1,6}\s+.*出處與回訪", body, re.M):
+            warnings.append(f"{rel}: quality: missing 出處與回訪 section")
+        if not re.search(r"^#{1,6}\s+.*附錄", body, re.M):
+            warnings.append(
+                f"{rel}: quality: missing 附錄 section "
+                "(verification record / contradictions / unresolved)")
 
 for w in warnings:
     print(f"::warning::{w}")
