@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.8.5 — 2026-12-17
+
+- 全庫審核收尾（阿文負責部分）：README／index「公開版」宣稱改與 draft 現況一致（72 頁全 draft、publishable false，L1 71 篇、L2 1 篇蔡阿信；index 狀態欄統一「公開 draft」）；purpose 數字同步（待補／待重寫舊口徑取代）。
+- signoff 語意定版（SCHEMA）：真簽核（誰＋日期＋範圍）才算簽核；`pending cross-sign` 為未簽核標記、不得 publishable，check_docs Q1 視同缺漏；缺 key 為未簽核舊頁待補。交叉簽 L1 入庫不等於人工簽核晉升。
+- 公開範圍未核實處置裁決（SCHEMA Q9）：新件閘門 FAIL 先擋——withheld／unverified 來源不得支撐 F1／F2 主張、主文只寫公開資訊查證部分；舊件 23 檔逐篇核實公開範圍或降摘要範圍，列佇列處理。
+
 ## v2.8.4 — 2026-12-17
 
 - 台灣文化 43 篇擴寫全數簽 L1 入庫收尾：index 狀態同步（舊待補／待重寫口徑取代，台灣文化共 52 篇、L2 達標 1 篇蔡阿信、餘 51 篇 L1 待人工簽核 draft publishable false；敏感三篇維持 L1／FU 異說並列未升 L2）。

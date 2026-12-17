@@ -11,10 +11,10 @@ expired stale_after) -- known P1/P2 tracked by the hourly lint and the
 daily backfill batch, so phase 1 must not block PRs on them. Promote to
 hard fail once the backlog is cleared.
 Pre-push L2 self-check (2026-12-17, notes/ + guides/ entries, codes
-Q1-Q8): status/quality consistency, F2 independent-source count,
+Q1-Q9): status/quality consistency, F2 independent-source count,
 claim reconciliation table, per-source independent field, role name
 YEN in body, wikilink path resolution + reverse link. Default CI mode
-reports Q1-Q8 as warnings for the whole repo (legacy backlog must not
+reports Q1-Q9 as warnings for the whole repo (legacy backlog must not
 break CI); `--pre-push [file...]` makes them hard FAIL for the scoped
 batch files only (no file = git-changed .md; `--pre-push --all` = every
 entry, audit mode). Push only after the scoped run passes; see SCHEMA
@@ -52,7 +52,7 @@ SOURCE_TYPES = {"article", "book", "archive", "video", "audio", "dataset", "othe
 SOURCE_FIELDS = ("title", "url", "accessed", "type")
 errors, warnings = [], []
 
-# ---- pre-push scope (Q1-Q8 hard only for scoped batch files) ----
+# ---- pre-push scope (Q1-Q9 hard only for scoped batch files) ----
 PRE_PUSH = "--pre-push" in sys.argv[1:]
 PRE_ALL = "--all" in sys.argv[1:]
 _scope_args = [a for a in sys.argv[1:] if a not in ("--pre-push", "--all")]
@@ -119,7 +119,7 @@ if iv and cv and iv.group(1) != cv.group(1):
     errors.append(f"version mismatch: index {iv.group(1)} != CHANGELOG {cv.group(1)}")
 
 
-# ---- Q1-Q8 pre-push L2 self-check (notes/ + guides/ entries) ----
+# ---- Q1-Q9 pre-push L2 self-check (notes/ + guides/ entries) ----
 def _fm_block(fm, key):
     """Indented sub-fields of a frontmatter mapping block, as dict."""
     m = re.search(rf"^{key}:[ \t]*$", fm, re.M)
@@ -204,7 +204,7 @@ def _publisher_key(url):
     return host
 
 def q_checks(rel, fm, body, status):
-    """Return [(code, msg)] Q1-Q8 violations for one entry.
+    """Return [(code, msg)] Q1-Q9 violations for one entry.
     Claim-row F2 source-count is advisory only (returned as Q2W):
     the template entry itself has F2 rows resting on one archive
     source, so that call stays with human sign-off, not the script."""
@@ -242,9 +242,10 @@ def q_checks(rel, fm, body, status):
             out.append(("Q1", f"publishable:true 但 fact_level:{fact}"
                               "（主文只收 F1/F2）"))
         reviewed = _fm_block(fm, "reviewed") or {}
-        if not reviewed.get("signoff"):
-            out.append(("Q1", "publishable:true 但 reviewed.signoff 缺漏"
-                              "（未人工簽核不得 publishable）"))
+        signoff = (reviewed.get("signoff") or "").strip()
+        if not signoff or signoff.lower().startswith("pending"):
+            out.append(("Q1", "publishable:true 但 reviewed.signoff 缺漏或為 pending 未簽核標記"
+                              "（pending cross-sign 不是簽核，未人工簽核不得 publishable）"))
     items = _source_items(fm)
     if not items:
         out.append(("Q4", "sources 為空，無可追溯來源"))
@@ -270,6 +271,16 @@ def q_checks(rel, fm, body, status):
     if fact == "F2" and indep_true < 2:
         out.append(("Q2", f"fact_level:F2 但 independent:true 僅 "
                           f"{indep_true} 筆（須 ≥2，F2 灌水）"))
+    # Q9 公開範圍未核實：withheld/unverified 來源不支撐 F1/F2 主張
+    withheld_idx = set()
+    for n, it in enumerate(items, 1):
+        scope = (it.get("public_scope") or "").split("#")[0].strip()
+        ustat = (it.get("url_status") or "").split("#")[0].strip()
+        if scope == "unverified" or ustat == "withheld-private":
+            withheld_idx.add(n)
+            if it.get("independent") == "true":
+                out.append(("Q9", f"sources[{n}] 公開範圍未核實卻 independent:true"
+                                   "（withheld 線索不計獨立來源）"))
     found, rows = _claim_table(body)
     if not found:
         out.append(("Q3", "缺 claim 對帳表（附錄 claim/對帳小節須含"
@@ -282,6 +293,15 @@ def q_checks(rel, fm, body, status):
                 if len(refs) < 2:
                     out.append(("Q2W", "claim 表 F2 列來源引用 <2："
                                        + cells[:60]))
+    if withheld_idx and rows:
+        for row in rows:
+            cells = " | ".join(row)
+            if re.search(r"\bF[12]\b", cells):
+                for ref in re.findall(r"\bS(\d+)\b", cells):
+                    if int(ref) in withheld_idx:
+                        out.append(("Q9", f"claim 表 F1/F2 列引公開範圍未核實來源 S{ref}"
+                                           "（降 F3/FU 並明標未核實，或先核實公開範圍）："
+                                           + cells[:60]))
     if rows:
         grades = [g for r in rows for g in re.findall(r"\b(FU|F[123])\b", " | ".join(r))]
         weakest = ("FU" if "FU" in grades else "F3" if "F3" in grades
