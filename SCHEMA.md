@@ -274,4 +274,4 @@ advisory（警告不硬擋，碼尾 W）：Q2W claim 表 F2 列（等級欄本�
 
 ## commit 信箱止血（2026-12-17 定案）
 
-git 歷史既有 commit 作者信箱暴露主帳號網域，使用者定案接受已公開、不重寫歷史；往後 commit 一律用 GitHub noreply 信箱（`users.noreply.github.com`），禁止主帳號信箱入 commit。connector（GitHub MCP）無 author 參數，作者信箱由 GitHub 帳號設定決定：帳號 Settings → Emails 開啟「Keep my email addresses private」與「Block command line pushes that expose my email」後，connector／網頁 commit 自動用 noreply。CI `scripts/check_commit_emails.py` 檢查新 commit 作者／提交者信箱網域（只印 commit 短碼，不印信箱本身）；帳號設定啟用前 CI 警告不擋，啟用後改硬擋。本地 git 操作者另設 `git config user.email` 為帳號 noreply 信箱。
+git 歷史既有 commit 作者信箱暴露主帳號網域，使用者定案接受已公開、不重寫歷史；往後 commit 一律用 GitHub noreply 信箱（`users.noreply.github.com`），禁止主帳號信箱入 commit。connector（GitHub MCP）無 author 參數，作者信箱由 GitHub 帳號設定決定：帳號 Settings → Emails 開啟「Keep my email addresses private」與「Block command line pushes that expose my email」後，connector／網頁 commit 自動用 noreply。`scripts/check_commit_emails.py` 檢查新 commit 作者／提交者信箱網域（只印 commit 短碼，不印信箱本身），推前本地先跑；CI workflow 加此檢查一步待 workflows 權限或人工貼上（connector 無 workflows 權限，2026-12-17 實測 403），貼上後帳號設定啟用前警告不擋、啟用後改硬擋。本地 git 操作者另設 `git config user.email` 為帳號 noreply 信箱。
