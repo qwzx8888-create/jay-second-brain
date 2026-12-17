@@ -79,6 +79,7 @@ categories 只用下表詞彙，兼具多列；與資料夾分工，不因分類
 ## sources 格式、出處與回訪、留言遮名（2026-12-16 定）
 
 - 新批次起 sources 一律物件格式：每筆 `title`、`url`、`accessed`、`type`、`independent`（外部來源另記授權狀態）；舊頁純 URL 清單分批回補，不一次大改。原創／待查標 `sources: []` 並在內文說明，不編造。`independent: true` 只給不同機構／不同作者、非互相轉載同一份稿的來源；同機構多頁、同媒體多篇、維基彙編、轉載稿標 `false`，只作線索／旁證，不計獨立來源數。平台口徑（2026-12-17 裁決）：github.com、doi.org 等平台網域不算機構，`independent` 依發布者機構判定——同平台不同發布者（不同 GitHub owner、不同期刊）可各自 `true`，同一發布者多 repo／多頁不獨立。
+- 有意無 url 登記（2026-12-17 定）：個人臉書等公開範圍未核實、連結不入公開版的線索來源，`url: null` 並必填 `url_status: withheld-private`、`private_queue_id`（私人佇列編號，待填寫 `null` 並註明待填，不編造）、`public_scope: unverified`（核實後改 `verified` 並補公開 url 或維持 withheld 寫明理由），且 `independent: false`、不計獨立來源。lint／validate／check_docs 對此格式不報缺 url；缺 `url` 又無此三欄者視為漏填照報。
 - 正文設「出處與回訪」小節，只放能讓人回去查證的入口（原文連結、典藏單位、頁碼／時間碼），不重複 frontmatter 全部欄位：frontmatter 給機器檢查、正文給人回訪。
 - 留言精華放主文附錄，與主文證據分開標示。留言者標示顧隱私：一般留言者不寫全名，用遮名格式（例：黃X士）加日期，不附個人檔案連結；只有公開人物、原作者或專家以公開身分發言、且來源可查證者才寫全名。遮名仍可能被組合識別，公開前驗證要一併檢查來源連結與上下文，高風險件改用「留言者 A」或只摘要不引述。
 
