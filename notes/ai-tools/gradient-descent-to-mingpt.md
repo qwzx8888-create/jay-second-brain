@@ -8,46 +8,61 @@ sources:
     url: https://raw.githubusercontent.com/karpathy/minGPT/master/README.md
     accessed: 2026-12-16
     type: other
+    independent: true
   - title: karpathy/minGPT
     url: https://github.com/karpathy/minGPT
     accessed: 2026-12-16
     type: other
+    independent: false
   - title: karpathy/micrograd
     url: https://github.com/karpathy/micrograd
     accessed: 2026-12-16
     type: other
+    independent: false
   - title: Neural Networks Zero to Hero
     url: https://karpathy.ai/zero-to-hero.html
     accessed: 2026-12-16
     type: other
+    independent: false
   - title: karpathy/nanoGPT
     url: https://github.com/karpathy/nanoGPT
     accessed: 2026-12-16
     type: other
+    independent: false
   - title: Stanford CS230 Section 2 Gradient Descent and Backpropagation
     url: https://cs230.stanford.edu/section/2/
     accessed: 2026-12-17
     type: other
+    independent: true
   - title: CS231n Backpropagation notes
     url: https://cs231n.github.io/optimization-2/
     accessed: 2026-12-17
     type: other
+    independent: false
   - title: karpathy/nanochat
     url: https://github.com/karpathy/nanochat
     accessed: 2026-12-17
     type: other
+    independent: false
 reviewed:
-  by: 阿文開原文查核（2026-12-17）；待 YEN 人工簽核，未簽核
+  by: 阿文開原文查核（2026-12-17）；待使用者人工簽核，未簽核
   at: 2026-12-17
-status: active
+status: draft
 stale_after: 2027-01-17
 lang: zh-TW
 created: 2026-12-16
+quality:
+  level: L1
+  fact_level: F2
+  publishable: false
+updated: 2026-12-17
 ---
 
 # 從梯度下降到 minGPT：讀原始碼學 Transformer
 
-這頁教一條路：先懂梯度如何算，再讀懂最小 GPT 如何被訓練。minGPT 是教學標本，不是生產實作；骨架不變、配方已變。讀 repo 方法見 [[ai-github-handbook]]，工具脈絡見 [[mcp-skill-tools-summary]]。
+> ⚠️ 待簽核：本篇未經維護者人工簽核，`quality.level: L1`、`publishable: false`、`status: draft`；簽核前不作定版或公開宣稱，內容以查證日期與附錄等級為準。
+
+這頁教一條路：先懂梯度如何算，再讀懂最小 GPT 如何被訓練。minGPT 是教學標本，不是生產實作；骨架不變、配方已變。讀 repo 方法見 [[guides/ai-github-handbook]]，工具脈絡見 [[notes/ai-tools/mcp-skill-tools-summary]]。
 
 ## 第一段：梯度下降與反傳遞
 
@@ -65,7 +80,7 @@ minGPT 是 Karpathy 的 PyTorch GPT 教學重實作，作者以約 300 行描述
 
 minGPT 自 2023-01 起 semi-archived，作者明言新發展看重寫版 nanoGPT；nanoGPT 的 README 已於 2025-11 更新標示 **deprecated，後繼為 nanochat**。今天要訓練或讀新碼，入口已換，但 minGPT「最小可讀」的教學價值不變。
 
-現代差距的修正歸納（2026 年常見配方對照，非統一標準配置，各模型家族取捨不同）：learned 位置編碼換 RoPE、LayerNorm 換 RMSNorm、GELU 換 SwiGLU 類閘門 FFN、頭共享走向 GQA 以縮小 KV cache；MoE 是大模型常見選擇而非通則，MLA 是特定家族特徵。工程層另有混合精度、FlashAttention 與推論引擎。對照表加查證日期欄，配方會再變；上列是 2026 年的常見取向，不是所有模型都採用的標準配置。
+現代架構與 minGPT 的差距（配方細節逐項一手來源未登記，屬 F3／FU，已移入附錄，不在主文作標準配置宣稱；主文只保留「骨架可讀、配方已變、入口換代」的限定結論）。
 
 ## 算例：一步梯度下降親手算（原創轉換）
 
@@ -94,9 +109,20 @@ for step in range(3):
     w_t.grad.zero_()   # 清零：梯度預設累加，不清零會把上一步也算進來
 ```
 
-讀 [minGPT repo][gr4] 時把這支片段對照 trainer 的迴圈：清零→前向→loss→backward→step 逐步對應；model 的形狀流動對照 [Zero to Hero 課程][gr5] 由反傳遞建到 GPT 的順序。現況入口則已換代：minGPT 半封存、[nanoGPT][gr6] 標示 deprecated 並指向後繼 [nanochat][gr7]，教學閱讀用 minGPT、要訓練新模型看後繼 repo，兩者不要混為一談。相關工具脈絡見 [[mcp-skill-tools-summary]]，讀 repo 方法見 [[ai-github-handbook]]。
+讀 [minGPT repo][gr4] 時把這支片段對照 trainer 的迴圈：清零→前向→loss→backward→step 逐步對應；model 的形狀流動對照 [Zero to Hero 課程][gr5] 由反傳遞建到 GPT 的順序。現況入口則已換代：minGPT 半封存、[nanoGPT][gr6] 標示 deprecated 並指向後繼 [nanochat][gr7]，教學閱讀用 minGPT、要訓練新模型看後繼 repo，兩者不要混為一談。相關工具脈絡見 [[notes/ai-tools/mcp-skill-tools-summary]]，讀 repo 方法見 [[guides/ai-github-handbook]]。
 
 ## 附錄：查證紀錄、矛盾辯論與未裁決
+
+### claim 對帳（主文關鍵主張）
+
+| claim | 來源編號 | 事實等級 |
+|---|---|---|
+| 梯度更新式、反傳遞為連鎖律／反向模式自動微分 | S6 CS230、S7 CS231n（同校，S7 independent: false） | F2 |
+| micrograd 約 100 行、minGPT 約 300 行（作者描述） | S3、S2（與 S1 同作者，independent: false） | F2（不作精確宣稱） |
+| minGPT 三檔分工、MIT 授權、2023-01 起 semi-archived | S1、S2 | F2 |
+| nanoGPT 2025-11 標示 deprecated、後繼 nanochat | S5、S8（同作者） | F2 |
+| 一步梯度下降算例數字（w=1→1.8→2.28；η=0.3 時 L=31.36） | 本頁原創手算，可複核 | F2 |
+| 2026 年現代配方（RoPE／RMSNorm／SwiGLU／GQA 等）為常見取向 | 逐項一手來源未登記（見附錄） | F3／FU（已移附錄） |
 
 本附錄目的：保存查證過程；算例與程式片段為本頁原創示範，數字可手算複核。
 
@@ -104,16 +130,20 @@ for step in range(3):
 
 - 2026-12-16 原查核：AI 團隊交叉查核（Claude、ChatGPT）。Claude 分級概念層須補學、工程層知道存在即可；ChatGPT 卡點拆解（印形狀、參數計數、activation 分布）。
 - 2026-12-17 補強查核（阿文開原文）：Stanford CS230 段落核對梯度推導、CS231n 筆記核對計算圖講法；minGPT／nanoGPT／nanochat repo 狀態沿用原登記並補 nanochat 入口。算例數字由阿文手算並以公式複核（w=1→1.8→2.28；η=0.3 時 L=31.36）。
-- 人工簽核：待 YEN 簽核，未簽核；status 維持 draft。
+- 人工簽核：待使用者簽核，未簽核；status 維持 draft。
 
 ### 矛盾辯論與 F 等級
 
 | 主張 | 一方說法（來源） | 另一方說法（來源） | F 等級與裁決 |
 |---|---|---|---|
 | minGPT 約 300 行、micrograd 約 100 行 | 作者描述 [gr4][gr3] | 行數隨版本與計法而異 | F2，寫「作者以約 X 行描述」，不作精確宣稱 |
-| 現代配方（RoPE／RMSNorm／SwiGLU／GQA）是標準配置 | 常見歸納 | 各模型家族取捨不同，MoE／MLA 非通則 | 全稱說法 F3；「2026 年常見取向」F2，主文已限定 |
+| 現代配方（RoPE／RMSNorm／SwiGLU／GQA）是標準配置 | 常見歸納 | 各模型家族取捨不同，MoE／MLA 非通則 | 全稱說法 F3；「常見取向」亦屬 F3／FU，配方細節已移附錄，主文只留限定結論 |
 | loss 下降等於學會 | 直覺講法 | 可能過擬合，須看驗證集 | F4 講法，主文已拆解 |
 | nanoGPT 後繼為 nanochat | nanoGPT README 2025-11 更新 [gr6] | nanochat 定位為完整管線、非逐檔對應 [gr7] | F2：入口換代成立，逐檔對應不主張 |
+
+### 現代配方對照（F3／FU，2026-12-17 自主文移入）
+
+現代差距的修正歸納（2026 年常見配方對照，非統一標準配置，各模型家族取捨不同）：learned 位置編碼換 RoPE、LayerNorm 換 RMSNorm、GELU 換 SwiGLU 類閘門 FFN、頭共享走向 GQA 以縮小 KV cache；MoE 是大模型常見選擇而非通則，MLA 是特定家族特徵。工程層另有混合精度、FlashAttention 與推論引擎。對照表加查證日期欄，配方會再變；上列是 2026 年的常見取向，不是所有模型都採用的標準配置。
 
 ### 未裁決清單（FU）
 
@@ -138,3 +168,7 @@ for step in range(3):
 [gr5]: https://karpathy.ai/zero-to-hero.html
 [gr6]: https://github.com/karpathy/nanoGPT
 [gr7]: https://github.com/karpathy/nanochat
+
+## 相關
+
+- [[notes/ai-tools/programming-as-foreign-language]]
