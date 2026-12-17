@@ -467,10 +467,21 @@ for md in md_files:
                 plain_urls += 1
                 continue
             fields = dict(re.findall(
-                r"^\s*-?\s*(title|url|accessed|type):\s*(.*?)\s*$",
+                r"^\s*-?\s*(title|url|accessed|type|url_status|private_queue_id|public_scope|independent):\s*(.*?)\s*$",
                 item, re.M))
+            # 有意無 url（SCHEMA 2026-12-17）：url null/空 + url_status
+            # withheld-private + private_queue_id 欄（可 null 待填）+
+            # public_scope 齊全 = 有意登記，不報缺 url；否則漏填照報。
+            _url = (fields.get("url") or "").strip('\"').strip("'")
+            _intentional_no_url = (
+                _url in ("", "null", "~")
+                and (fields.get("url_status") or "").split("#")[0].strip() == "withheld-private"
+                and "private_queue_id" in fields
+                and bool(fields.get("public_scope")))
             for field in SOURCE_FIELDS:
-                if not fields.get(field):
+                if field == "url" and _intentional_no_url:
+                    continue
+                if not fields.get(field) or fields.get(field) in ("null", "~", '\"\"'):
                     missing[field] += 1
             source_type = fields.get("type", "").strip('"').strip("'")
             if source_type and source_type not in SOURCE_TYPES:
