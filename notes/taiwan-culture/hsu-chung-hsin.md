@@ -242,3 +242,7 @@ updated: 2026-12-17
 
 1. `notes/taiwan-culture/taiwan-history-overview.md` 現以裸中文名連本篇（title 不參與解析、屬斷鏈寫法），待改路徑式連結指向本篇檔案（notes/taiwan-culture/hsu-chung-hsin）。
 2. `notes/taiwan-culture/qiaotou-temple-xinshi.md` 尚無反向連結回本篇，待該篇擴寫批次補路徑式反向連結。
+
+## 相關條目
+
+- [[notes/taiwan-culture/formosa-betrayed-guangfu|formosa-betrayed-guangfu]]

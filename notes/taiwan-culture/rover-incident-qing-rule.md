@@ -237,3 +237,7 @@ updated: 2026-12-17
 - [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
 
 反向連結待補清單（簽核 publishable 前清零，須改目標檔、不擅自改其他篇）：toketok-le-gendre 已以路徑式連結連回本篇（另一篇擴寫版），公開現版仍為裸標題連結，待該批合併後確認；taiwan-history-overview 現版未以路徑式連結連回本篇，待補路徑式反向連結（指向本篇 notes/taiwan-culture/rover-incident-qing-rule；此處僅登記清單，不在本篇建立自連）。
+
+## 相關條目
+
+- [[notes/taiwan-culture/lost-hundred-taiwan-history|lost-hundred-taiwan-history]]

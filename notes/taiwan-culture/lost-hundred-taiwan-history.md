@@ -244,3 +244,7 @@ updated: 2026-12-17
 2. `notes/taiwan-culture/formosa-eleven-provinces.md` 現以裸中文名連本篇，待改路徑式連結指向本篇檔案（notes/taiwan-culture/lost-hundred-taiwan-history）。
 3. `notes/taiwan-culture/rover-incident-qing-rule.md` 尚無反向連結回本篇，待該篇擴寫批次補路徑式反向連結。
 4. `notes/taiwan-culture/keelung-before-spanish.md` 尚無反向連結回本篇，待該篇擴寫批次補路徑式反向連結。
+
+## 相關條目
+
+- [[notes/taiwan-culture/heritage-preservation-taiwan|heritage-preservation-taiwan]]

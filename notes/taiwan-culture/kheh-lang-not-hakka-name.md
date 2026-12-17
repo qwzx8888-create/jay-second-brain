@@ -278,3 +278,7 @@ updated: 2026-12-17
 2. `notes/taiwan-culture/taiwan-old-place-names-map.md` 現以裸 stem 連本篇，待改路徑式連結指向本篇檔案（notes/taiwan-culture/kheh-lang-not-hakka-name）。
 3. `notes/taiwan-culture/nationality-order-pingpu-status.md` 現以裸 stem 連本篇，待改路徑式連結指向本篇檔案（notes/taiwan-culture/kheh-lang-not-hakka-name）。
 4. `notes/taiwan-culture/mother-tongue-rights-public-services.md` 尚無反向連結回本篇，待該篇擴寫批次補路徑式反向連結。
+
+## 相關條目
+
+- [[notes/taiwan-culture/hu-ren-dou|hu-ren-dou]]

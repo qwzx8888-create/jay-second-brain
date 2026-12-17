@@ -266,3 +266,20 @@ updated: 2026-12-17
 - [[notes/taiwan-culture/lost-hundred-taiwan-history|失落的台灣歷史百大題材清單]]
 
 反向連結待補清單（明文保留，簽核 publishable 前清零，須改目標檔、不擅自改其他篇）：本篇連出 notes/taiwan-culture/chen-cheng-po-farewell-letter、notes/taiwan-culture/cheng-nan-jung-yeh-chu-lan、notes/taiwan-culture/chiang-kai-shek-reassessment、notes/taiwan-culture/chou-wan-yao-228-eve、notes/taiwan-culture/data-pollution-green-island-1954、notes/taiwan-culture/formosa-betrayed-guangfu、notes/taiwan-culture/formosa-eleven-provinces、notes/taiwan-culture/hu-ren-dou、notes/taiwan-culture/ishioka-hanaoka、notes/taiwan-culture/keelung-before-spanish、notes/taiwan-culture/kheh-lang-not-hakka-name、notes/taiwan-culture/lin-family-massacre-james-boag、notes/taiwan-culture/lost-hundred-taiwan-history、notes/taiwan-culture/mandarin-traditional-chinese-language-policy、notes/taiwan-culture/map-1894-qinggang-ao、notes/taiwan-culture/march-8-reinforcements-keelung-1947、notes/taiwan-culture/march-massacre-oral-history-1947、notes/taiwan-culture/nationality-order-pingpu-status、notes/taiwan-culture/pingpu-intermarriage-yeh、notes/taiwan-culture/rover-incident-qing-rule、notes/taiwan-culture/taiwan-democracy-songs、notes/taiwan-culture/taiwan-old-place-names-map、notes/taiwan-culture/tea-gold-business-war、notes/taiwan-culture/toketok-le-gendre、notes/taiwan-culture/tsai-ah-sin、notes/taiwan-culture/tsiankok-formosa-page-survey、notes/taiwan-culture/untold-herstory-review、notes/taiwan-culture/wu-tsung-min-taiwan-economy-400-years；目標檔若尚無路徑式連結連回本篇，列待補，合併後逐一確認。
+
+## 相關條目
+
+- [[notes/taiwan-culture/qiaotou-temple-xinshi|qiaotou-temple-xinshi]]
+- [[notes/taiwan-culture/lithuania-taiwan-representative-office|lithuania-taiwan-representative-office]]
+- [[notes/taiwan-culture/lin-panlong-taiwan-classics|lin-panlong-taiwan-classics]]
+- [[notes/taiwan-culture/kuma-academy-civil-defense-pack|kuma-academy-civil-defense-pack]]
+- [[notes/taiwan-culture/hsu-chung-hsin|hsu-chung-hsin]]
+- [[notes/taiwan-culture/higashi-honganji-chang-hsiu-che-228|higashi-honganji-chang-hsiu-che-228]]
+- [[notes/taiwan-culture/heritage-preservation-taiwan|heritage-preservation-taiwan]]
+- [[notes/taiwan-culture/cunk-on-earth-discussion|cunk-on-earth-discussion]]
+- [[notes/taiwan-culture/yang-kuei-227|yang-kuei-227]]
+- [[notes/taiwan-culture/wu-tsung-min-youtube-course|wu-tsung-min-youtube-course]]
+- [[notes/taiwan-culture/taiwan-baseball-indigenous-players|taiwan-baseball-indigenous-players]]
+- [[notes/taiwan-culture/mother-tongue-rights-public-services|mother-tongue-rights-public-services]]
+- [[notes/taiwan-culture/chang-chao-ying-memoir-228|chang-chao-ying-memoir-228]]
+- [[notes/taiwan-culture/228-folk-commemoration|228-folk-commemoration]]

@@ -240,3 +240,7 @@ updated: 2026-12-17
 - [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
 
 反向連結待補清單（簽核 publishable 前清零，須改目標檔、不擅自改其他篇）：上列兩頁現以裸標題「卓杞篤與李仙得三次會面（南岬之盟）」連回本篇，title 不參與解析、屬斷鏈式反向，待改路徑式連結 notes/taiwan-culture/toketok-le-gendre。
+
+## 相關條目
+
+- [[notes/taiwan-culture/map-1894-qinggang-ao|map-1894-qinggang-ao]]

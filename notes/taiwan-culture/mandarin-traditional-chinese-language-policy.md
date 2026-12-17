@@ -33,3 +33,8 @@ updated: 2026-12-17
 出處：Facebook 貼文（公開範圍未核實，連結移除）。
 
 相關：[[taiwan-history-overview]] [[mother-tongue-rights-public-services]]
+
+## 相關條目
+
+- [[notes/taiwan-culture/lin-panlong-taiwan-classics|lin-panlong-taiwan-classics]]
+- [[notes/taiwan-culture/hu-ren-dou|hu-ren-dou]]

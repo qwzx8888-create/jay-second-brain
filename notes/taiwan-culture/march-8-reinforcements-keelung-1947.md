@@ -265,3 +265,8 @@ updated: 2026-12-17
 - 硬門檻 3 原創轉換：主文時間軸＋部隊抵達對照表，查證後整理。
 - 硬門檻 4 人工簽核：未過，pending cross-sign。簽核者請一併裁決：L 等級與 fact_level FU、死亡人數並列方式、圓山／基隆指控分層是否足夠。
 - 三查自評：深度——離開原貼文可學三月八日前後決策時序、部隊抵達與指控分層，標題承諾以時間軸與對照表交付；追溯——逐 claim 來源／F 等級對帳（附錄 E），矛盾並列，顧問原始回答未存檔缺口明標（附錄 A）；重用——時間、地點、部隊番號齊，wikilink 路徑式連結見相關節，快變事實（檔案開放進度）以 stale_after 控管，引文短引、留言遮名、無臉書個人連結。
+
+## 相關條目
+
+- [[notes/taiwan-culture/chiang-kai-shek-reassessment|chiang-kai-shek-reassessment]]
+- [[notes/taiwan-culture/chen-cheng-po-farewell-letter|chen-cheng-po-farewell-letter]]

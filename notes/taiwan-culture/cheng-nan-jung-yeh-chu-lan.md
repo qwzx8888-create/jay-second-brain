@@ -268,3 +268,8 @@ updated: 2026-12-17
 
 1. `notes/taiwan-culture/taiwan-history-overview.md` 是否已路徑式連本篇待核，待該篇擴寫批次補路徑式反向連結（notes/taiwan-culture/cheng-nan-jung-yeh-chu-lan）。
 2. `notes/taiwan-culture/taiwan-democracy-songs.md` 尚無反向連結回本篇，待該篇擴寫批次補路徑式反向連結。
+
+## 相關條目
+
+- [[notes/taiwan-culture/untold-herstory-review|untold-herstory-review]]
+- [[notes/taiwan-culture/lithuania-taiwan-representative-office|lithuania-taiwan-representative-office]]

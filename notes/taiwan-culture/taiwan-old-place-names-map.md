@@ -29,3 +29,9 @@ updated: 2026-12-17
 出處：Facebook 貼文（公開範圍未核實，連結移除）。
 
 相關：[[taiwan-history-overview]] [[kheh-lang-not-hakka-name]]
+
+## 相關條目
+
+- [[notes/taiwan-culture/map-1894-qinggang-ao|map-1894-qinggang-ao]]
+- [[notes/taiwan-culture/keelung-before-spanish|keelung-before-spanish]]
+- [[notes/taiwan-culture/heritage-preservation-taiwan|heritage-preservation-taiwan]]

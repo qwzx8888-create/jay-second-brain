@@ -34,3 +34,7 @@ updated: 2026-12-16
 粉專「好民文化行動」貼文「二二八還是二二七」，連結見 sources；自由路上藝術節系列主辦粉專。
 
 相關：[[chou-wan-yao-228-eve]]、[[taiwan-history-overview]]
+
+## 相關條目
+
+- [[notes/taiwan-culture/march-8-reinforcements-keelung-1947|march-8-reinforcements-keelung-1947]]
