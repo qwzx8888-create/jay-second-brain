@@ -270,6 +270,15 @@ advisory（警告不硬擋，碼尾 W）：Q5W frontmatter 出現 YEN；Q8W 平�
 - PR 說明：每批寫入的來源、寫入哪幾頁、查核者、決定與理由、已知缺口，寫在 PR 說明留痕。
 - 重大決策（decision / supersede）：先記入 CHANGELOG 對應版本條目；未來若建立決策 log 檔，再依低頻、人工寫、只追加不改舊筆原則另行提案。
 
+### 稽核留痕（2026-12-17 定，v2.8.7）
+
+所有稽核紀錄、交叉簽結論一律以 GitHub PR review／comment 留痕，不留在傳話或本地 validate 結果裡：
+
+- 交叉簽結論（簽 L1 入庫、修正後簽、暫不 merge 及理由、證據連結）寫入該 PR 的 review 或 comment，merge 前完成；本地 validate 輸出摘要（FAIL 數、口徑）附在 comment，不只存在本地。
+- 全庫審核報告與處置結論，以 PR 說明或 comment 記錄範圍、未查項目、P0／P1 分級與處置決定；未查不等於沒問題，須明標。
+- 維護者只負責傳話「SYNC 看最新更新」；審查內容本身不經傳話承載，協作者收到傳話後查 GitHub 最新 PR／review／comment 照留痕做事。
+- 理由：2026-12-17 實測單日 54 次 merge、中位數 1.7 分鐘，實質交叉審查若在 PR 之外，GitHub 上留不下可稽核紀錄，事後無法重建誰在何時依何證據簽了什麼。
+
 ## Ingest / Query / Lint 流程
 
 **Ingest**：來源先經私人佇列交接或 raw 摘錄 → 開原文查核 → 寫/更新 wiki 頁（frontmatter + wikilinks）→ 更新 index.md → 走 PR（決策與缺口記 PR 說明，版本變更同步 CHANGELOG）。批次寫入先預覽 diff、確認後才推；git commit 是回復點。不做無人把關的背景自動改寫。
