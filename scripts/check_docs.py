@@ -11,10 +11,10 @@ expired stale_after) -- known P1/P2 tracked by the hourly lint and the
 daily backfill batch, so phase 1 must not block PRs on them. Promote to
 hard fail once the backlog is cleared.
 Pre-push L2 self-check (2026-12-17, notes/ + guides/ entries, codes
-Q1-Q6): status/quality consistency, F2 independent-source count,
+Q1-Q7): status/quality consistency, F2 independent-source count,
 claim reconciliation table, per-source independent field, role name
 YEN in body, wikilink path resolution + reverse link. Default CI mode
-reports Q1-Q6 as warnings for the whole repo (legacy backlog must not
+reports Q1-Q7 as warnings for the whole repo (legacy backlog must not
 break CI); `--pre-push [file...]` makes them hard FAIL for the scoped
 batch files only (no file = git-changed .md; `--pre-push --all` = every
 entry, audit mode). Push only after the scoped run passes; see SCHEMA
@@ -52,7 +52,7 @@ SOURCE_TYPES = {"article", "book", "archive", "video", "audio", "dataset", "othe
 SOURCE_FIELDS = ("title", "url", "accessed", "type")
 errors, warnings = [], []
 
-# ---- pre-push scope (Q1-Q6 hard only for scoped batch files) ----
+# ---- pre-push scope (Q1-Q7 hard only for scoped batch files) ----
 PRE_PUSH = "--pre-push" in sys.argv[1:]
 PRE_ALL = "--all" in sys.argv[1:]
 _scope_args = [a for a in sys.argv[1:] if a not in ("--pre-push", "--all")]
@@ -119,7 +119,7 @@ if iv and cv and iv.group(1) != cv.group(1):
     errors.append(f"version mismatch: index {iv.group(1)} != CHANGELOG {cv.group(1)}")
 
 
-# ---- Q1-Q6 pre-push L2 self-check (notes/ + guides/ entries) ----
+# ---- Q1-Q7 pre-push L2 self-check (notes/ + guides/ entries) ----
 def _fm_block(fm, key):
     """Indented sub-fields of a frontmatter mapping block, as dict."""
     m = re.search(rf"^{key}:[ \t]*$", fm, re.M)
@@ -185,7 +185,7 @@ def _claim_table(body):
     return False, []
 
 def q_checks(rel, fm, body, status):
-    """Return [(code, msg)] Q1-Q6 violations for one entry.
+    """Return [(code, msg)] Q1-Q7 violations for one entry.
     Claim-row F2 source-count is advisory only (returned as Q2W):
     the template entry itself has F2 rows resting on one archive
     source, so that call stays with human sign-off, not the script."""
@@ -252,6 +252,8 @@ def q_checks(rel, fm, body, status):
                 if len(refs) < 2:
                     out.append(("Q2W", "claim 表 F2 列來源引用 <2："
                                        + cells[:60]))
+    if rows and fact != "FU" and any(re.search(r"\bFU\b", " | ".join(r)) for r in rows):
+        out.append(("Q7", f"claim 表有 FU 列但 fact_level:{fact}（最弱主張原則，複合列有 FU 改 FU）"))
     no_code = re.sub(r"`[^`]*`", "",
                      re.sub(r"```.*?```", "", body, flags=re.DOTALL))
     yen = [i + 1 for i, ln in enumerate(no_code.splitlines())
