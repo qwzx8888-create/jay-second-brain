@@ -11,10 +11,15 @@ expired stale_after) -- known P1/P2 tracked by the hourly lint and the
 daily backfill batch, so phase 1 must not block PRs on them. Promote to
 hard fail once the backlog is cleared.
 Pre-push L2 self-check (2026-12-17, notes/ + guides/ entries, codes
-Q1-Q7): status/quality consistency, F2 independent-source count,
+Q1-Q8): status/quality consistency, F2 independent-source count,
 claim reconciliation table, per-source independent field, role name
-YEN in body, wikilink path resolution + reverse link. Default CI mode
-reports Q1-Q7 as warnings for the whole repo (legacy backlog must not
+YEN in body, wikilink path resolution + reverse link, and the
+platform-domain ruling (Q8: a platform domain such as github.com or
+doi.org is not itself an institution/publisher; independent is judged
+by publisher/author institution -- different publishers on one
+platform may each be independent, multiple repos/pages from one
+publisher may not). Default CI mode
+reports Q1-Q8 as warnings for the whole repo (legacy backlog must not
 break CI); `--pre-push [file...]` makes them hard FAIL for the scoped
 batch files only (no file = git-changed .md; `--pre-push --all` = every
 entry, audit mode). Push only after the scoped run passes; see SCHEMA
@@ -30,6 +35,7 @@ checks stay in the local pre-publication gate.
 Vocabulary lists mirror SCHEMA.md; update both in the same PR.
 """
 import datetime, re, subprocess, sys
+from urllib.parse import unquote, urlparse
 from collections import Counter
 from pathlib import Path
 
@@ -52,7 +58,7 @@ SOURCE_TYPES = {"article", "book", "archive", "video", "audio", "dataset", "othe
 SOURCE_FIELDS = ("title", "url", "accessed", "type")
 errors, warnings = [], []
 
-# ---- pre-push scope (Q1-Q7 hard only for scoped batch files) ----
+# ---- pre-push scope (Q1-Q8 hard only for scoped batch files) ----
 PRE_PUSH = "--pre-push" in sys.argv[1:]
 PRE_ALL = "--all" in sys.argv[1:]
 _scope_args = [a for a in sys.argv[1:] if a not in ("--pre-push", "--all")]
@@ -119,7 +125,7 @@ if iv and cv and iv.group(1) != cv.group(1):
     errors.append(f"version mismatch: index {iv.group(1)} != CHANGELOG {cv.group(1)}")
 
 
-# ---- Q1-Q7 pre-push L2 self-check (notes/ + guides/ entries) ----
+# ---- Q1-Q8 pre-push L2 self-check (notes/ + guides/ entries) ----
 def _fm_block(fm, key):
     """Indented sub-fields of a frontmatter mapping block, as dict."""
     m = re.search(rf"^{key}:[ \t]*$", fm, re.M)
@@ -184,8 +190,112 @@ def _claim_table(body):
             return True, rows
     return False, []
 
+# ---- 平台網域 independent 口徑（2026-12-17 裁決，Q8；SCHEMA/技能同口徑）----
+# 平台網域本身不算機構、不算發布者：independent 依發布者/作者機構判定，
+# 不依網域判定。同平台不同發布者可各自 independent:true；同發布者多
+# repo/多頁/多篇至多一筆 true，其餘 false。fork/mirror/轉載同一上游
+# 即使帳號不同也算同一來源（腳本查不到，靠登記與人工簽核）。
+# owner 可由 URL 路徑判定者（github/gitlab/bitbucket/huggingface/
+# youtube 頻道/medium 作者/facebook 專頁/x/instagram/threads 帳號）
+# 以 platform:owner 為發布者鍵，同鍵重複標 true = Q8 FAIL。
+# owner 無法由 URL 判定者（doi.org 解析器、arxiv/zenodo/archive.org/
+# osf/researchgate/semanticscholar 等寄存/彙編平台）網域不折算成一個
+# 機構、也不自動算多個機構：每筆以其識別路徑暫計，另發 Q8W 警告，
+# independent:true 須在附錄註明發布者/作者機構並經人工簽核。
+PLATFORM_OWNER_DOMAINS = {
+    "github.com", "gitlab.com", "bitbucket.org", "huggingface.co",
+    "youtube.com", "medium.com", "facebook.com", "x.com",
+    "twitter.com", "instagram.com", "threads.net",
+}
+PLATFORM_UNKNOWN_DOMAINS = {
+    "doi.org", "dx.doi.org", "arxiv.org", "zenodo.org", "archive.org",
+    "osf.io", "researchgate.net", "semanticscholar.org", "youtu.be",
+    "wikipedia.org", "wikimedia.org", "drive.google.com",
+    "docs.google.com", "notion.so",
+}
+_PLATFORM_RESERVED = {  # 路徑首段是平台功能頁、不是發布者
+    "watch", "shorts", "photo", "photos", "profile.php", "search",
+    "explore", "login", "signup", "settings", "features", "about",
+    "orgs", "topics", "marketplace", "notifications", "messages",
+}
+
+def _platform_kind(domain):
+    if domain in PLATFORM_OWNER_DOMAINS or domain.endswith(".medium.com"):
+        return "platform-owner"
+    if (domain in PLATFORM_UNKNOWN_DOMAINS
+            or domain.endswith(".wikipedia.org")
+            or domain.startswith("scholar.google.")
+            or domain.endswith(".notion.site")):
+        return "platform-unknown"
+    return None
+
+def publisher_key(url):
+    """回 (key, kind, domain)。kind: publisher（一般網域=發布者代理）/
+    platform-owner（平台+路徑發布者）/ platform-unknown（平台寄存，
+    URL 判不出發布者）/ unknown（無 URL）。"""
+    try:
+        parsed = urlparse(url or "")
+        domain = (parsed.hostname or "").lower()
+    except ValueError:
+        return "", "unknown", ""
+    if domain.startswith("www."):
+        domain = domain[4:]
+    if not domain:
+        return "", "unknown", ""
+    segments = [unquote(s).lower() for s in parsed.path.split("/") if s]
+    kind = _platform_kind(domain)
+    if kind is None:
+        return domain, "publisher", domain
+    if domain.endswith(".medium.com"):
+        return f"medium.com:{domain[:-len('.medium.com')]}", kind, domain
+    if kind == "platform-unknown":
+        ident = "/".join(segments)
+        return f"unknown:{domain}:{ident}", kind, domain
+    owner = ""
+    if domain == "huggingface.co" and segments and \
+            segments[0] in ("datasets", "models", "spaces", "papers"):
+        owner = segments[1] if len(segments) > 1 else ""
+    elif domain == "youtube.com" and segments:
+        if segments[0].startswith("@"):
+            owner = segments[0]
+        elif segments[0] in ("channel", "c", "user") and len(segments) > 1:
+            owner = segments[1]
+    elif segments:
+        owner = segments[0].lstrip("@")
+    if not owner or owner in _PLATFORM_RESERVED:
+        ident = "/".join(segments)
+        return f"unknown:{domain}:{ident}", "platform-unknown", domain
+    return f"{domain}:{owner}", "platform-owner", domain
+
+def q8_checks(items):
+    """items: sources dict 清單（含 url/independent，純 URL 用 _plain）。
+    同發布者鍵重複標 independent:true -> Q8；平台寄存判不出發布者
+    -> Q8W advisory。回 [(code, msg)]，與 check_docs.py 同口徑。"""
+    out, seen = [], {}
+    for n, it in enumerate(items, 1):
+        if it.get("independent") != "true":
+            continue
+        url = it.get("url") or it.get("_plain") or ""
+        key, kind, domain = publisher_key(url)
+        if kind == "platform-unknown":
+            out.append(("Q8W",
+                        f"sources[{n}] 平台網域 {domain} 本身不算機構，"
+                        "URL 判不出發布者/作者機構；independent:true "
+                        "須在附錄註明發布者/作者機構並人工簽核"))
+        if not key:
+            continue
+        if key in seen:
+            out.append(("Q8",
+                        f"sources[{seen[key]}] 與 sources[{n}] 同發布者"
+                        f"（{key}）卻都標 independent:true；同發布者多 "
+                        "repo/多頁/多篇不獨立，至多一筆 true、其餘 false"
+                        "（平台網域本身不算機構，依發布者/作者機構判定）"))
+        else:
+            seen[key] = n
+    return out
+
 def q_checks(rel, fm, body, status):
-    """Return [(code, msg)] Q1-Q7 violations for one entry.
+    """Return [(code, msg)] Q1-Q8 violations for one entry.
     Claim-row F2 source-count is advisory only (returned as Q2W):
     the template entry itself has F2 rows resting on one archive
     source, so that call stays with human sign-off, not the script."""
@@ -240,6 +350,7 @@ def q_checks(rel, fm, body, status):
     if fact == "F2" and indep_true < 2:
         out.append(("Q2", f"fact_level:F2 但 independent:true 僅 "
                           f"{indep_true} 筆（須 ≥2，F2 灌水）"))
+    out.extend(q8_checks(items))  # Q8 平台網域/同發布者口徑
     found, rows = _claim_table(body)
     if not found:
         out.append(("Q3", "缺 claim 對帳表（附錄 claim/對帳小節須含"
@@ -453,7 +564,7 @@ for md in md_files:
     if m and datetime.date.fromisoformat(m.group(1)) < today:
         warnings.append(f"{rel}: stale_after {m.group(1)} expired")
 
-    # Q1-Q5 pre-push L2 self-check (notes/ + guides/ entries).
+    # Q1-Q8 pre-push L2 self-check (notes/ + guides/ entries).
     if rel.parts and rel.parts[0] in ("notes", "guides"):
         for code, msg in q_checks(rel, fm, text[end + 4:], scalar("status")):
             if code.endswith("W"):  # advisory, never hard
@@ -494,10 +605,18 @@ for md in md_files:
         src_urls = re.findall(r"^\s*-?\s*url:\s*(\S+)", fm, re.M)
         if not src_urls:  # legacy plain-URL source items
             src_urls = re.findall(r"^\s*-\s+(https?://\S+)", fm, re.M)
-        if len(src_urls) < 2:
+        # 獨立來源數依發布者鍵計，不依 URL 筆數/網域數計（Q8 口徑）：
+        # 同平台不同發布者算多個、同發布者多 repo 只算一個、平台網域
+        # 本身不算機構。判不出發布者的平台寄存以識別路徑暫計（Q8W）。
+        _pub_keys = {publisher_key(it.get("url") or it.get("_plain") or "")[0]
+                     for it in _source_items(fm)
+                     if it.get("independent") == "true"}
+        _pub_keys.discard("")
+        if len(_pub_keys) < 2:
             warnings.append(
-                f"{rel}: quality: sources {len(src_urls)} (< 2 independent "
-                "sources required)")
+                f"{rel}: quality: independent publishers {len(_pub_keys)} "
+                "(< 2 required; judged by publisher/author institution, "
+                "not by platform domain -- see Q8)")
         if src_urls and all("facebook.com" in u for u in src_urls):
             warnings.append(
                 f"{rel}: quality: Facebook-only sources "
