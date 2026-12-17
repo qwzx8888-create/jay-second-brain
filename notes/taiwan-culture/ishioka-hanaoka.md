@@ -39,7 +39,10 @@ sources:
     type: book
     independent: true
   - title: "S7 2021-03-08 臉書個人貼文〈石岡一郎與花岡一郎——主動／被動改日本名對比〉（作者遮名；本篇線索來源，不計獨立）"
-    url: "" # 個人臉書連結不入公開版，線索存私人前期紀錄
+    url: null
+    url_status: withheld-private # 個人臉書連結不入公開版，線索存私人前期紀錄
+    private_queue_id: "fb-5055958307812905"
+    public_scope: unverified
     accessed: 2026-12-15
     type: article
     independent: false
