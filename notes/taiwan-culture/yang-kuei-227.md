@@ -49,8 +49,11 @@ sources:
     accessed: 2026-12-17
     type: article
     independent: true
-  - title: "S9 好民文化行動粉專貼文「二二八還是二二七」（2023-02-27，轉載楊逵文前半標待續、藝術節自述；粉專線索不計獨立，連結已移除不登記）"
-    url: "（臉書粉專連結已移除，公開版不登記個人／粉專連結）"
+  - title: "S9 好民文化行動粉專貼文「二二八還是二二七」（2023-02-27，轉載楊逵文前半標待續、藝術節自述；粉專線索不計獨立，連結不入公開版）"
+    url: null
+    url_status: withheld-private # 公開範圍未核實，連結不入公開版，線索存私人區
+    private_queue_id: "pq-051"
+    public_scope: unverified
     accessed: 2026-12-17
     type: article
     independent: false
@@ -153,7 +156,7 @@ updated: 2026-12-17
 6. S6 文化部獎補助 2019 自由路上藝術節：https://grants.moc.gov.tw/Web/Normal.jsp?P=2542&B=3246
 7. S7 文化部博物之島楊逵文學紀念館：https://museums.moc.gov.tw/MusData/Detail?museumsId=cdc0f9f9-67b3-457c-bc53-4378232e7503
 8. S8 臺中市文化局楊逵逝世 30 周年特輯：https://www.culture.taichung.gov.tw/media/825600/%E5%B0%81%E9%9D%A2%E6%95%85%E4%BA%8B-%E9%82%A3%E5%A4%A9-%E4%B8%80%E8%B5%B7%E7%A8%AE%E4%B8%8B%E7%8E%AB%E7%91%B0.pdf
-9. S9 好民文化行動粉專貼文：（臉書粉專連結已移除，公開版不登記個人／粉專連結）
+9. S9 好民文化行動粉專貼文：（公開範圍未核實，連結不入公開版；已登記 frontmatter sources，withheld 格式，不計獨立）
 10. S10 維基百科〈楊逵〉彙編頁：https://zh.wikipedia.org/wiki/%E6%A5%8A%E9%80%B5
 11. S11 維基百科〈葉陶〉彙編頁：https://zh.wikipedia.org/wiki/%E8%91%89%E9%99%B6
 12. S12 維基百科〈228 事件〉彙編頁：https://zh.wikipedia.org/wiki/228%E4%BA%8B%E4%BB%B6
@@ -220,9 +223,9 @@ updated: 2026-12-17
 | 10 | 楊逵文學紀念館新化中正路 488 號，2005-11-27 落成 | S7 | F3（單源降級） | 主文 |
 | 11 | 1947-03-02 撰〈大捷過後〉沿街發送 | S2 | F3（單源降級） | 主文 |
 | 12 | 二二七文 3/9 發表定調起義非暴動（楊翠） | S2 | F3（單源降級） | 主文標來源 |
-| 13 | 前版查核摘要記和平日報 1947-03-10、處委會宣傳組、全集第 10 卷 | 前版查核摘要 | FU | 主文並列，附錄 B |
+| 13 | 前版查核摘要記和平日報 1947-03-10、處委會宣傳組、全集第 10 卷 | S9（前版查核摘要） | FU | 主文並列，附錄 B |
 | 14 | 標題真因／真相異文，轉載僅前半標待續 | S9、S2 | FU | 主文並列，附錄 B |
-| 15 | 文本論旨：剷除貪污、公憤非暴動、登用人才訴求 | 起點材料 | F3 轉述 | 主文明標轉述 |
+| 15 | 文本論旨：剷除貪污、公憤非暴動、登用人才訴求 | S9（起點材料） | F3 轉述 | 主文明標轉述 |
 | 16 | 楊逵葉陶判死刑，因非軍人改司法審判命令改判 | S1、S2 | F2 | 主文 |
 | 17 | 關押長度四個多月／三個月／105 天三說 | S2、S10、S11 | FU | 主文並列，附錄 B |
 | 18 | 罪名共黨分子主謀暴動、葉陶補償項目 | S11 | F3 轉述 | 主文明標轉述 |
@@ -257,3 +260,7 @@ updated: 2026-12-17
 1. `notes/taiwan-culture/chou-wan-yao-228-eve.md` 擴寫草稿版已有路徑式反向連結回本篇，已雙向，無待補。
 2. `notes/taiwan-culture/taiwan-history-overview.md` 公開現行版有路徑式反向連結，其擴寫草稿版目前無回連，待該篇併入時補路徑式反向連結。
 3. `notes/taiwan-culture/cheng-nan-jung-yeh-chu-lan.md` 公開現行版與擴寫草稿版皆尚無反向連結回本篇，待該篇後續修訂補路徑式反向連結。
+
+## 相關連結
+
+- [[notes/taiwan-culture/march-8-reinforcements-keelung-1947|march-8-reinforcements-keelung-1947]]
