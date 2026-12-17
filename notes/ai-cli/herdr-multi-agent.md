@@ -42,19 +42,19 @@ reviewed:
 
 > ⚠️ 待簽核：本篇未經維護者人工簽核，`quality.level: L1`、`publishable: false`、`status: draft`；簽核前不作定版或公開宣稱，內容以查證日期與附錄等級為準。
 
-> 主文只收 F1／F2 主張；顧問分歧、未核實版號與舊說在附錄。版本與支援清單變動快，安裝前以官網與 `herdr --version` 為準（stale_after 2027-01-17）。
+> 主文含 F3 單機構主張（嚴門降級）；本頁 L1 draft、publishable false。顧問分歧、未核實版號與舊說在附錄。版本與支援清單變動快，安裝前以官網與 `herdr --version` 為準（stale_after 2027-01-17）。
 
 ## herdr 是什麼
 
-herdr 是專為 AI 寫碼 Agent 設計的終端多工器，概念像 tmux，但「懂 Agent」：單一 Rust 二進位、Apache-2.0 授權，官方 repo 為 herdrdev/herdr[F2：官方 repo 與官網]。它擁有的是終端與狀態，不是模型——本身沒有模型、不送 token，每個 Agent 仍跑在自己原本的 CLI 裡、真的終端窗格中。
+herdr 是專為 AI 寫碼 Agent 設計的終端多工器，概念像 tmux，但「懂 Agent」：單一 Rust 二進位、Apache-2.0 授權，官方 repo 為 herdrdev/herdr[F3：單一機構官方 repo 與官網，嚴門降級]。它擁有的是終端與狀態，不是模型——本身沒有模型、不送 token，每個 Agent 仍跑在自己原本的 CLI 裡、真的終端窗格中。
 
-它比一般多工器多三樣東西[F2]：
+它比一般多工器多三樣東西[F3：單一機構，嚴門降級]：
 
 1. 狀態側邊欄：每個窗格標 working／blocked／done／idle，看得出誰卡住等許可。
 2. 持久化：背景 server 持有終端，關掉用戶端或斷 SSH，Agent 繼續跑；重新 attach 回來。
 3. CLI 與 socket API：一個 lead Agent 可開窗格、發提示給其他 Agent、等它做完（派工機制見 [[notes/ai-cli/herdr-roles-dispatch|herdr 角色與自動派工]]）。
 
-組織層級是 workspaces（專案）→ tabs（任務）→ panes（終端）[F2]。支援的 Agent CLI 清單以官方 supported-agents 文件為準，變動頻繁，本頁不抄錄數量（舊版「22 種」屬快照數字，見附錄）。
+組織層級是 workspaces（專案）→ tabs（任務）→ panes（終端）[F3：單一機構，嚴門降級]。支援的 Agent CLI 清單以官方 supported-agents 文件為準，變動頻繁，本頁不抄錄數量（舊版「22 種」屬快照數字，見附錄）。
 
 ## TUI 與桌面版：兩條分軌（重點）
 
@@ -65,13 +65,13 @@ herdr 是專為 AI 寫碼 Agent 設計的終端多工器，概念像 tmux，但�
 | Session 恢復 | 重開機後可恢復 Agent session | 舊查證稱不行，重開是新 shell（FU，未再核實） |
 | 適合 | 習慣終端、走 SSH | 原生視窗、自訂版面、手機控制 |
 
-關鍵事實：**兩軌不共用 Agent**——TUI 開的 Agent 不出現在桌面版，反之亦然[F2：官方文件與第三方整理一致]。常見誤解是「TUI 與桌面版都跑在 herdr-core 上」，正確是只有桌面版用 herdr-core，TUI 有自己的 server[F2]。
+關鍵事實：**兩軌不共用 Agent**——TUI 開的 Agent 不出現在桌面版，反之亦然[F3：claim 對帳僅引官方文件，單一機構嚴門降級]。常見誤解是「TUI 與桌面版都跑在 herdr-core 上」，正確是只有桌面版用 herdr-core，TUI 有自己的 server[F3：單一機構，嚴門降級]。
 
 選軌建議（編譯判斷）：先裝 TUI。理由是版號成熟度（0.9.x 對 0.1.x）、session 恢復、與既有終端工作流相合；桌面版的原生視窗與手機控制是加分項，不是取代品。不要兩個都裝又以為會同步。安裝方式以官網為準（官方 install script、Homebrew、Windows PowerShell 指令皆在官網，本頁不抄指令以免過時）。
 
 ## 與模型供給層的關係
 
-herdr 是編排層，與 FCC、magpie、ECPA、CC-SWITCH 等模型供給／代理層不在同一層，不搶埠號、不改 CLI 設定檔：在窗格裡打 `fcc-claude`，模型來源仍由 FCC 決定[F2：架構推論＋官方文件無固定對外埠]。真正的衝突風險在別處：
+herdr 是編排層，與 FCC、magpie、ECPA、CC-SWITCH 等模型供給／代理層不在同一層，不搶埠號、不改 CLI 設定檔：在窗格裡打 `fcc-claude`，模型來源仍由 FCC 決定[F3：架構推論＋單一機構官方文件，嚴門降級]。真正的衝突風險在別處：
 
 - 不要再套一層 tmux：herdr 本身是多工器，預設前綴同為 ctrl+b，疊用會打架，選一個。
 - 必須用 worktree 分開：herdr 不會自動防止兩個 Agent 改同一個檔案，每個 Agent 一個分支／worktree。
@@ -80,7 +80,7 @@ herdr 是編排層，與 FCC、magpie、ECPA、CC-SWITCH 等模型供給／代�
 
 ## 角色配置與 Aider 說法（與派工頁統一）
 
-典型三窗格：lead（規劃協調）、coder（寫碼）、reviewer（看 diff）。**reviewer 不要用 fcc-aider**：Aider 不在 herdr 官方支援表與 kind 清單內，`agent start --kind` 無法啟動它，狀態偵測與 `agent prompt --wait` 不可靠，只能當一般終端操作[F2，詳見派工頁]。舊版多 Agent 頁曾推薦 fcc-aider 當 reviewer，與派工頁矛盾，本次統一為派工頁說法，舊說記錄在附錄。Aider 本身是 git 感知的終端 pair-programming 工具（編輯直接 commit），適合單獨做小 diff，不適合當 herdr 自動派工的 reviewer。
+典型三窗格：lead（規劃協調）、coder（寫碼）、reviewer（看 diff）。**reviewer 不要用 fcc-aider**：Aider 不在 herdr 官方支援表與 kind 清單內，`agent start --kind` 無法啟動它，狀態偵測與 `agent prompt --wait` 不可靠，只能當一般終端操作[F3：單一機構官方支援表，嚴門降級，詳見派工頁]。舊版多 Agent 頁曾推薦 fcc-aider 當 reviewer，與派工頁矛盾，本次統一為派工頁說法，舊說記錄在附錄。Aider 本身是 git 感知的終端 pair-programming 工具（編輯直接 commit），適合單獨做小 diff，不適合當 herdr 自動派工的 reviewer。
 
 ## 出處與回訪
 
@@ -95,11 +95,11 @@ herdr 是編排層，與 FCC、magpie、ECPA、CC-SWITCH 等模型供給／代�
 
 | claim | 來源編號 | 事實等級 |
 |---|---|---|
-| herdr 為 AI Agent 終端多工器、單一 Rust 二進位、Apache-2.0 | S1（S2、S3 同機構，independent: false） | F2 |
-| 狀態側邊欄、持久化、CLI／socket API、workspaces→tabs→panes | S1–S3 官方文件 | F2 |
-| TUI 與桌面版兩軌不共用 Agent、僅桌面版用 herdr-core | S2、S3 官方文件 | F2 |
-| TUI v0.9.5 為查證時點最新穩定版 | S4 第三方再查證（2026-12-15） | F2（快變，引用標日期） |
-| Aider 不在支援表、reviewer 不用 fcc-aider | S3 官方支援表 | F2 |
+| herdr 為 AI Agent 終端多工器、單一 Rust 二進位、Apache-2.0 | S1（S2、S3 同機構，independent: false） | F3（單一機構，嚴門降級） |
+| 狀態側邊欄、持久化、CLI／socket API、workspaces→tabs→panes | S1–S3 官方文件 | F3（單一機構，嚴門降級） |
+| TUI 與桌面版兩軌不共用 Agent、僅桌面版用 herdr-core | S2、S3 官方文件 | F3（單一機構，嚴門降級） |
+| TUI v0.9.5 為查證時點最新穩定版 | S4 第三方再查證（2026-12-15） | F3（單一機構，嚴門降級；快變，引用標日期） |
+| Aider 不在支援表、reviewer 不用 fcc-aider | S3 官方支援表 | F3（單一機構，嚴門降級） |
 | 桌面版版號與 session 恢復 | 舊查證，未再核實 | FU |
 
 ### 查證紀錄
