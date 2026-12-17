@@ -50,6 +50,7 @@ reviewed:
 status: active
 stale_after: 2027-01-17
 lang: zh-TW
+created: 2026-12-16
 ---
 
 # LaMDA 意識爭議與圖靈測試的邊界

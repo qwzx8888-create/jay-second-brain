@@ -1,7 +1,7 @@
 ---
 title: 台灣歷史總覽
 type: synthesis
-aliases: []
+aliases: [台灣歷史總覽]
 categories: [taiwan-history, taiwan-culture]
 sources:
   - title: "西拉雅族獲核定原住民族 爭取過程與族群分布一次看（公視新聞 PNN）"
@@ -69,7 +69,7 @@ updated: 2026-12-16
 - [[認識「羅妹號」，看懂「斯卡羅」01：清國統治範圍與劃界封山]]
 - [[茶金的商戰與姜阿新]]
 - [[卓杞篤與李仙得三次會面（南岬之盟）]]
-- [[蔡阿信]]
+- [[notes/taiwan-culture/tsai-ah-sin|蔡阿信]]
 - [[戰國福摩薩頁面盤點]]
 - [[流麻溝十五號觀後感與綠島女政治犯]]
 

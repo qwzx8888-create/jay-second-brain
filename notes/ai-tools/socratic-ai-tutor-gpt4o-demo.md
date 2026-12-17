@@ -38,6 +38,7 @@ reviewed:
 status: active
 stale_after: 2027-01-17
 lang: zh-TW
+created: 2026-12-16
 ---
 
 # 蘇格拉底式 AI 家教：從 GPT-4o 示範到家教協定
