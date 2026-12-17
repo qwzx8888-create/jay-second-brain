@@ -1,117 +1,108 @@
 ---
-title: FCC 免費 AI-CLI 團隊整合 — 修正版埠號
+title: FCC 免費 AI-CLI 團隊整合 — 紙上評估與安全警告（draft）
 type: synthesis
 aliases: []
 categories: [ai-cli, fcc]
 sources:
   - url: https://github.com/Alishahryar1/free-claude-code
-    title: free-claude-code (FCC)
-    accessed: 2026-12-08
+    title: free-claude-code（FCC）官方 repo
+    type: article
+    accessed: 2026-12-17
+  - url: https://pypi.org/project/free-claude-code/
+    title: free-claude-code PyPI 套件頁
+    type: article
+    accessed: 2026-12-17
+  - url: https://github.com/farion1231/cc-switch
+    title: CC-SWITCH 官方 repo
+    type: article
+    accessed: 2026-12-17
+  - url: https://github.com/yetone/magpie
+    title: magpie 官方 repo
+    type: article
+    accessed: 2026-12-17
+  - url: https://github.com/router-for-me/EasyCLIProxyAPI
+    title: EasyCLIProxyAPI 官方 repo
+    type: article
+    accessed: 2026-12-17
 status: draft
-stale_after: 2027-03-12
+stale_after: 2027-01-17
 lang: zh-TW
 created: 2026-12-08
 updated: 2026-12-17
+reviewed:
+  by: 阿文（2026-12-17 依 v2.8.0 品質標準編譯查核）；人工簽核待 YEN
+  at: 2026-12-17
 ---
 
-# FCC 免費 AI-CLI 團隊整合 — 修正版埠號
+# FCC 免費 AI-CLI 團隊整合 — 紙上評估與安全警告（draft）
 
-> 全文版，照 Notion 原文搬過來，未改寫內容。
-> Notion 原文（連結移除）。
-> NotebookLM「第二大腦」來源 3｜PARA：Resources｜Status：已整理｜整理日期 2026-12-08
+> **狀態說明**：本頁維持 `draft`。理由有二：一、本頁整合架構屬紙上評估——四套工具的定位與埠號查過官方文件，但推薦架構（FCC 唯一入口＋上游池＋CC-SWITCH 備援）未經完整實裝驗證，不得當已驗證的部署指南；二、FCC 安全設定（見下節）完成並複核前，不應照「常駐」建議部署。主文只收 F1／F2 主張；行銷數字與顧問分歧在附錄標 F3／FU。
 
-整理日期：2026-12-08，交叉檢查日期：2026-12-08 12\:37-12\:43
-來源：Muse 用網頁搜尋查四套工具官方 README／PyPI，再由 Claude、ChatGPT、Gemini、Grok、Perplexity 五家網頁版交叉檢查同一題，Muse 再對原始來源核對埠號。
+## ⚠️ 安全警告（先讀，2026-12-09 原始碼核對）
 
-## ⚠️ 安全警告（2026-12-17 P0 止血，status 改 draft）
+2026-12-09 經原始碼核對，當時版本 FCC 預設值有暴露風險：預設 `HOST=0.0.0.0`（監聽所有網路介面）、預設驗證關閉（Require API Authentication 未開啟）、預設 token 為公開值。三者疊加時，服務經區網／VPN 網段可被無認證讀取（例如模型清單端點）。不要把「用戶端連 127.0.0.1」誤讀為「伺服器只聽本機」——連線位址與監聽範圍是兩回事[F1：原始碼核對紀錄]。
 
-本頁 status 已改為 `draft`：在下列安全設定完成並複核前，不維持 `active`，也不建議照「常駐」建議直接部署。
+啟用／常駐前必須完成：
 
-經原始碼核對，FCC 預設值有暴露風險：
-
-- 預設 `HOST=0.0.0.0`，即監聽所有網路介面，不只本機。
-- 預設驗證關閉（Require API Authentication 未開啟）。
-- 預設 token 為公開值，等同沒有秘密可言。
-
-三者疊加時，服務經 Tailscale／區網可被無認證讀取（例如模型清單端點），同網段或 tailnet 內其他裝置不需憑證即可連上。不要把「端點寫 127.0.0.1」誤讀為「只聽本機」：用戶端連 127.0.0.1 與伺服器監聽範圍是兩回事。
-
-啟用／常駐前必須先完成：
-
-1. 在管理介面（本機 `http://127.0.0.1:8082/admin`）把 Server Host 改成 `127.0.0.1`，只聽本機迴路。
+1. 在管理介面把 Server Host 改成 `127.0.0.1`，只聽本機迴路。
 2. 開啟 Require API Authentication。
-3. 把預設 token 換成自訂的強隨機值（不要沿用公開預設值，不要把新 token 寫進公開筆記或 repo）。
-4. 重啟 `fcc-server`，再從另一台同網段／tailnet 裝置驗證：未帶憑證應連不上或被拒，帶正確憑證的本機用戶端應可正常使用。
-5. 之後每次升級 FCC 後複查這三項設定，預設值可能被新版重置。
+3. 把預設 token 換成自訂強隨機值（不要沿用公開預設，不要把新 token 寫進公開筆記或 repo）。
+4. 重啟 `fcc-server`，從另一台同網段裝置驗證：未帶憑證應被拒，本機用戶端應正常。
+5. 每次升級後複查三項，預設值可能被新版重置。
 
-## 結論（已修正）
+2026-12-17 搜尋上游 README 顯示，新版文件宣稱預設已改為 `HOST=127.0.0.1`、萬用監聽需驗證且拒絕預設 token[F3：搜尋摘要，未開原文逐字核對、未確認本機安裝版本]。在確認實際安裝版本與設定前，警告不撤銷——見附錄未裁決。
 
-不要四套全開。四套有七成重疊，都在搶誰來決定 Claude Code 要連哪個模型、走哪個帳號。推薦三層式：FCC 當唯一入口，magpie 或 EasyCLIProxyAPI 擇一當上游池，CC-SWITCH 只做手動切換備援，留在直接模式。
+## 背景：四套工具在搶同一件事
 
-## 正確埠號版（重點修正）
+FCC（free-claude-code）、CC-SWITCH、magpie、EasyCLIProxyAPI（ECPA）功能高度重疊：都在決定「Claude Code 等 CLI 殼要連哪個模型、走哪個帳號」。四套全開會互相覆寫設定（例如同時指向同一份 `~/.claude/settings.json`）。編譯結論是三層式、一次只開一個閘道——這是評估建議，非實裝結論。
 
-- FCC fcc-server：127.0.0.1:8082，預設 OpenAI 相容端點是 [http://127.0.0.1:8082/v1）。官方](http://127.0.0.1:8082/v1%E3%80%82%E5%AE%98%E6%96%B9) README 有寫，五家一致。
-- magpie：127.0.0.1:3425。官方 README 明寫本地閘道跑在 3425。ChatGPT 說對了，Claude、Grok、Perplexity 說的 8787 是錯的，不要用。
-- CC-SWITCH 路由模式：127.0.0.1:15721。官方說路由模式才跑這個本地閘道，做格式轉換、備援、健康檢查。ChatGPT 說對了，Claude、Grok、Perplexity 說的 11434 是錯的，11434 其實是 Ollama 的預設埠。
-- CC-SWITCH 直接模式：不跑代理，只改設定檔。所以 Gemini 說 CC-SWITCH 不做代理，只對了一半，是指直接模式；ChatGPT 說它內建 Gateway，也只對了一半，是指路由模式。
-- EasyCLIProxyAPI／CLIProxyAPI：四家一致說 8317。請以本機 ECPA 首頁顯示的端點為準，不要硬記。
+## 四套定位對照（原創轉換表）
 
-教訓：這次是少數對、多數錯，投票投不出真相，一定要回原始來源。
+| 工具 | 層級 | 做什麼 | 本地埠號（官方文件，2026-12-08 核對） | 證據 |
+|---|---|---|---|---|
+| FCC | 模型供給＋統一入口 | 把多家供應商模型路由給多種 CLI 殼（Claude Code、Codex、Aider 等） | 8082（OpenAI 相容端點 `/v1`） | F2 官方 repo＋PyPI |
+| magpie | 多帳號模型閘道 | 本地閘道服務全部 Agent，額度用完自動切帳號／模型，路由群組與用量追蹤 | 3425 | F2 官方 repo／官網 |
+| EasyCLIProxyAPI | 多帳號聚合＋OAuth 集中授權 | 多家帳號瀏覽器授權聚合，一鍵設定多種寫碼工具 | 8317（以本機首頁顯示為準） | F2 官方 repo |
+| CC-SWITCH | 設定切換器 | 管理各 CLI 的供應商設定；直接模式只改設定檔不跑代理，路由模式才跑本地閘道 | 路由模式 15721；直接模式無埠 | F2 官方 repo |
 
-## 四套定位
+埠號查證教訓：2026-12-08 五家 AI 顧問交叉檢查時，magpie 與 CC-SWITCH 埠號多數答錯（8787、11434 等），少數答對——投票投不出真相，埠號以官方 README 為準[F1：查證紀錄]。11434 是 Ollama 預設埠，與 CC-SWITCH 無關。
 
-- FCC：模型供給加統一入口。61 個合乎服務條款的供應商，每月 13 億以上免費額度，支援 11 到 12 種殼，包括 Claude Code、Codex、Pi、OpenCode、Cline、Hermes、Grok Build、Muse Code、Aider、Antigravity CLI。
-- CC-SWITCH：設定切換器。管理 Claude Code、Codex、Gemini CLI 等工具的供應商設定，第一次啟動會備份原設定到 \~/.cc-switch/backups/live-first-write/。
-- magpie：多帳號模型閘道。一個本地閘道服務全部 Agent，額度用完自動跳下一個帳號或模型，支援路由群組、用量追蹤、隱私遮罩。
-- EasyCLIProxyAPI：多帳號聚合加 OAuth 集中授權。支援 Codex、Claude、Antigravity、Kimi、xAI 的瀏覽器授權，一鍵設定 16 種以上 AI 寫碼工具，能看剩餘額度、token 用量、快取命中率。
+## 推薦架構（紙上評估，未實裝）
 
-## 推薦架構
+- 主力：FCC 當唯一入口，`fcc-server` 常駐——前提是安全警告五步完成並驗證；未完成前不要常駐、不要對區網暴露。
+- 備援上游池：magpie 或 ECPA 擇一，不要兩個都開。免費額度由各供應商控制、隨時會變，不要把全部工作押在單一免費供應商。
+- 手動開關：CC-SWITCH 留直接模式（只改設定檔），需要切付費或特殊供應商時一鍵切換；不要開路由模式與 FCC 打架。
+- 啟動順序：一次只開一個閘道，逐套確認能跑再決定日常主力。
 
-主力：FCC，fcc-server 常駐（前提：已完成上節安全警告的四步設定並驗證只聽本機、驗證開啟、token 已更換；未完成前不要常駐，也不要對區網／Tailscale 暴露），fcc-claude 當主力寫碼。
-備援：magpie 或 EasyCLIProxyAPI，選一個。把另外的免費帳號或訂閱放進去，做成路由群組，例如 group/daily-coding。FCC 某個供應商回 429 或額度用完時，不用換工具，只要把模型改成那個群組名稱。
-手動開關：CC-SWITCH，平常不開路由，只留著當需要切到付費或特殊供應商時一鍵切過去，切完再切回來。
-啟動順序：一次只開一個閘道。先開 FCC 確認 fcc-claude 能跑，再關掉去試 magpie 或 ECPA，最後決定日常主力。不要兩個閘道同時指同一個 \~/.claude/settings.json。
+CLI 分工（評估建議）：主力殼做規劃與重構，快速殼做小改與測試，git 感知殼（如 Aider）做小 diff 精準修改，輕量殼做補全與文件。原則是小事用小模型、大事用大模型；同一專案只開一個主要 agent，平行時分開模型池避免打爆同一免費帳號。注意：Aider 在 herdr 編排下的限制見 [[notes/ai-cli/herdr-roles-dispatch|herdr 角色與自動派工]]，兩頁說法已統一（Aider 不在 herdr 支援表，reviewer 角色不用 fcc-aider）。
 
-## 9 個 CLI 分工
+## 出處與回訪
 
-- fcc-claude：總指揮、規劃、重構，吃最強模型
-- fcc-codex：快速改碼、寫測試、修小 bug，吃中型模型
-- fcc-aider：git 感知的精準小修改，專門做 diff 很小的事
-- fcc-pi、fcc-cline：輕量任務、編輯器內補全，吃小模型
-- fcc-hermes、fcc-muse：本地或特殊模型測試、創意與文件
-- fcc-grok：需要即時資訊時再叫
-- fcc-agy：Antigravity CLI，Google 週額度制，留給需要時用，不要當日常
-原則：小事用小模型，大事才用大模型。同一專案只開一個主要 agent，平行時用不同模型池，避免打爆同一免費帳號。
+- FCC：https://github.com/Alishahryar1/free-claude-code ；PyPI：https://pypi.org/project/free-claude-code/
+- CC-SWITCH：https://github.com/farion1231/cc-switch
+- magpie：https://github.com/yetone/magpie
+- EasyCLIProxyAPI：https://github.com/router-for-me/EasyCLIProxyAPI
 
-## 額度輪替與備援
+## 附錄：查證紀錄、矛盾與未裁決
 
-備援三層：FCC 內選主要模型，再到 ECPA／magpie 多帳號 failover，最後 CC-SWITCH 保留一組可直連備援。
-模型分級、額度輪替、快取、任務拆小，是免費額度撐得久的四個槓桿。不要把全部工作只押在一個免費供應商上，免費額度由各家供應商控制、隨時會變。
+目的：行銷宣稱、顧問分歧與未實裝事項放這裡，不冒充主文事實。
 
-## AI 團隊交叉檢查（2026-12-08 12\:37-12\:43）
+### 行銷數字（F3，廠商自述）
 
-五家都在私人電腦 Chrome、同一帳號使用者、免費版開新對話問同一題，都有列來源連結。
+- 「61 個供應商、每月 13 億以上免費 token、12 種殼」是 FCC README 自述（2026-12-17 搜尋摘要顯示 61 供應商／1.3B+／12 殼；其他 fork 摘要顯示 50–56 供應商／10–11 殼，數字隨版本與 fork 浮動）。免費額度由各供應商控制，README 自己也註明可能變動。此類數字只證明「廠商這樣宣稱」，不證明使用者實際拿得到，降 F3，不入主文作事實。
+- ECPA「16 種以上工具」、magpie 功能清單同屬廠商自述，未逐項實測，F3。
 
-- Claude：[（私人對話連結已移除）](（私人對話連結已移除）)
-- ChatGPT：[（私人對話連結已移除）](（私人對話連結已移除）)
-- Gemini：[（私人對話連結已移除）](（私人對話連結已移除）)
-- Grok：[（私人對話連結已移除）](（私人對話連結已移除）)
-- Perplexity：[（私人對話連結已移除）](（私人對話連結已移除）)
-共識：FCC 當唯一入口，ECPA 或 magpie 擇一當上游池，CC-SWITCH 只做切換備援。
-矛盾：magpie 埠號、CC-SWITCH 埠號與是否代理、FCC repo 是哪個 fork、支援數量 61 或 50+、Gemini 和 Grok 超過 800 字上限。
+### 查證紀錄
 
-## 來源（原始來源優先）
+- 2026-12-08：查四套官方 README／PyPI，五家 AI 顧問交叉檢查後回原始來源核對埠號；顧問分歧（埠號、是否代理、fork 歸屬、供應商數）已逐項裁決，埠號結論入主文。
+- 2026-12-09：原始碼核對 FCC 安全預設值（HOST、驗證、token），警告入主文。
+- 2026-12-17：搜尋上游現況，發現新版文件宣稱安全預設已改善，未開原文、未核本機版本，列 FU。
 
-- Free Claude Code PyPI：[https://pypi.org/project/free-claude-code/](https://pypi.org/project/free-claude-code/)
-- Free Claude Code GitHub Alishahryar1：[https://github.com/Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)
-- CC-SWITCH GitHub：[https://github.com/farion1231/cc-switch](https://github.com/farion1231/cc-switch)
-- magpie GitHub：[https://github.com/yetone/magpie](https://github.com/yetone/magpie)
-- EasyCLIProxyAPI GitHub：[https://github.com/router-for-me/EasyCLIProxyAPI](https://github.com/router-for-me/EasyCLIProxyAPI)
-- magpie 官網：[https://usemagpie.ai/docs/start](https://usemagpie.ai/docs/start)
+### 未裁決清單（FU）
 
-## 未來規則
-
-以後所有 AI 網頁回答都要列出來源連結，Muse 再開啟連結確認，免費版 AI 胡說的可能性較高，不能只信總結，也不能只信多數。
-
+- FU：本機實際安裝的 FCC 版本與三項安全設定現況未複核；上游「預設改 127.0.0.1」宣稱未開原文核對。複核完成前維持 draft 與警告。
+- FU：推薦三層架構未完整實裝（failover、額度輪替、快取行為皆紙上推論），實裝後才可升 active。
+- FU：各供應商免費額度實際可用量未量測，行銷數字不可作容量規劃依據。
 
 ## 相關筆記
 

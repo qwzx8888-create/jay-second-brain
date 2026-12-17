@@ -1,92 +1,127 @@
 ---
-title: 如何建立個人第二大腦知識庫 — 六家 AI 共識整理
+title: 如何建立個人第二大腦知識庫 — CODE、PARA 與 Zettelkasten 編譯版
 type: method
 aliases: []
 categories: [second-brain, method]
 sources:
   - url: https://fortelabs.com/blog/para/
-    title: The PARA Method (Tiago Forte)
-    accessed: 2026-12-08
+    title: The PARA Method（Tiago Forte，Forte Labs）
+    type: article
+    accessed: 2026-12-17
+  - url: https://www.buildingasecondbrain.com/
+    title: Building a Second Brain 官方網站
+    type: article
+    accessed: 2026-12-17
   - url: https://zettelkasten.de/introduction
     title: Introduction to the Zettelkasten Method
-    accessed: 2026-12-08
+    type: article
+    accessed: 2026-12-17
+  - url: https://techcrunch.com/2025/05/22/mozilla-is-shutting-down-read-it-later-app-pocket/
+    title: Mozilla is shutting down read-it-later app Pocket（TechCrunch，2025-05-22）
+    type: article
+    accessed: 2026-12-17
+  - url: https://www.engadget.com/apps/mozilla-is-shutting-down-its-read-it-later-app-pocket-183247576.html
+    title: Mozilla is shutting down its read-it-later app Pocket（Engadget，2025-05-22）
+    type: article
+    accessed: 2026-12-17
 status: active
+stale_after: 2027-03-17
 lang: zh-TW
 created: 2026-12-08
-updated: 2026-12-12
+updated: 2026-12-17
+reviewed:
+  by: 阿文（2026-12-17 依 v2.8.0 品質標準編譯查核）；人工簽核待 YEN
+  at: 2026-12-17
 ---
 
-# 如何建立個人第二大腦知識庫 — 六家 AI 共識整理
+# 如何建立個人第二大腦知識庫 — CODE、PARA 與 Zettelkasten 編譯版
 
-> 全文版，照 Notion 原文搬過來，未改寫內容。
-> Notion：https://app.notion.com/p/4300788e64e5817783d0d543063a3637?pvs=204
-> NotebookLM「第二大腦」來源 2（修正版）｜PARA：Resources｜Status：已整理｜整理日期 2026-12-08，修正日期 2026-12-08
+> 本頁是編譯知識，不是任何單一來源的搬運：方法骨架取自 Tiago Forte 的 Building a Second Brain（CODE＋PARA）與 Zettelkasten 社群入門，工具現況另行查證，AI 顧問的實務建議與原文主張分開標示。主文只收 F1／F2 主張；矛盾、舊說與未裁決事項在附錄。事實等級定義見 SCHEMA 品質系統（v2.8.0）。
 
-整理日期：2026-12-08，修正日期：2026-12-08
-來源：Claude、ChatGPT、Gemini、Grok、Perplexity 在 2026-12-08 的回答，NotebookLM 根據來源回答。已用以下 5 個原始來源逐一核對：[https://www.buildingasecondbrain.com/](https://www.buildingasecondbrain.com/) 、[https://fortelabs.com/blog/para/](https://fortelabs.com/blog/para/) 、[https://fortelabs.com/blog/basboverview/](https://fortelabs.com/blog/basboverview/) 、[https://zettelkasten.de/introduction](https://zettelkasten.de/introduction) 、[https://zettelkasten.de/posts/zettelkasten-improves-thinking-writing/](https://zettelkasten.de/posts/zettelkasten-improves-thinking-writing/)
+## 背景：第二大腦解決什麼問題
 
-## 修正說明（2026-12-08）
+「第二大腦」指把記憶與整理外包給數位系統，讓人腦專注在思考與產出。Forte 的方法（Building a Second Brain，2022 年出書）核心是 CODE 四步——Capture（擷取）、Organize（組織）、Distill（提煉）、Express（表達）——搭配 PARA 四類歸檔（Projects、Areas、Resources、Archives）[F2：Forte Labs 官方 PARA 頁與 BASB 官方站一致]。Zettelkasten（卡片盒）則是另一條傳統：原子化筆記加雙向連結，讓主題群集自然浮現，入門文件強調連結重於預設分類[F2：zettelkasten.de 入門頁]。
 
-以下數字是 AI 的實務建議，不是 Forte 原文，請勿當成原文引用：每天 5 分鐘清空、每週 30 分鐘回顧、30 秒內找得到、不超過兩層。Forte 原文是：每週一次批次處理 10 到 20 項，幾分鐘內完成；決定放哪裡只要幾秒鐘，用搜尋就能找到；PARA 是四個頂層資料夾，各含少量子資料夾。
+兩者不是同一套理論：PARA 回答「這份資料現在對哪個行動有用」，Zettelkasten 回答「這個想法與哪些想法相連」。混用可以，但要知道自己在用哪一層——歸檔層用 PARA、思考層用原子筆記與連結，是本頁採用的編譯結論，理由見下方對照表。
 
-## 核心原則
+## 方法：CODE 四步
 
-大腦負責思考，系統負責記憶。大腦是用來想想法，不是拿來存東西。第二大腦不是圖書館，而是工作坊。先從一個收件匣加 PARA 四類加每週回顧開始。
+### Capture 擷取
 
-## 一、資料收集：CODE 的 Capture
+設立統一收件匣，靈感、文章、截圖、語音先進同一個地方，只留「有共鳴」的，不在擷取當下做高度分析。Forte 原文的節奏是每週一次批次處理約 10–20 項、幾分鐘內完成[F2]。「每天 5 分鐘清空」「10 秒內存下來」是 AI 顧問的實務建議，不是原文，引用時不可冒充 Forte 主張（見附錄）。
 
-設立統一收件匣，所有靈感、文章、截圖、語音都先丟進同一個地方。只留會共鳴的東西，不要當下做高度分析判斷。看到有用內容，10 秒內存下來。Forte 原文建議每週一次批次整理 10 到 20 項，幾分鐘內完成。
+### Organize 組織：PARA 四類
 
-## 二、分類：PARA
+| 類別 | 定義 | 判準 |
+|---|---|---|
+| Projects 專案 | 有明確目標與期限的短期努力 | 做完就結束 |
+| Areas 領域 | 長期維護的責任範圍 | 沒有結束日，要維持標準 |
+| Resources 資源 | 未來可能用到的主題材料 | 目前無對應專案 |
+| Archives 檔案 | 已完成或暫時不用的項目 | 從前三類移入 |
 
-- Projects 專案：有明確目標與期限
-- Areas 領域：長期維護的責任
-- Resources 資源：未來可能用到的主題
-- Archives 檔案：已完成或暫時不用
-原則：按行動力分類，不是按學科分類。四個頂層資料夾，各含少量子資料夾。問三個問題決定放哪：哪個專案會用到？如果沒有，哪個領域？如果沒有，哪個資源？如果都沒有，就歸檔或不存。
+原則是按「行動力」分類，不是按學科分類：先問哪個專案會用到，沒有再問哪個領域，再沒有進資源，都沒有就歸檔或不存[F2：Forte Labs PARA 頁]。PARA 是四個頂層資料夾，各含少量子資料夾；「不超過兩層」「30 秒內找得到」同屬 AI 實務建議，非原文數字。
 
-## 三、整理：CODE 的 Distill
+### Distill 提煉
 
-每則筆記至少用自己的話寫一句這對我有什麼用。漸進式摘要：第一次存最好摘錄，第二次摘要，第三次再摘要，分多階段提煉。一則筆記只講一個概念，稱為原子化筆記，用連結串起來。
+每則筆記至少用自己的話寫一句「這對我有什麼用」。漸進式摘要（Progressive Summarization）分階段提煉：先存摘錄，之後再摘要、再標重點，讓未來的自己幾秒內抓到要點[F2]。原子化（一則筆記一個概念）來自 Zettelkasten 傳統，與漸進式摘要互補：前者管筆記粒度，後者管同一則筆記的提煉深度。
 
-## 四、回顧與表達：CODE 的 Express
+### Express 表達
 
-每週回顧，每月檢視 Areas 與 Resources，每季封存。Forte 原文未寫每週回顧的具體分鐘數，30 分鐘是 AI 實務建議。寫作或做決定前先翻筆記，把知識變成實際成果，不要只當倉庫。
+整理的目的不是收藏，是產出：寫作、做決定、做產品前先翻筆記，把知識變成成果。回顧節奏（每週回顧、每月檢視 Areas／Resources、每季封存）是實務建議；Forte 原文未給每週回顧的具體分鐘數，「30 分鐘」不可引為原文[F3，見附錄]。
 
-## 推薦工具（已核對定位）
+## 工具現況（as of 2026-12-17）
 
-筆記工具（Forte 原文提到）：Notion、Obsidian、Evernote、Microsoft OneNote、Apple Notes。
-其他 AI 推薦：Heptabase。
-Read-later 工具（Forte 原文提到，與筆記工具不同）：Readwise Reader、Instapaper、Pocket。
-Google Drive / Apple Notes 是其他 AI 推薦的簡易上手工具，非 Forte 原文重點。
+筆記工具的選擇不是方法本身；Forte 原文提到的有 Notion、Obsidian、Evernote、OneNote、Apple Notes，read-later 工具另有 Readwise Reader、Instapaper 等[F2]。**Pocket 已關閉，不可再推薦**：Mozilla 於 2025-05-22 宣布關閉 Pocket，2025-07-08 服務停止，匯出期限至 2025-10-08，之後帳號資料刪除[F2：TechCrunch 與 Engadget 兩家獨立報導一致，皆引 Mozilla 公告]。舊版筆記把 Pocket 列為推薦 read-later 工具，屬已過時主張（F4），更正記錄在附錄。
 
-## PARA 與 Zettelkasten 的張力（重要）
+選工具的判準（編譯結論）：資料可匯出、格式開放（如 Markdown）、搜尋與連結夠用，比功能多寡重要——工具會關閉（如 Pocket），資料格式不該跟著陪葬。
 
-PARA 要求先分四類歸檔，Zettelkasten 主張不要預設分類、不要浪費時間想分類，讓主題群集自然出現，重點是連結不是收集。本筆記採用混搭：PARA 用來歸檔，Zettelkasten 的原子化與雙向連結用來思考。兩者不是同一套理論，混用時要知道差別。
+## 自家實作對照（本 repo 的做法）
+
+本知識庫（jay-second-brain）是上述方法的在地實作，對照如下，差異處是刻意的：
+
+| 面向 | 通用方法 | 本 repo 實作 | 差異理由 |
+|---|---|---|---|
+| 歸檔 | PARA 四類 | notes/ 依主題分類＋categories 詞彙表 | 公開知識庫以主題檢索為主，專案管理不在 repo 內 |
+| 筆記粒度 | 原子化＋漸進式摘要 | 條目＝主文（編譯知識）＋附錄（查證紀錄） | 公開等於出版，需要事實等級分層（v2.8.0） |
+| 連結 | 雙向連結 | wikilinks 實體互連＋index | 同左，並由 CI 檢查斷鏈 |
+| 品質門檻 | 個人回顧 | claim 覆蓋、≥2 獨立來源、原創轉換、人工簽核 | 多人／AI 協作公開庫，錯誤會被引用放大 |
+| 鏡像 | 單一工具 | repo 為真相層，Notion／NotebookLM 單向鏡像 | 避免多處編輯互相覆寫 |
+
+這張表是原創轉換：它把通用方法對映到具體實作，讀者可據此判斷哪些原則被保留、哪些被改、為什麼改。
 
 ## 常見錯誤
 
-只收集不整理、分類太細、一直換工具、抄了等於學了、從不回顧、沒有行動目標。
+只收集不整理、分類太細、一直換工具、抄了等於學了、從不回顧、沒有行動目標——六項都是「Capture 過量、Distill 與 Express 缺席」的變形。起手式：一個收件匣＋PARA 四類＋每週回顧，先跑 30 天再調整，不要先設計完美分類。
 
-## 起手式
+## 出處與回訪
 
-一個收件匣加 PARA 四類加每週回顧，先做 30 天。
+- Forte Labs PARA 方法頁：https://fortelabs.com/blog/para/ （PARA 定義、按行動力分類）
+- Building a Second Brain 官方站：https://www.buildingasecondbrain.com/ （CODE 框架入口）
+- Zettelkasten 入門：https://zettelkasten.de/introduction （原子筆記與連結）
+- Pocket 關閉報導：https://techcrunch.com/2025/05/22/mozilla-is-shutting-down-read-it-later-app-pocket/ 與 https://www.engadget.com/apps/mozilla-is-shutting-down-its-read-it-later-app-pocket-183247576.html （2025-07-08 關閉、匯出至 2025-10-08）
 
-## 來源（2026-12-08 已逐一開啟核對）
+## 附錄：查證紀錄、矛盾與未裁決
 
-- Building a Second Brain 官方網站：[https://www.buildingasecondbrain.com/](https://www.buildingasecondbrain.com/)
-- PARA 方法說明：[https://fortelabs.com/blog/para/](https://fortelabs.com/blog/para/)
-- Building a Second Brain 入門指南：[https://fortelabs.com/blog/basboverview/](https://fortelabs.com/blog/basboverview/)
-- Zettelkasten 方法入門：[https://zettelkasten.de/introduction](https://zettelkasten.de/introduction)
-- Zettelkasten 筆記與寫作：[https://zettelkasten.de/posts/zettelkasten-improves-thinking-writing/](https://zettelkasten.de/posts/zettelkasten-improves-thinking-writing/)
+目的：保存查證過程與等級較低的主張，不與主文知識混同。
 
-## 未來規則（使用者 要求）
+### 查證紀錄（2026-12-17）
 
-以後所有 AI 網頁回答都要列出來源連結，Muse 再開啟連結確認，免費版 AI 胡說的可能性較高，不能只信總結。
+- 原頁（2026-12-08）自承照 Notion 原文搬運未改寫，frontmatter sources 只登記 2 筆、正文引 5 筆，對帳不符；本次編譯重寫主文、補齊 sources 物件格式（含 type 與 accessed），移除私人筆記連結。
+- Pocket 關閉：查兩家獨立科技媒體（TechCrunch、Engadget），日期一致（宣布 2025-05-22、關閉 2025-07-08、匯出至 2025-10-08）。Mozilla 官方支援頁本次未直接開啟，官方原文核對列未裁決。
+- AI 顧問共識（2026-12-08 六家回答）只作線索，未作證據；主文主張皆回 Forte／Zettelkasten 原文或新聞來源。
 
+### 矛盾與舊說
+
+- F4 已過時：舊版推薦 Pocket 為 read-later 工具——Pocket 已於 2025-07-08 關閉，推薦失效，舊說保留於此。
+- F3 單一來源／AI 建議：「每天 5 分鐘清空」「每週 30 分鐘回顧」「30 秒內找得到」「不超過兩層」「10 秒內存下來」皆為 AI 實務建議，無原文依據，不入主文作 Forte 主張。
+- 張力未裁決（FU）：PARA 預設分類與 Zettelkasten 反預設分類的理論張力，本頁以「歸檔層／思考層」分工處理，屬編譯判斷，非任一原典結論；長期使用後應以實際檢索成功率回頭驗證。
+
+### 未裁決清單（FU）
+
+- Mozilla 官方 Pocket 關閉公告原文未直接開啟核對（目前 F2 靠兩家媒體一致引述）。
+- Heptabase 等 AI 推薦工具未查證現況，未入主文推薦清單。
 
 ## 相關筆記
 
 - [[notes/ai-tools/mcp-skill-tools-summary|MCP、Skill 與工具討論摘要]]
 - [[notes/ai-tools/skillops-suite-comparison|SkillOps 三技能對照表]]
-- [[guides/ai-github-handbook|AI 與人協作 GitHub 指導手冊]]
