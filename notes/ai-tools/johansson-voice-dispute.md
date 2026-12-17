@@ -36,11 +36,23 @@ sources:
     url: https://www.sagaftra.org/contracts-industry-resources/member-resources/artificial-intelligence
     accessed: 2026-12-16
     type: article
+  - title: "Midler v. Ford Motor Co., 849 F.2d 460 (9th Cir. 1988) 判決文本"
+    url: https://opencasebook.org/documents/5000/
+    accessed: 2026-12-17
+    type: other
+  - title: Midler v. Ford Motor Co. Right of Publicity（判例整理）
+    url: https://outsideipcounsel.com/blog/midler-v-ford-motor-voice-misappropriation/
+    accessed: 2026-12-17
+    type: article
+  - title: Tennessee HB2091 Bill Information（田納西州議會官方摘要，含民事責任與 fair use）
+    url: https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB2091&ga=113
+    accessed: 2026-12-17
+    type: other
 reviewed:
-  by: AI 團隊交叉查核（Perplexity 查證時間軸與法律狀態）
-  at: 2026-12-16
+  by: 阿文開原文查核（2026-12-17）；待 YEN 人工簽核，未簽核
+  at: 2026-12-17
 status: active
-stale_after: 2027-05-31
+stale_after: 2027-01-17
 lang: zh-TW
 ---
 
@@ -66,11 +78,46 @@ OpenAI 的官方說明（2024 年 5 月 19 日發布、5 月 22 日補入時間�
 
 本案留下的耐久問題是：不用本人錄音、只用「聽起來像」的合成聲音，是否侵害公開權？在公開資料未能確認司法定論的情況下，這仍是原則爭論。但治理上可先確立幾點：聲音與肖像是身分的一部分；同意應事前、明確且可撤回；「未使用本人資料」不等於「未挪用可辨識身分」；產品發布前應評估可預見的混淆風險，並透明說明選角與訓練來源。反過來說，聲音相似本身不等於侵權——自然音色相近者也有工作的權利，過寬的聲音權可能壟斷常見音色；戲仿、新聞與傳記等言論自由場景，也與商業產品把名人聲音當賣點不同。立法需要區分「可辨識身分的挪用」與「風格或音色相近」。相關查證態度可對照 [[ai-team-free-record]] 中對 AI 產品宣稱的實測紀錄。
 
-## 附錄：顧問知識
+## 判例脈絡：Midler 案與「聲音即身分」
 
-顧問查核提供的判準：聲音爭議應分開檢視三件事——製作過程（是否使用本人錄音或以本人為目標訓練）、感知相似（一般聽眾是否可辨識為本人）、時序與溝通（是否曾邀約、遭拒後是否再聯絡、發布前是否告知）。三者證據強度不同，不可互相替代：感知相似不能單獨證明製作意圖，製作過程的否認也不能消除感知混淆的治理責任。
+本案不是第一起「不用本人錄音、只用相似聲音」的爭議。*Midler v. Ford Motor Co.*, 849 F.2d 460（9th Cir. 1988）中，Ford 與廣告代理商 Young & Rubicam 想用 Bette Midler 的錄音做 Lincoln-Mercury 廣告，遭拒後聘請她的前和聲歌手 Ula Hedwig，並指示要「盡量像 Midler 的唱片」；歌曲本身有合法授權、廣告未用 Midler 的姓名或肖像 [Midler 判決文本][joh1]。第九巡迴法院撤銷地方法院對 Ford 的簡易判決，認為蓄意模仿廣為人知的職業歌手之獨特聲音來賣產品，是挪用其身分、構成加州法上的侵權；聲音如同臉孔般獨特而個人，公開權保護的不只是姓名與肖像 [判例整理][joh2]、[Midler 判決文本][joh1]。法院同時劃下界線：聲音本身不受著作權保護、加州民法第 3344 條因用的是 Hedwig 本人的聲音而不直接適用，成立的是普通法公開權請求 [Midler 判決文本][joh1]。
+
+把 Midler 對照 Johansson，相同與不同都要寫清。相同處：都先邀約、遭拒，其後出現被認為相似的聲音用於商業產品；Midler 的法理若適用，關鍵不在製作過程是否用了本人錄音，而在聽眾是否辨識為本人、且是否蓄意喚起該身分。不同處：Midler 案有「指示模仿」的直接證據與法院判決；Johansson 案 OpenAI 主張選角與錄音早於接洽、屬他人自然聲音，公開資料未見提告或判決，意圖未經司法定論（見前節）。因此 Midler 提供的是分析框架，不是本案結論；把「Midler 勝訴」直接講成「OpenAI 侵權」是跳步。
+
+## 刑事責任脈絡：民事為主、刑事有門檻
+
+聲音挪用的責任型態以民事為主：公開權訴訟、禁制令、損害賠償與利潤返還。田納西州 ELVIS Act 的官方法案摘要列明三類民事責任——未經同意為廣告等目的使用聲音、明知未授權而公開散布聲音或肖像、散布主要功能為產出特定個人聲音／肖像的演算法或工具；同時保留新聞、公共事務等 fair use [田納西州議會 HB2091 摘要][joh3]。刑事層面則有門檻：該州既有個人權利法對故意違規設有 Class A misdemeanor 的刑事規定，ELVIS Act 延續此架構，但適用對象與故意要件須查法條原文，不能把「民事可訴」講成「一律入罪」；本頁查核範圍內未見 Johansson 案有刑事程序。更廣的刑事風險通常不在「聲音相似」本身，而在後續行為：以合成聲音詐騙、冒名取得財物或干預選舉等，責任來自詐欺、冒名等既有罪名與各州 deepfake 法規，構成要件與刑度各州不同，引用時須逐州查原文。治理結論因此分三層：同意與補償是合約層，公開權是民事層，詐騙與冒名才是刑事層；三層混講，會同時高估與低估風險。相關產品治理對照見 [[socratic-ai-tutor-gpt4o-demo]] 的模型退役段。
+
+## 附錄：查證紀錄、矛盾辯論與未裁決
+
+本附錄目的：保存雙方說法與法律狀態的證據等級；本頁不下侵權或清白結論。
+
+### 查證紀錄
+
+- 2026-12-16 原查核：Perplexity 查證時間軸與法律狀態；OpenAI 官方說明、AP 與 Reuters 報導、ELVIS Act 官方文本、NO FAKES Act govinfo 文本登記在案。
+- 2026-12-17 補強查核（阿文開原文）：Midler 判決文本（849 F.2d 460）核對事實、爭點與界線，判例整理互核 holding；田納西州議會 HB2091 官方摘要核對三類民事責任與 fair use。Class A misdemeanor 刑事架構屬二手整理層級，主文已標明須查法條原文，不作定論。
+- 人工簽核：待 YEN 簽核，未簽核；status 維持 draft。
+
+### 矛盾辯論與 F 等級
+
+| 主張 | 一方說法（來源） | 另一方說法（來源） | F 等級與裁決 |
+|---|---|---|---|
+| Sky 蓄意模仿 Johansson | Johansson 聲明：詭異地相似、時序令人質疑 [AP／Reuters 報導] | OpenAI：選角早於接洽、他人自然聲音、從未意圖相似 [官方說明] | 意圖 FU（未經司法定論）；時序本身 F2 |
+| 相似聲音即侵權 | Midler 法理：蓄意模仿獨特聲音賣產品構成挪用 [joh1] | 自然音色相近者有工作權利、言論自由場景不同 | 法理 F1（判例原典）；套用到本案 FU |
+| ELVIS Act 使聲音挪用入罪 | 通俗轉述常混講民刑事 | 官方摘要列三類民事責任與 fair use [joh3]；刑事為故意違規的既有架構 | 民事 F1；刑事門檻 F3（待查法條原文），主文已限定 |
+| NO FAKES Act 已成法律 | 法案名稱廣傳 | S.4591 2026-11-17 一致同意遭異議、仍屬法案 [govinfo 議事錄] | 「已成法」F4；法案狀態 F1，引用前再查 |
+
+### 未裁決清單（FU）
+
+- FU：Johansson 案是否有未公開和解或私下安排，公開資料無法確認，不推論不存在。
+- FU：ELVIS Act 刑事條款的確切構成要件與實務案例，須查 Tenn. Code 原文後再寫。
+- FU：NO FAKES Act 後續進度，回訪查 govinfo。
 
 ## 出處與回訪
+
+- Midler v. Ford Motor Co. 判決文本（849 F.2d 460）：https://opencasebook.org/documents/5000/
+- 田納西州議會 HB2091 官方摘要：https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB2091&ga=113
+- 回訪（2027-01-17 前）：NO FAKES Act 進度、Sky 是否恢復、ELVIS Act 刑事條款原文。
 
 - OpenAI 官方說明（原始頁面）：https://openai.com/index/how-the-voices-for-chatgpt-were-chosen/
 - AP 報導（讀賣新聞英文版轉載）：https://japannews.yomiuri.co.jp/news-services/ap/20240521-187227/
@@ -81,3 +128,6 @@ OpenAI 的官方說明（2024 年 5 月 19 日發布、5 月 22 日補入時間�
 - 參議院議事錄 2026-11-17（govinfo）：https://www.govinfo.gov/content/pkg/CREC-2026-11-17/html/CREC-2026-11-17-pt1-PgS5711.htm
 - SAG-AFTRA 人工智慧專頁：https://www.sagaftra.org/contracts-industry-resources/member-resources/artificial-intelligence
 - 查核日期 2026-12-16；法律狀態與法案進度於 stale_after 前或有新進展時重查。
+[joh1]: https://opencasebook.org/documents/5000/
+[joh2]: https://outsideipcounsel.com/blog/midler-v-ford-motor-voice-misappropriation/
+[joh3]: https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB2091&ga=113
