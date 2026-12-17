@@ -42,11 +42,11 @@ reviewed:
 
 > ⚠️ 待簽核：本篇未經維護者人工簽核，`quality.level: L1`、`publishable: false`、`status: draft`；簽核前不作定版或公開宣稱，內容以查證日期與附錄等級為準。
 
-> 主文只收 F1／F2 主張（官方文件為據）；顧問共識只作查證線索，不作證據——「五家一致」不等於已確認，確認來自開官方原文。分歧與未實測事項在附錄。
+> 主文為 F3 單機構主張（官方文件為據，嚴門口徑）；本頁 L1 draft、publishable false。顧問共識只作查證線索，不作證據——「五家一致」不等於已確認，確認來自開官方原文。分歧與未實測事項在附錄。
 
 ## 結論
 
-herdr TUI（查證時點 v0.9.5）沒有內建 lead／orchestrator／coder／reviewer 角色設定，也沒有任務佇列或自動派工[F2：官方 agent-automation 與 CLI 文件]。這些名字是使用者給窗格／Agent 取的標籤；派工靠被指定為 lead 的 Agent 自己用 herdr CLI 指揮其他窗格。orchestrator 與 lead 是同一回事的兩種叫法，官方沒有這兩個概念。
+herdr TUI（查證時點 v0.9.5）沒有內建 lead／orchestrator／coder／reviewer 角色設定，也沒有任務佇列或自動派工[F3（單一機構，嚴門口徑）：官方 agent-automation 與 CLI 文件]。這些名字是使用者給窗格／Agent 取的標籤；派工靠被指定為 lead 的 Agent 自己用 herdr CLI 指揮其他窗格。orchestrator 與 lead 是同一回事的兩種叫法，官方沒有這兩個概念。
 
 ## herdr 提供什麼、不提供什麼
 
@@ -57,31 +57,31 @@ herdr TUI（查證時點 v0.9.5）沒有內建 lead／orchestrator／coder／rev
 | CLI 與 socket API（開窗格、發提示、等狀態、讀輸出） | 自動分配／排程 |
 | Agent 別名（rename）與整合（integration）狀態偵測 | 替你寫 lead 的派工邏輯 |
 
-官方文件定位 herdr 為「自動化層」：一個 Agent 可以幫其他 Agent 開工作、看狀態、收結果，但會派工的 lead 是用提示詞與 skill 教出來的，不是 herdr 內建的[F2]。
+官方文件定位 herdr 為「自動化層」：一個 Agent 可以幫其他 Agent 開工作、看狀態、收結果，但會派工的 lead 是用提示詞與 skill 教出來的，不是 herdr 內建的[F3（單一機構，嚴門口徑）]。
 
 ## 名字只是別名
 
-Agent 名稱格式為 `[a-z][a-z0-9_-]{0,31}`，在 live Agent 之間須唯一；名稱是目前窗格 Agent 的方便別名，Agent 結束、被釋放或取代時清除，不永久改窗格名[F2：官方 CLI 文件]。
+Agent 名稱格式為 `[a-z][a-z0-9_-]{0,31}`，在 live Agent 之間須唯一；名稱是目前窗格 Agent 的方便別名，Agent 結束、被釋放或取代時清除，不永久改窗格名[F3（單一機構，嚴門口徑）：官方 CLI 文件]。
 
 ## 讓 lead 真的會派工：五個步驟
 
-1. **裝 herdr skill** 教 lead 用 CLI：`npx skills add herdrdev/herdr --skill herdr -g`，或用 `herdr --skill` 印出隨版本附的 skill 檔貼進 Agent 指示。skill 的硬規則：只有 `HERDR_ENV=1` 時才能用 herdr CLI，lead 須先檢查，不在 herdr 窗格內就停下[F2]。
-2. **裝整合**（選用但建議）：`herdr integration install claude`、`herdr integration install codex` 等。整合讓狀態偵測更精準、重開機後恢復同一 session；沒裝整合，herdr 仍用畫面／程序偵測認 Agent[F2：官方 integrations 文件]。
+1. **裝 herdr skill** 教 lead 用 CLI：`npx skills add herdrdev/herdr --skill herdr -g`，或用 `herdr --skill` 印出隨版本附的 skill 檔貼進 Agent 指示。skill 的硬規則：只有 `HERDR_ENV=1` 時才能用 herdr CLI，lead 須先檢查，不在 herdr 窗格內就停下[F3（單一機構，嚴門口徑）]。
+2. **裝整合**（選用但建議）：`herdr integration install claude`、`herdr integration install codex` 等。整合讓狀態偵測更精準、重開機後恢復同一 session；沒裝整合，herdr 仍用畫面／程序偵測認 Agent[F3（單一機構，嚴門口徑）：官方 integrations 文件]。
 3. **切窗格**：窗格須先存在且停在 shell 提示字元；`agent start` 不自己建窗格、不切版面。
 4. **起名**：`herdr agent rename <pane> reviewer`，只對已被偵測到的 Agent 有效。
 5. **給 lead 提示詞**：明講用 herdr CLI 指揮、不要發明 MCP／subagent／tmux，寫清角色分工、誰能寫誰只能看、做完回報什麼。
 
-lead 實際會用的指令（官方 CLI reference）：`agent list`、`pane list`、`pane split`、`agent start --kind <kind> --pane <id>`、`agent prompt --wait --timeout`、`agent wait --until blocked`、`agent read --source recent-unwrapped`、`agent send-keys`，以及一般終端用的 `pane run`／`pane wait-output`／`pane read`[F2]。指令細節隨版本變動，以安裝版 `--help` 與官方文件為準。
+lead 實際會用的指令（官方 CLI reference）：`agent list`、`pane list`、`pane split`、`agent start --kind <kind> --pane <id>`、`agent prompt --wait --timeout`、`agent wait --until blocked`、`agent read --source recent-unwrapped`、`agent send-keys`，以及一般終端用的 `pane run`／`pane wait-output`／`pane read`[F3（單一機構，嚴門口徑）]。指令細節隨版本變動，以安裝版 `--help` 與官方文件為準。
 
 ## 兩個已確認的坑
 
 ### FCC 繞過坑
 
-`herdr agent start coder --kind codex` 啟動的是原生 codex——`--kind` 選 canonical executable，會繞過 FCC 本機代理（127.0.0.1:8082）[F2：官方 kind 定義＋架構推論；顧問意見分布見附錄，不作證據]。想走 FCC 的做法：在窗格裡直接打 `fcc-codex`，再由 herdr 以程序／畫面偵測認出、rename 後派工。能否辨識取決於 fcc-codex 最後執行的程序是否為 codex，文件無明確保證、未實測（FU），裝好後要實際跑一次確認。
+`herdr agent start coder --kind codex` 啟動的是原生 codex——`--kind` 選 canonical executable，會繞過 FCC 本機代理（127.0.0.1:8082）[F3（單一機構，嚴門口徑）：官方 kind 定義＋架構推論；顧問意見分布見附錄，不作證據]。想走 FCC 的做法：在窗格裡直接打 `fcc-codex`，再由 herdr 以程序／畫面偵測認出、rename 後派工。能否辨識取決於 fcc-codex 最後執行的程序是否為 codex，文件無明確保證、未實測（FU），裝好後要實際跑一次確認。
 
 ### Aider 限制（與多 Agent 頁統一說法）
 
-Aider 不在 herdr 支援表與 kind 清單內，`agent start --kind` 無法啟動它；狀態可能顯示 unknown 或不顯示，`agent prompt --wait` 依賴狀態變化，可能出現 `agent_prompt_stalled`[F2：官方支援表查無 Aider]。只能改用 `pane run`／`pane wait-output`／`pane read` 當一般終端操作，享受不到整合的精準狀態與自動化。**結論：reviewer 不要用 fcc-aider，用 Codex 或 Claude 類受支援的殼。**[[notes/ai-cli/herdr-multi-agent|herdr 多 Agent 編排]]舊版曾推薦 fcc-aider 當 reviewer，已更正統一。
+Aider 不在 herdr 支援表與 kind 清單內，`agent start --kind` 無法啟動它；狀態可能顯示 unknown 或不顯示，`agent prompt --wait` 依賴狀態變化，可能出現 `agent_prompt_stalled`[F3（單一機構，嚴門口徑）：官方支援表查無 Aider]。只能改用 `pane run`／`pane wait-output`／`pane read` 當一般終端操作，享受不到整合的精準狀態與自動化。**結論：reviewer 不要用 fcc-aider，用 Codex 或 Claude 類受支援的殼。**[[notes/ai-cli/herdr-multi-agent|herdr 多 Agent 編排]]舊版曾推薦 fcc-aider 當 reviewer，已更正統一。
 
 ## lead 提示詞模板（可直接改用）
 

@@ -64,9 +64,9 @@ reviewed:
 關鍵事實：
 
 - Tailscale 把裝置組成私有 tailnet，每台有穩定位址與 MagicDNS 名稱，可用名稱互連[F2：官方定價／文件與第三方教學一致]。Tailscale SSH 以 tailnet 身分認證、由 ACL 決定誰能以哪個使用者登入，主要支援 Linux／macOS 主機端；Windows 主機端限制較多，實作前查官方文件現況[F3：第三方整理，官方原文未逐字核對，見附錄]。
-- herdr 狀態是 5 種（working／blocked／done／idle／unknown），不是流傳說法的「22 種狀態」；22 是支援 Agent 種類的舊快照數字，兩者被混為一談[F2：官方 concepts 文件]。
-- herdr TUI 與桌面版（herdr-core）是兩條分軌、不共用 Agent（見 [[notes/ai-cli/herdr-multi-agent|herdr 多 Agent 編排]]）；跨機時每台主機各跑自己的 herdr，遠端 attach 是「連進去看那台的終端」，不是把 Agent 搬過來[F2]。
-- 沒有內建角色與自動派工：lead 靠提示詞＋herdr CLI 指揮（見 [[notes/ai-cli/herdr-roles-dispatch|herdr 角色與自動派工]]）[F2]。
+- herdr 狀態是 5 種（working／blocked／done／idle／unknown），不是流傳說法的「22 種狀態」；22 是支援 Agent 種類的舊快照數字，兩者被混為一談[F3：單一機構官方 concepts 文件，嚴門降級]。
+- herdr TUI 與桌面版（herdr-core）是兩條分軌、不共用 Agent（見 [[notes/ai-cli/herdr-multi-agent|herdr 多 Agent 編排]]）；跨機時每台主機各跑自己的 herdr，遠端 attach 是「連進去看那台的終端」，不是把 Agent 搬過來[F3：單一機構，嚴門降級]。
+- 沒有內建角色與自動派工：lead 靠提示詞＋herdr CLI 指揮（見 [[notes/ai-cli/herdr-roles-dispatch|herdr 角色與自動派工]]）[F3：單一機構，嚴門降級]。
 
 ## 最小可行架構（私人電腦＋手機）
 
@@ -105,7 +105,7 @@ reviewed:
 |---|---|---|
 | Tailscale 組成私有 tailnet、MagicDNS 名稱互連、ACL 存取控制 | S1 官方、S5 第三方教學 | F2 |
 | Tailscale SSH 以 tailnet 身分認證、Windows 主機端限制較多 | S5 第三方整理 | F3（官方原文未逐字核對） |
-| herdr 狀態 5 種、兩軌不共用 Agent、無內建角色與自動派工 | S2–S4 herdr 官方（S3、S4 independent: false） | F2 |
+| herdr 狀態 5 種、兩軌不共用 Agent、無內建角色與自動派工 | S2–S4 herdr 官方（S3、S4 independent: false） | F3（單一機構，嚴門降級） |
 | 最小可行架構與分階段實作順序 | 編譯評估，未實裝驗證 | F3 |
 | 「22 種狀態」說法 | 舊快照數字混淆 | F4（舊說更正） |
 
@@ -117,7 +117,7 @@ reviewed:
 |---|---|---|
 | Tailscale 打通多台、MagicDNS 名稱連線 | 成立 | F2 |
 | `tailscale up --ssh` 免密碼登入 | 部分成立：Tailscale SSH 存在，但主機端平台與 ACL 條件常被省略 | F3 |
-| herdr 跨機接管、即時監控 Agent | 部分成立：遠端 attach 成立，Agent 不跨機同步 | F2 |
+| herdr 跨機接管、即時監控 Agent | 部分成立：遠端 attach 成立，Agent 不跨機同步 | F3（單一機構，嚴門降級） |
 | 「22 種狀態辨識」 | 不成立：狀態 5 種，22 是支援種類舊快照 | F4（舊說更正） |
 | 桌面 AI App 經 MCP 遙控遠端 herdr 派工 | 技術上可組裝，但風險高、非官方整合路徑 | F3 |
 | 某 AI 產品有官方「Bot」可裝在常駐節點當橋接 | 未證實：查到的同名專案為社群作品，非官方 | FU |
