@@ -4,8 +4,7 @@ type: synthesis
 aliases: [台灣棒球與原住民球員]
 categories: [taiwan-culture]
 sources:
-  - title: "原始貼文（台灣棒球與原住民球員）"
-    url: "https://facebook.com/100084805959241/posts/pfbid0dkaT6zGEQwyJF4zvJjq63LgpS4LBGXHy12UKPqJrpw5bn48kvoAYn2Fs3Cc7KEPTl/"
+  - title: "Facebook 貼文（公開範圍未核實，連結移除）"
     accessed: 2026-12-16
     type: article
   - title: "台灣棒球史（1906首支有史料球隊）"
@@ -18,17 +17,21 @@ reviewed:
 status: active
 lang: zh-TW
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # 台灣棒球與原住民球員
 
 > 本頁為查核後整理，爭議主張分層標示，不作定論。留言者遮名。
 
-事實層：1906年總督府國語學校中學部組成台灣史上第一支有史料可考球隊，1931嘉農甲子園亞軍，1968紅葉。未證實層：嚴孝章排灣族國手查無公開來源，標未證實不作定論。
+事實層：1906年總督府國語學校中學部組成台灣史上第一支有史料可考球隊，1931嘉農甲子園亞軍，1968紅葉。更正層：嚴孝章（1921–1986）為福建福州人、土木工程師、榮工處處長、第三任中華民國棒球協會理事長，有「成棒之父」之稱，非排灣族、非國手；原「排灣族國手」說錯誤，已刪除。
 
 ## 出處與回訪
 
-出處：個人／粉專／社團原始貼文，連結 https://facebook.com/100084805959241/posts/pfbid0dkaT6zGEQwyJF4zvJjq63LgpS4LBGXHy12UKPqJrpw5bn48kvoAYn2Fs3Cc7KEPTl/ ，回訪入口保留，後續盤點來源全部相關內容。
+出處：Facebook 貼文（公開範圍未核實，連結移除）。
 
 相關：[[taiwan-history-overview]] [[taiwan-history-overview]]
+
+## 附錄：修正註記（2026-12-17 P0 止血）
+
+- 嚴孝章身分修正依據：檢討報告查核（退輔會電子報與嚴孝章條目：福州人、工程師、棒協理事長「成棒之父」）。原頁以「未證實」保留可證偽的族群歸屬，屬分層不誠實，故直接更正而非續標未證實。
