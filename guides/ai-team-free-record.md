@@ -57,7 +57,7 @@ stale_after: 2027-01-17
 lang: zh-TW
 quality:
   level: L1
-  fact_level: F3
+  fact_level: FU
   publishable: false
 created: 2026-12-15
 updated: 2026-12-17
