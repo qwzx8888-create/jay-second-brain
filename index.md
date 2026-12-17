@@ -1,7 +1,9 @@
 # jay-second-brain 第二大腦總目錄
 
-> 版本：v2.7.0（2026-12-16 AI 與工具批次 1 七頁入 index 第 57–63 項；前版 v2.6.0 台灣文化批次 4）｜本頁是入口，先讀這頁與 `SCHEMA.md`，再點進各檔案。
+> 版本：v2.8.0（2026-12-17 知識品質分級與條目完成定義入 SCHEMA；台灣文化 43 篇品質檢討標示待重寫／待補；前版 v2.7.0 AI 與工具批次 1）｜本頁是入口，先讀這頁與 `SCHEMA.md`，再點進各檔案。
 > 本 repo 只含經公開前驗證的公開內容。內容授權 CC BY-SA 4.0（見 `LICENSE`）。
+
+> **2026-12-17 品質檢討說明**：台灣文化 43 篇（第 13–36、38–46、47–56 項中屬台灣文化者）經全面檢討，達標 0 篇、堪用待補 13 篇、不及格 30 篇——多數為查證摘要，尚未擴寫為知識條目。狀態欄標「待重寫」者為不及格 30 篇，正文頂另加警示；標「待補」者為堪用 13 篇，待補強來源對應與敘事。引用前請回查原文來源，敏感與過時篇目以 repo 最新版為準。新標準見 `SCHEMA.md`「知識品質分級與條目完成定義」：主文只收 L2×F1／F2、附錄收查證紀錄與矛盾辯論、每批上限 3 篇、done 與 publishable 拆狀態。逐篇重寫完成後移除標示。
 
 ## 知識分類
 
@@ -33,50 +35,50 @@
 | 10 | MCP、Skill 與工具討論摘要 | `notes/ai-tools/mcp-skill-tools-summary.md` | 公開版 |
 | 11 | Taigi Production 執行指令 | `guides/taigi-production/Taigi_Production_Runtime_instructions.md` | 公開版 |
 | 12 | Taigi Production 規格 v2.0.0 | `guides/taigi-production/Taigi_Production_Specification_v2.0.0_Stable.md` | 公開版 |
-| 13 | 台灣歷史總覽 | `notes/taiwan-culture/taiwan-history-overview.md` | 公開版 |
-| 14 | 鄭南榕與葉菊蘭——言論自由與轉型正義 | `notes/taiwan-culture/cheng-nan-jung-yeh-chu-lan.md` | 公開版 |
-| 15 | 台灣不是中國光復的！？ | `notes/taiwan-culture/formosa-betrayed-guangfu.md` | 公開版 |
-| 16 | 社邦時代／福爾摩沙十一郡省 | `notes/taiwan-culture/formosa-eleven-provinces.md` | 公開版 |
-| 17 | 許忠信 | `notes/taiwan-culture/hsu-chung-hsin.md` | 公開版 |
-| 18 | 日治時期漢文詞彙／戶仁豆 | `notes/taiwan-culture/hu-ren-dou.md` | 公開版 |
-| 19 | 石岡一郎與花岡一郎 | `notes/taiwan-culture/ishioka-hanaoka.md` | 公開版 |
-| 20 | 大雞籠：西班牙人來到之前的雞籠 | `notes/taiwan-culture/keelung-before-spanish.md` | 公開版 |
-| 21 | 立陶宛同意設「台灣代表處」與立陶宛獨立史對照 | `notes/taiwan-culture/lithuania-taiwan-representative-office.md` | 公開版 |
-| 22 | 1894 年台灣地圖與「青港澳／蟳管澳／成廣澳」地名考證 | `notes/taiwan-culture/map-1894-qinggang-ao.md` | 公開版 |
-| 23 | 橋頭廟合祀與新市信仰 | `notes/taiwan-culture/qiaotou-temple-xinshi.md` | 公開版 |
-| 24 | 認識「羅妹號」，看懂「斯卡羅」01：清國統治範圍與劃界封山 | `notes/taiwan-culture/rover-incident-qing-rule.md` | 公開版 |
-| 25 | 卓杞篤與李仙得三次會面（南岬之盟） | `notes/taiwan-culture/toketok-le-gendre.md` | 公開版 |
-| 26 | 蔡阿信 | `notes/taiwan-culture/tsai-ah-sin.md` | 公開版 |
-| 27 | 戰國福摩薩頁面盤點 | `notes/taiwan-culture/tsiankok-formosa-page-survey.md` | 公開版 |
-| 28 | 蔣介石生平重述查證 | `notes/taiwan-culture/chiang-kai-shek-reassessment.md` | 公開版 |
-| 29 | 扯淡地球史與歷史普及 | `notes/taiwan-culture/cunk-on-earth-discussion.md` | 公開版 |
-| 30 | 資料污染：1954綠島新生營照片考證 | `notes/taiwan-culture/data-pollution-green-island-1954.md` | 公開版 |
-| 31 | 台灣古蹟保存論述與恆春鯨魚化石 | `notes/taiwan-culture/heritage-preservation-taiwan.md` | 公開版 |
-| 32 | 台灣經典與林攀龍 | `notes/taiwan-culture/lin-panlong-taiwan-classics.md` | 公開版 |
-| 33 | 失落的台灣歷史百大題材清單 | `notes/taiwan-culture/lost-hundred-taiwan-history.md` | 公開版 |
-| 34 | 平埔原住民與漢人通婚研究 | `notes/taiwan-culture/pingpu-intermarriage-yeh.md` | 公開版 |
-| 35 | 茶金的商戰與姜阿新 | `notes/taiwan-culture/tea-gold-business-war.md` | 公開版 |
-| 36 | 流麻溝十五號觀後感與綠島女政治犯 | `notes/taiwan-culture/untold-herstory-review.md` | 公開版 |
+| 13 | 台灣歷史總覽 | `notes/taiwan-culture/taiwan-history-overview.md` | 公開版（待補） |
+| 14 | 鄭南榕與葉菊蘭——言論自由與轉型正義 | `notes/taiwan-culture/cheng-nan-jung-yeh-chu-lan.md` | 公開版（待重寫） |
+| 15 | 台灣不是中國光復的！？ | `notes/taiwan-culture/formosa-betrayed-guangfu.md` | 公開版（待補） |
+| 16 | 社邦時代／福爾摩沙十一郡省 | `notes/taiwan-culture/formosa-eleven-provinces.md` | 公開版（待補） |
+| 17 | 許忠信 | `notes/taiwan-culture/hsu-chung-hsin.md` | 公開版（待重寫） |
+| 18 | 日治時期漢文詞彙／戶仁豆 | `notes/taiwan-culture/hu-ren-dou.md` | 公開版（待重寫） |
+| 19 | 石岡一郎與花岡一郎 | `notes/taiwan-culture/ishioka-hanaoka.md` | 公開版（待重寫） |
+| 20 | 大雞籠：西班牙人來到之前的雞籠 | `notes/taiwan-culture/keelung-before-spanish.md` | 公開版（待補） |
+| 21 | 立陶宛同意設「台灣代表處」與立陶宛獨立史對照 | `notes/taiwan-culture/lithuania-taiwan-representative-office.md` | 公開版（待補） |
+| 22 | 1894 年台灣地圖與「青港澳／蟳管澳／成廣澳」地名考證 | `notes/taiwan-culture/map-1894-qinggang-ao.md` | 公開版（待重寫） |
+| 23 | 橋頭廟合祀與新市信仰 | `notes/taiwan-culture/qiaotou-temple-xinshi.md` | 公開版（待補） |
+| 24 | 認識「羅妹號」，看懂「斯卡羅」01：清國統治範圍與劃界封山 | `notes/taiwan-culture/rover-incident-qing-rule.md` | 公開版（待補） |
+| 25 | 卓杞篤與李仙得三次會面（南岬之盟） | `notes/taiwan-culture/toketok-le-gendre.md` | 公開版（待補） |
+| 26 | 蔡阿信 | `notes/taiwan-culture/tsai-ah-sin.md` | 公開版（待補） |
+| 27 | 戰國福摩薩頁面盤點 | `notes/taiwan-culture/tsiankok-formosa-page-survey.md` | 公開版（待重寫） |
+| 28 | 蔣介石生平重述查證 | `notes/taiwan-culture/chiang-kai-shek-reassessment.md` | 公開版（待重寫） |
+| 29 | 扯淡地球史與歷史普及 | `notes/taiwan-culture/cunk-on-earth-discussion.md` | 公開版（待重寫） |
+| 30 | 資料污染：1954綠島新生營照片考證 | `notes/taiwan-culture/data-pollution-green-island-1954.md` | 公開版（待重寫） |
+| 31 | 台灣古蹟保存論述與恆春鯨魚化石 | `notes/taiwan-culture/heritage-preservation-taiwan.md` | 公開版（待重寫） |
+| 32 | 台灣經典與林攀龍 | `notes/taiwan-culture/lin-panlong-taiwan-classics.md` | 公開版（待重寫） |
+| 33 | 失落的台灣歷史百大題材清單 | `notes/taiwan-culture/lost-hundred-taiwan-history.md` | 公開版（待重寫） |
+| 34 | 平埔原住民與漢人通婚研究 | `notes/taiwan-culture/pingpu-intermarriage-yeh.md` | 公開版（待重寫） |
+| 35 | 茶金的商戰與姜阿新 | `notes/taiwan-culture/tea-gold-business-war.md` | 公開版（待重寫） |
+| 36 | 流麻溝十五號觀後感與綠島女政治犯 | `notes/taiwan-culture/untold-herstory-review.md` | 公開版（待重寫） |
 | 37 | 五家 AI 免費版實測紀錄與分工建議 | `guides/ai-team-free-record.md` | 公開版 |
-| 38 | 黑熊學院民防包與揹裝原則 | `notes/taiwan-culture/kuma-academy-civil-defense-pack.md` | 公開版 |
-| 39 | 林宅血案、家博與轉型正義 | `notes/taiwan-culture/lin-family-massacre-james-boag.md` | 公開版 |
-| 40 | 東本願寺與張秀哲二二八被抓經過 | `notes/taiwan-culture/higashi-honganji-chang-hsiu-che-228.md` | 公開版 |
-| 41 | 二二八前夕：二二七、二七部隊與紀念 | `notes/taiwan-culture/chou-wan-yao-228-eve.md` | 公開版 |
-| 42 | 張超英回憶：宮前町九十番地與二二八 | `notes/taiwan-culture/chang-chao-ying-memoir-228.md` | 公開版 |
-| 43 | 陳澄波遺書與和平談判前夕 | `notes/taiwan-culture/chen-cheng-po-farewell-letter.md` | 公開版 |
-| 44 | 228 民俗紀念：魷魚糜、教師節與詩人節倡議 | `notes/taiwan-culture/228-folk-commemoration.md` | 公開版 |
-| 45 | 楊逵〈二二七慘案真因〉與自由路上藝術節 | `notes/taiwan-culture/yang-kuei-227.md` | 公開版 |
-| 46 | 台灣民主歌曲歌單與語言政治 | `notes/taiwan-culture/taiwan-democracy-songs.md` | 公開版 |
-| 47 | 普通話與繁體中文的語言政策 | `notes/taiwan-culture/mandarin-traditional-chinese-language-policy.md` | 公開版 |
-| 48 | 三月八日援軍登陸基隆 | `notes/taiwan-culture/march-8-reinforcements-keelung-1947.md` | 公開版 |
-| 49 | 母語權利與公共服務 | `notes/taiwan-culture/mother-tongue-rights-public-services.md` | 公開版 |
-| 50 | 台灣棒球與原住民球員 | `notes/taiwan-culture/taiwan-baseball-indigenous-players.md` | 公開版 |
-| 51 | 吳聰敏台灣經濟四百年 | `notes/taiwan-culture/wu-tsung-min-taiwan-economy-400-years.md` | 公開版 |
-| 52 | 臺灣古地名地圖 | `notes/taiwan-culture/taiwan-old-place-names-map.md` | 公開版 |
-| 53 | 三月大屠殺口述彙編 | `notes/taiwan-culture/march-massacre-oral-history-1947.md` | 公開版 |
-| 54 | 吳聰敏課程影音頻道 | `notes/taiwan-culture/wu-tsung-min-youtube-course.md` | 公開版 |
-| 55 | 國籍命令與平埔身分 | `notes/taiwan-culture/nationality-order-pingpu-status.md` | 公開版 |
-| 56 | 客人不是客家人 | `notes/taiwan-culture/kheh-lang-not-hakka-name.md` | 公開版 |
+| 38 | 黑熊學院民防包與揹裝原則 | `notes/taiwan-culture/kuma-academy-civil-defense-pack.md` | 公開版（待重寫） |
+| 39 | 林宅血案、家博與轉型正義 | `notes/taiwan-culture/lin-family-massacre-james-boag.md` | 公開版（待重寫） |
+| 40 | 東本願寺與張秀哲二二八被抓經過 | `notes/taiwan-culture/higashi-honganji-chang-hsiu-che-228.md` | 公開版（待補） |
+| 41 | 二二八前夕：二二七、二七部隊與紀念 | `notes/taiwan-culture/chou-wan-yao-228-eve.md` | 公開版（待重寫） |
+| 42 | 張超英回憶：宮前町九十番地與二二八 | `notes/taiwan-culture/chang-chao-ying-memoir-228.md` | 公開版（待重寫） |
+| 43 | 陳澄波遺書與和平談判前夕 | `notes/taiwan-culture/chen-cheng-po-farewell-letter.md` | 公開版（待補） |
+| 44 | 228 民俗紀念：魷魚糜、教師節與詩人節倡議 | `notes/taiwan-culture/228-folk-commemoration.md` | 公開版（待重寫） |
+| 45 | 楊逵〈二二七慘案真因〉與自由路上藝術節 | `notes/taiwan-culture/yang-kuei-227.md` | 公開版（待重寫） |
+| 46 | 台灣民主歌曲歌單與語言政治 | `notes/taiwan-culture/taiwan-democracy-songs.md` | 公開版（待重寫） |
+| 47 | 普通話與繁體中文的語言政策 | `notes/taiwan-culture/mandarin-traditional-chinese-language-policy.md` | 公開版（待重寫） |
+| 48 | 三月八日援軍登陸基隆 | `notes/taiwan-culture/march-8-reinforcements-keelung-1947.md` | 公開版（待補） |
+| 49 | 母語權利與公共服務 | `notes/taiwan-culture/mother-tongue-rights-public-services.md` | 公開版（待重寫） |
+| 50 | 台灣棒球與原住民球員 | `notes/taiwan-culture/taiwan-baseball-indigenous-players.md` | 公開版（待重寫） |
+| 51 | 吳聰敏台灣經濟四百年 | `notes/taiwan-culture/wu-tsung-min-taiwan-economy-400-years.md` | 公開版（待重寫） |
+| 52 | 臺灣古地名地圖 | `notes/taiwan-culture/taiwan-old-place-names-map.md` | 公開版（待重寫） |
+| 53 | 三月大屠殺口述彙編 | `notes/taiwan-culture/march-massacre-oral-history-1947.md` | 公開版（待重寫） |
+| 54 | 吳聰敏課程影音頻道 | `notes/taiwan-culture/wu-tsung-min-youtube-course.md` | 公開版（待重寫） |
+| 55 | 國籍命令與平埔身分 | `notes/taiwan-culture/nationality-order-pingpu-status.md` | 公開版（待補） |
+| 56 | 客人不是客家人 | `notes/taiwan-culture/kheh-lang-not-hakka-name.md` | 公開版（待重寫） |
 | 57 | LaMDA 意識爭議與圖靈測試的邊界 | `notes/ai-tools/lamda-consciousness-turing-test.md` | 公開版 |
 | 58 | Gemini Notebook（原 NotebookLM）與來源錨定方法 | `notes/ai-tools/gemini-notebook-source-anchored-rag.md` | 公開版 |
 | 59 | 《The A.I. Dilemma》論述與證據分級 | `notes/ai-tools/ai-dilemma-discourse-critique.md` | 公開版 |
