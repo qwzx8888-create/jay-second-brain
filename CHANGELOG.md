@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.8.3 — 2026-12-17
+
+- 麻糬嚴門複核阿文自寫 20 篇（16/20 FAIL、44 項）修復，每批 3 篇 PR：F2 單機構 claim 列 36 列降 F3（真雙機構 13 列保留）；independent 同網域 4 篇依平台口徑裁決——github.com／doi.org 為平台網域不算機構、依發布者判定（FCC、MCP 彙總、LaMDA 三篇不同發布者維持 independent 並加註記），五家指南 Google 同發布者一筆改 independent: false；fact_level 依 claim 表最弱主張修正（handbook、第二大腦、LaMDA、AI Dilemma 原誤 4 篇，Desktop Commander 隨降級連動，共 5 篇改 F3）。正文與矛盾表同主張 F2 標記同步降級。20 篇維持 L1 draft、publishable false，待人工簽核。
+- SCHEMA 新增 Q8 平台網域口徑、Q7 擴充 fact_level 等於 claim 表最弱等級、sources 平台口徑條款；scripts/check_docs.py 同步 Q8/Q8W 與 Q7 最弱等級。
+
 ## v2.8.2 — 2026-12-17
 
 - 麻糬交叉查核阿文自寫 20 篇後修復：未人工簽核篇 status 改 draft 與 publishable false 一致、index 標 L1 待簽核；Taigi 三件與五家指南降 L1（五家 fact 降 F3、工資公告改引勞動部歷年調整頁）；F2 單源灌水降 F3、sources 逐筆 independent 標記、claim 對帳表補滿、角色名統一、handbook 斷鏈修復與狀態揭露移除、LaMDA 參考編號錯位修正、SkillOps 主來源 404 快照缺口明標、gradient 配方段移附錄。
