@@ -9,12 +9,12 @@ quality:
   publishable: false
 sources:
   - title: "S1 UC Berkeley Library 日清韓三國輿地全圖館藏目錄（大阪鈴木常松，明治27年1894）"
-    url: http://digicoll.lib.berkeley.edu/record/170324
+    url: https://digicoll.lib.berkeley.edu/record/170324
     accessed: 2026-12-17
     type: archive
     independent: true
   - title: "S2 中央研究院數位方輿〈全臺前後山輿圖〉（余寵查繪監刻，光緒四年1878，國會圖書館典藏）"
-    url: http://digitalatlas.asdc.sinica.edu.tw/map_detail.jsp?id=A103000060
+    url: https://digitalatlas.asdc.sinica.edu.tw/map_detail.jsp?id=A103000060
     accessed: 2026-12-17
     type: archive
     independent: true
@@ -28,13 +28,13 @@ sources:
     accessed: 2026-12-17
     type: other
     independent: false
-  - title: "S5 桃園縣志行政區劃沿革（桃園市政府檔案：1723彰化縣與淡水同知、1875廢淡水廳置臺北府分新竹淡水）"
+  - title: "S5 桃園縣志行政區劃沿革（郭薰風主修《桃園縣志》卷三政事志民政篇，桃園縣文獻委員會 1964；桃園市政府檔案：1723彰化縣與淡水同知、1875廢淡水廳置臺北府分新竹淡水）"
     url: "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MzAvMTA2NDY4MS9jMDEzZGQ3ZS03MDQzLTQ0MDItOGY1NC1mODYzYWEwZTY5Y2YucGRm&n=5paw5L%2Bu5qGD5ZyS57ij5b%2BX4pSA4pSA6KGM5pS%2F5b%2BXLnBkZg%3D%3D"
     accessed: 2026-12-17
     type: archive
     independent: true
   - title: "S6 教育部臺灣台語常用詞辭典（瑯嶠 Lông-kiau，屏東縣恆春舊地名）"
-    url: "https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=tai_su&tsha=%5B%5E-%5Cs%5D&iahbe=251&pitsoo=100"
+    url: "https://sutian.moe.edu.tw/zh-hant/huliok/107/?iahbe=7"
     accessed: 2026-12-17
     type: dataset
     independent: true
@@ -59,7 +59,7 @@ sources:
     type: other
     independent: false
   - title: "S11 Taiwan Strait 舊名彙編（Formosa Strait、Strait of Fujian/Fokien；彙編不計獨立）"
-    url: https://en.m.wikipedia.org/wiki/Taiwan_Strait#Geography
+    url: https://en.wikipedia.org/wiki/Taiwan_Strait#Geography
     accessed: 2026-12-17
     type: other
     independent: false
@@ -121,8 +121,8 @@ updated: 2026-12-17
 |---|---|---|
 | 福建海峽（西邊水域） | 今日台灣海峽的舊稱之一 | S11，F3 轉述等級 |
 | 臺灣海峽（南邊水域） | 與今日用法錯位；定型年代未裁決 | 圖面轉錄；FU |
-| 淡水治竹塹 | 1876 年分隸前形態；今新竹市 | S5、S12，F2（形態）；底圖年 FU |
-| 土人村落（東部多處） | 原住民聚落泛稱；成功一帶以阿美族為主 | S3，F2（方向）；逐社 FU |
+| 淡水治竹塹 | 1876 年分隸前形態；今新竹市 | S5、S12，F3（形態）；底圖年 FU |
+| 土人村落（東部多處） | 原住民聚落泛稱；成功一帶以阿美族為主 | S3，F3（方向）；逐社 FU |
 | 青港澳（東海岸） | 約當今成功鎮小港成廣澳一帶；孤證 | 圖面轉錄、S7；FU |
 | 蟳管澳／蟳廣澳 | 蟹螯形灣得名；管／廣何者較早未裁決 | S4、S3、S8；FU 並列 |
 | 成廣澳 | 雅稱說 vs 清兵廣東籍改稱說；1937 小湊、1945 小港 | S4 vs S8；FU 並列 |
@@ -134,8 +134,8 @@ updated: 2026-12-17
 
 編號與 frontmatter `sources` 一一對帳；`independent: true` 者為不同機構／作者、非互相轉載，`false` 者為維基彙編，只作線索／旁證不計獨立來源數。原貼文為台語地名考證粉專 2022-07-07 貼文，疑似回訪入口（單則可能代表整個粉專的地名考證系列，後續回訪盤點須另行核實公開範圍），公開範圍未核實，連結移除，不附個人頁或貼文連結；留言者遮名為留言者 A。
 
-1. S1 UC Berkeley Library《日清韓三國輿地全圖》目錄（鈴木常松 1894）：http://digicoll.lib.berkeley.edu/record/170324
-2. S2 中研院數位方輿〈全臺前後山輿圖〉（1878）：http://digitalatlas.asdc.sinica.edu.tw/map_detail.jsp?id=A103000060
+1. S1 UC Berkeley Library《日清韓三國輿地全圖》目錄（鈴木常松 1894）：https://digicoll.lib.berkeley.edu/record/170324
+2. S2 中研院數位方輿〈全臺前後山輿圖〉（1878）：https://digitalatlas.asdc.sinica.edu.tw/map_detail.jsp?id=A103000060
 3. S3 成功鎮公所沿革（英文頁）：https://www.changkang.gov.tw/en
 4. S4 小港部落 Folalacay（彙編）：https://szy.wikipedia.org/wiki/Folalacay
 5. S5 桃園縣志行政區劃沿革（桃園市政府檔案，連結見 frontmatter）
@@ -144,9 +144,11 @@ updated: 2026-12-17
 8. S8 小港漁港沿革（彙編）：https://zh.wikipedia.org/wiki/%E5%B0%8F%E6%B8%AF%E6%BC%81%E6%B8%AF_(%E8%87%BA%E7%81%A3)
 9. S9 文化部文化帶路〈斯卡羅〉：https://culturetravel.moc.gov.tw/2024/tour_seqalu.html
 10. S10 瑯嶠十八社（彙編）：https://zh.wikipedia.org/wiki/%E6%96%AF%E5%8D%A1%E7%BE%85%E7%8E%8B%E5%9C%8B
-11. S11 Taiwan Strait 舊名（彙編）：https://en.m.wikipedia.org/wiki/Taiwan_Strait#Geography
+11. S11 Taiwan Strait 舊名（彙編）：https://en.wikipedia.org/wiki/Taiwan_Strait#Geography
 12. S12 淡水廳沿革（彙編）：https://zh.wikipedia.org/wiki/%E6%B7%A1%E6%B0%B4%E5%BB%B3
 13. S13 Geographicus 1894 日清韓三國地圖解說：https://www.geographicus.com/P/AntiqueMap/eastasia-shimizu-1894
+
+穩定入口註記（2026-12-17 交叉簽必修）：S1 Berkeley 館藏目錄 record/170324（https）；S2 中研院數位方輿 id=A103000060（https），原藏國會圖書館目錄 http://lccn.loc.gov/gm71005160 可作永久回訪入口；S3 成功鎮公所英文站 About Chenggong／History and Background 頁（/en 即該頁）；S5 縣志書目（郭薰風主修，1964）供圖書館回訪，市府檔案連結為現行入口；S6 辭典舊地名附錄頁取代搜尋查詢連結。
 
 未登記為 sources 者：原貼文與留言（線索，連結移除）、部落客遊記（原貼文留言附，蟳管澳說早期線索，本次未開原文核對）、鈴木常松版原圖全幅與國會圖書館同系統圖（未取得逐字比對）、《臺灣輿圖》1879 年序文原文——其下主張一律未核（見附錄 C）。
 
@@ -174,7 +176,7 @@ updated: 2026-12-17
 |---|---|---|---|
 | 地圖確切版本 | 鈴木常松版（S1 同名館藏）vs 清水常太郎等同系統版（S13）vs 照片無出版欄 | FU | 只稱同系統，不逕指單一版 |
 | 「故意用錯圖」 | 留言者 A 動機指控 vs 無證據 | FU | 不採，保留批評記錄 |
-| 官方圖年份 | 留言／定稿作 1879《全臺前後山輿圖》 vs 中研院落題 1878（S2） | F2 | 更正：1878 年圖、1879 年《臺灣輿圖》序，舊說標 F4 更正 |
+| 官方圖年份 | 留言／定稿作 1879《全臺前後山輿圖》 vs 中研院落題 1878（S2） | F3 | 更正：1878 年圖、1879 年《臺灣輿圖》序，舊說標 F4 更正 |
 | 精確度比較 | 官方圖勝出（留言） vs 製圖性質不同（S1 比例尺、S2 座標道里表） | F3 | 方向成立，作性質判斷不作測量定論 |
 | 底圖年代 | 1723–1875 形態（定稿） vs 治竹塹後至 1876 分隸前相容（S5、S12） | FU | 收窄表述，確切年未裁決 |
 | 淡水廳遷治竹塹年 | 1733 vs 1756（S12 兩說） | FU | 並列 |
@@ -200,22 +202,22 @@ updated: 2026-12-17
 
 ### 附錄 D claim 對帳表
 
-主文關鍵主張（日期／數字／身分／因果／評價）逐條入表，粒度「一句可獨立證偽」；對照表為同一批主張的整理呈現，不另計。覆蓋率 = 入表主張 26 ÷ 主文關鍵主張 26 = 100%。F3 主張主文明標轉述等級且不作關鍵結論；FU 主張主文只用並列講法；F4 只留附錄。
+主文關鍵主張（日期／數字／身分／因果／評價）逐條入表，粒度「一句可獨立證偽」；對照表為同一批主張的整理呈現，不另計。入表主張全對帳（入表 26 條，主文關鍵主張逐條入表；未入表者不宣稱覆蓋）。F3 主張主文明標轉述等級且不作關鍵結論；FU 主張主文只用並列講法；F4 只留附錄。
 
 | # | claim | sources | F 等級 | 裁決 |
 |---|---|---|---|---|
 | 1 | 照片說明作清韓輿地全圖台灣局部圖明治27年，圖面標籤含福建海峽、臺灣海峽（南）、淡水治竹塹、土人村落、青港澳、社寮港、豬胊束港，無出版欄 | 圖面轉錄（線索） | F3 | 主文明標轉述 |
 | 2 | 明治27年即1894年，甲午戰爭同年 | S1、S13 | F2 | 主文 |
 | 3 | 1894年日本民間大量出版日清韓戰爭地圖 | S13 | F3 | 主文明標轉述 |
-| 4 | 同名圖大阪鈴木常松1894出版、比例尺1:3,650,000、16插圖、藏UC Berkeley東亞圖書館 | S1 | F2 | 主文（權威館藏目錄） |
+| 4 | 同名圖大阪鈴木常松1894出版、比例尺1:3,650,000、16插圖、藏UC Berkeley東亞圖書館 | S1 | F3 | 主文（權威館藏目錄） |
 | 5 | 照片確切版本未定，只稱同系統 | S1、S13、圖面轉錄 | FU | 主文並列 |
 | 6 | 「故意用錯圖」動機無證據 | 留言記錄（遮名） | FU | 附錄，主文僅註不採 |
-| 7 | 《全臺前後山輿圖》余寵1878年查繪監刻、經緯線計里方格並用、附道里表、藏國會圖書館 | S2 | F2 | 主文（權威機構著錄） |
+| 7 | 《全臺前後山輿圖》余寵1878年查繪監刻、經緯線計里方格並用、附道里表、藏國會圖書館 | S2 | F3 | 主文（權威機構著錄） |
 | 8 | 1879年為《臺灣輿圖》序文年，與1878單幅圖不同 | S2＋定稿對照 | F3 | 主文明標，舊說F4附錄B |
 | 9 | 官方圖較精確屬製圖性質判斷 | S1、S2 推論 | F3 | 主文明標推論 |
 | 10 | 西部標籤鳳山、臺灣、嘉義、彰化、淡水治竹塹 | 圖面轉錄 | F3 | 主文明標轉述 |
-| 11 | 淡水廳1723初設、1731大甲溪以北專轄、廳治遷竹塹（1733／1756兩說） | S5、S12 | F2 | 主文，遷治年並列 |
-| 12 | 1875奏設臺北府廢淡水廳分新竹淡水、1876-01-16實施 | S5、S12 | F2 | 主文 |
+| 11 | 淡水廳1723初設、1731大甲溪以北專轄、廳治遷竹塹（1733／1756兩說） | S5、S12 | F3 | 主文，遷治年並列 |
+| 12 | 1875奏設臺北府廢淡水廳分新竹淡水、1876-01-16實施 | S5、S12 | F3 | 主文 |
 | 13 | 底圖資訊不晚於分隸前或沿用舊圖，確切年未定 | S5、S12、圖面轉錄 | FU | 主文並列 |
 | 14 | 琅嶠教育部音讀Lông-kiau、恆春舊地名；定稿POJ作Lông-kiâu | S6、定稿 | FU | 主文並列 |
 | 15 | 枋寮以南稱琅嶠地方、卓杞篤南岬之盟脈絡 | S9 | F3 | 主文明標轉述 |
@@ -229,12 +231,12 @@ updated: 2026-12-17
 | 23 | 青港澳查不到第二例、跨語訛聽假說證據弱、POJ校正chhîm-kóng／chhiⁿ-káng-o | 原貼文、定稿、2026-12-17搜尋 | FU | 主文標假說 |
 | 24 | 福建海峽為台灣海峽舊稱之一 | S11 | F3 | 主文明標轉述 |
 | 25 | 臺灣海峽定型年代與南標是否通例未裁決 | 定稿主張 | FU | 主文並列，不作定論 |
-| 26 | 成功一帶清末阿美族聚落、約三百年前遷入；土人村落逐社族屬未定 | S3 | F2 | 主文（方向），逐社FU |
+| 26 | 成功一帶清末阿美族聚落、約三百年前遷入；土人村落逐社族屬未定 | S3 | F3 | 主文（方向），逐社FU |
 
 ### 附錄 E 分級與硬門檻自評（待交叉簽覆核）
 
-- 雙軸分級：L1×FU。主文自足敘事＋地名對照表，關鍵主張 F2／F3／FU 混合，FU 為最弱關鍵主張（確切版本、青港澳來源），故 fact_level 如實標 FU；硬門檻 4 人工簽核未過，停 L1、非 publishable，待阿文交叉簽。
-- 硬門檻 1 claim 覆蓋：26／26 = 100%（附錄 D）。
+- 雙軸分級：L1×FU。主文自足敘事＋地名對照表，關鍵主張 F3／FU 為主（雙獨立來源者 F2），FU 為最弱關鍵主張（確切版本、青港澳來源），故 fact_level 如實標 FU；硬門檻 4 人工簽核未過，停 L1、非 publishable，待阿文交叉簽。
+- 硬門檻 1 claim 入表主張全對帳（26 條，附錄 D）（附錄 D）。
 - 硬門檻 2 獨立來源：sources 13 筆，independent true 7 筆（UC Berkeley、中研院、成功鎮公所、桃園市政府縣志、教育部辭典、文化部、Geographicus），含機構／學術／館藏多筆；維基彙編 6 筆標 false 不計獨立。原貼文臉書線索未登記 sources、連結移除，非 Facebook-only。
 - 硬門檻 3 原創轉換：主文地名與標籤對照表＋附錄 B 矛盾辯論表，查證後整理、異說並列。
 - 硬門檻 4 人工簽核：未過，pending cross-sign（待阿文交叉簽）。簽核者請一併裁決：L 等級與 status 處置、FU 主文並列是否可接受、1878／1879 更正、wikilink 反向待補清單（見相關節）。
