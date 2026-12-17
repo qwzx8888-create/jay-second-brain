@@ -11,7 +11,7 @@ expired stale_after) -- known P1/P2 tracked by the hourly lint and the
 daily backfill batch, so phase 1 must not block PRs on them. Promote to
 hard fail once the backlog is cleared.
 Pre-push L2 self-check (2026-12-17, notes/ + guides/ entries, codes
-Q1-Q9): status/quality consistency, F2 independent-source count,
+Q1-Q13): status/quality consistency, F2 independent-source count,
 claim reconciliation table, per-source independent field, role name
 YEN in body, wikilink path resolution + reverse link. Default CI mode
 reports Q1-Q9 as warnings for the whole repo (legacy backlog must not
@@ -52,7 +52,7 @@ SOURCE_TYPES = {"article", "book", "archive", "video", "audio", "dataset", "othe
 SOURCE_FIELDS = ("title", "url", "accessed", "type")
 errors, warnings = [], []
 
-# ---- pre-push scope (Q1-Q9 hard only for scoped batch files) ----
+# ---- pre-push scope (Q1-Q13 hard only for scoped batch files) ----
 PRE_PUSH = "--pre-push" in sys.argv[1:]
 PRE_ALL = "--all" in sys.argv[1:]
 _scope_args = [a for a in sys.argv[1:] if a not in ("--pre-push", "--all")]
@@ -119,7 +119,7 @@ if iv and cv and iv.group(1) != cv.group(1):
     errors.append(f"version mismatch: index {iv.group(1)} != CHANGELOG {cv.group(1)}")
 
 
-# ---- Q1-Q9 pre-push L2 self-check (notes/ + guides/ entries) ----
+# ---- Q1-Q13 pre-push L2 self-check (notes/ + guides/ entries) ----
 def _fm_block(fm, key):
     """Indented sub-fields of a frontmatter mapping block, as dict."""
     m = re.search(rf"^{key}:[ \t]*$", fm, re.M)
@@ -160,8 +160,10 @@ def _source_items(fm):
     return out
 
 def _claim_table(body):
-    """(found, rows) for a claim/對帳 heading followed by a md table.
+    """(found, rows) for ALL claim/對帳 headings' md tables (2026-12-17
+    gap fix: first-table-only missed ai entries' second claim table).
     rows = data-row cell lists (header/separator excluded)."""
+    all_rows = []
     lines = body.splitlines()
     for i, line in enumerate(lines):
         h = re.match(r"^#{1,6}\s+(.*)$", line)
@@ -181,8 +183,8 @@ def _claim_table(body):
             elif rows:
                 break
         if rows:
-            return True, rows
-    return False, []
+            all_rows.extend(rows)
+    return bool(all_rows), all_rows
 
 _PLATFORM_HOSTS = {"doi.org", "arxiv.org", "zenodo.org", "archive.org",
                    "youtube.com", "www.youtube.com", "medium.com",
@@ -204,7 +206,7 @@ def _publisher_key(url):
     return host
 
 def q_checks(rel, fm, body, status):
-    """Return [(code, msg)] Q1-Q9 violations for one entry.
+    """Return [(code, msg)] Q1-Q13 violations for one entry.
     Claim-row F2 source-count is advisory only (returned as Q2W):
     the template entry itself has F2 rows resting on one archive
     source, so that call stays with human sign-off, not the script."""
@@ -285,17 +287,49 @@ def q_checks(rel, fm, body, status):
     if not found:
         out.append(("Q3", "缺 claim 對帳表（附錄 claim/對帳小節須含"
                           "表格且至少一列主張）"))
-    else:
-        for row in rows:
-            cells = " | ".join(row)
-            # Q2W 降噪：只認等級欄本身為 F2（整格 F2 或 F2（註）），
-            # 降級註記「F2→F3」等含 F2 字樣不算 F2 列，避免誤報掩蓋真違規。
-            is_f2_row = any(re.match(r"^F2\s*([（(].*)?$", c.strip()) for c in row)
-            if is_f2_row:
-                refs = set(re.findall(r"\bS\d+\b|\[\d+\]", cells))
-                if len(refs) < 2:
-                    out.append(("Q2W", "claim 表 F2 列來源引用 <2："
-                                       + cells[:60]))
+    if re.search(r"覆蓋率[^\n]{0,30}100\s*%|claim 覆蓋[^\n]{0,20}100\s*%", body):
+        out.append(("Q3", "claim 覆蓋率 100% 措辭（分母自選不可宣稱覆蓋率，"
+                          "改「入表主張全對帳（n/n）」）"))
+    for row in rows:
+        cells = " | ".join(row)
+        grade_cells = [c.strip() for c in row
+                       if re.match(r"^(FU|F[1-4])\s*([（(:：].*)?$", c.strip())]
+        refs = [int(x) for x in re.findall(r"\bS(\d+)\b", cells)]
+        refs += [int(x) for x in re.findall(r"\[(\d+)\]", cells)]
+        # Q2 hard (2026-12-17, replaces Q2W advisory): F2 row must cite
+        # >=2 independent:true sources from distinct publishers;
+        # independent:false / withheld / same-publisher padding not counted.
+        if grade_cells and grade_cells[0].startswith("F2"):
+            pubs = set()
+            for r in refs:
+                if 1 <= r <= len(items) and items[r - 1].get("independent") == "true":
+                    key = _publisher_key(items[r - 1].get("url") or "")
+                    if key:
+                        pubs.add(key)
+                    elif items[r - 1].get("url"):
+                        pubs.add("platform:" + items[r - 1]["url"])
+            if len(pubs) < 2:
+                out.append(("Q2", f"claim 表 F2 列獨立發布者僅 {len(pubs)} 家"
+                                  "（單發布者灌水，降 F3 或補第二發布者）："
+                                  + cells[:60]))
+        # Q10 claim traceability: unregistered internal records / labels
+        labels = re.findall(r"\[([A-Za-z][\w-]*\d+)\]", cells)
+        internal = re.search(r"內部紀錄|私人紀錄|先行查證|前版查核|未登記|"
+                             r"私人佇列|佇列紀錄|原始回答未存檔|顧問原始回答", cells)
+        if labels:
+            out.append(("Q10", f"claim 列引未登記來源標籤 {labels[:3]}"
+                               "（須登記入 sources 或遷移 withheld 格式）："
+                               + cells[:60]))
+        elif internal and not refs:
+            out.append(("Q10", "claim 列只引未登記內部紀錄（無 S 編號可追溯，"
+                               "遷移 withheld 登記或補公開來源）：" + cells[:60]))
+        elif internal:
+            out.append(("Q10W", "claim 列部分引未登記內部紀錄（公開來源之外"
+                                "仍靠內部紀錄，遷移 withheld 登記）：" + cells[:60]))
+        elif re.search(r"定稿|起點材料|查證紀錄|實測紀錄|前版查證|舊版查證",
+                       row[2] if len(row) >= 5 else (row[1] if len(row) > 1 else "")):
+            out.append(("Q10W", "claim 列引定稿/起點材料等內部流程紀錄"
+                                "（追溯須遷移 withheld 登記）：" + cells[:60]))
     if withheld_idx and rows:
         for row in rows:
             cells = " | ".join(row)
@@ -312,6 +346,38 @@ def q_checks(rel, fm, body, status):
         if weakest and fact != weakest:
             out.append(("Q7", f"fact_level:{fact} 非 claim 表最弱等級 {weakest}"
                               "（最弱主張原則，複合列有 FU 改 FU）"))
+    # Q9 ext (2026-12-17): unverified post/comment summary already public
+    main_part = re.split(r"^#{1,6}\s+.*附錄", body, flags=re.M)[0]
+    if re.search(r"公開範圍未核實", body) and re.search(
+            r"留言精華|留言主張|貼文主張|原貼文主張|留言形成|留言討論", main_part):
+        out.append(("Q9", "公開範圍未核實貼文/留言摘要入主文（先核實公開範圍，"
+                          "或降摘要範圍只寫公開查證部分）"))
+    elif re.search(r"公開範圍未核實", body):
+        out.append(("Q9W", f"公開範圍未核實 {len(re.findall(r'公開範圍未核實', body))} 處待逐篇核實或降摘要範圍"))
+    # Q11 signoff semantics (advisory)
+    reviewed = _fm_block(fm, "reviewed") or {}
+    signoff = (reviewed.get("signoff") or "").strip()
+    if not signoff:
+        out.append(("Q11W", "reviewed.signoff 缺 key（未簽核應明標 pending，"
+                            "三種寫法語意須區分）"))
+    elif signoff.lower().startswith("pending"):
+        out.append(("Q11W", "reviewed.signoff 為 pending 未簽核標記（非簽核）"))
+    elif pub != "true":
+        out.append(("Q11W", "已有真簽核但 publishable 非 true（簽核與晉升狀態不一致，待裁決）"))
+    # Q12 rule leak / process fingerprint (advisory)
+    leaks = []
+    if re.search(r"帳號用量|用量重設|重設時刻|額度重設", body):
+        leaks.append("帳號用量/重設時刻")
+    if re.search(r"扣留.{0,12}(未入|不入|存在)|未入公開.{0,8}扣留", body):
+        leaks.append("扣留件宣告")
+    fingerprints = len(re.findall(
+        r"起點材料|私人電腦 Chrome|連接器讀回|pending cross-sign|交叉簽核|"
+        r"推前自查|嚴門降級", body))
+    if fingerprints >= 8:
+        leaks.append(f"流程指紋 {fingerprints} 處")
+    if leaks:
+        out.append(("Q12W", "規則洩漏/流程指紋：" + "、".join(leaks)
+                    + "（公開版應移除私人流程細節）"))
     no_code = re.sub(r"`[^`]*`", "",
                      re.sub(r"```.*?```", "", body, flags=re.DOTALL))
     yen = [i + 1 for i, ln in enumerate(no_code.splitlines())
@@ -522,7 +588,7 @@ for md in md_files:
     if m and datetime.date.fromisoformat(m.group(1)) < today:
         warnings.append(f"{rel}: stale_after {m.group(1)} expired")
 
-    # Q1-Q5 pre-push L2 self-check (notes/ + guides/ entries).
+    # Q1-Q13 pre-push L2 self-check (notes/ + guides/ entries).
     if rel.parts and rel.parts[0] in ("notes", "guides"):
         for code, msg in q_checks(rel, fm, text[end + 4:], scalar("status")):
             if code.endswith("W"):  # advisory, never hard
@@ -577,6 +643,29 @@ for md in md_files:
             warnings.append(
                 f"{rel}: quality: missing 附錄 section "
                 "(verification record / contradictions / unresolved)")
+
+# Q13 stale_after 到期懸崖預警 (2026-12-17): 同日到期 >=5 篇列警告，
+# 避免批次到期無人複查；另掃非條目檔規則洩漏 (SCHEMA/README/CHANGELOG
+# 私人稱呼、扣留宣告)，舊版 EXEMPT 跳過全漏檢。
+_stale_by_date = Counter()
+for _md in md_files:
+    _t = _md.read_text(encoding="utf-8", errors="replace")
+    _m = re.search(r"^stale_after:\s*(\d{4}-\d{2}-\d{2})", _t, re.M)
+    if _m:
+        _stale_by_date[_m.group(1)] += 1
+for _d, _n in sorted(_stale_by_date.items()):
+    if _n >= 5:
+        warnings.append(f"[Q13W] stale_after 到期懸崖：{_d} 同日到期 {_n} 篇，"
+                        "須提前分批複查")
+for _name in ("SCHEMA.md", "README.md", "CHANGELOG.md", "purpose.md", "index.md"):
+    _f = ROOT / _name
+    if not _f.exists():
+        continue
+    _t = _f.read_text(encoding="utf-8", errors="replace")
+    if re.search(r"\bYEN\b", _t):
+        warnings.append(f"{_name}: [Q12W] 規則檔出現私人稱呼 YEN（改角色名）")
+    if re.search(r"扣留.{0,12}(未入|不入|存在)", _t):
+        warnings.append(f"{_name}: [Q12W] 規則檔宣告扣留件存在（公開版應移除）")
 
 for w in warnings:
     print(f"::warning::{w}")

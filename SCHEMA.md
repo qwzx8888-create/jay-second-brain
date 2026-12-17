@@ -1,6 +1,6 @@
 # 第二大腦 SCHEMA
 
-- 生效：2026-12-12（v1.5.0）；2026-12-16 修訂（v2.4.0）：categories 詞彙表、sources 物件格式與留言遮名、私人佇列交接、版本一致性檢查；2026-12-16 再修訂（v2.4.1）：map_entries 詞彙表 v1、決策紀錄文字清理；2026-12-17 修訂（v2.8.0）：知識品質分級與條目完成定義（雙軸分級、主文＋附錄、硬門檻、done 與 publishable 拆狀態）；2026-12-17 再修訂（v2.8.1）：遷移期文字清理、CI Lint 執行方式回寫、purpose.md 補齊；2026-12-17 再修訂（v2.8.2–v2.8.4）：推前 L2 自查硬檢查 Q1–Q8、sources `independent` 與 `reviewed.signoff` 入最小集、平台網域口徑、withheld 登記格式；2026-12-17 再修訂（v2.8.5）：signoff 語意定版、公開範圍 Q9 閘門、宣稱與 draft 現況一致
+- 生效：2026-12-12（v1.5.0）；2026-12-16 修訂（v2.4.0）：categories 詞彙表、sources 物件格式與留言遮名、私人佇列交接、版本一致性檢查；2026-12-16 再修訂（v2.4.1）：map_entries 詞彙表 v1、決策紀錄文字清理；2026-12-17 修訂（v2.8.0）：知識品質分級與條目完成定義（雙軸分級、主文＋附錄、硬門檻、done 與 publishable 拆狀態）；2026-12-17 再修訂（v2.8.1）：遷移期文字清理、CI Lint 執行方式回寫、purpose.md 補齊；2026-12-17 再修訂（v2.8.2–v2.8.4）：推前 L2 自查硬檢查 Q1–Q8、sources `independent` 與 `reviewed.signoff` 入最小集、平台網域口徑、withheld 登記格式；2026-12-17 再修訂（v2.8.5）：signoff 語意定版、公開範圍 Q9 閘門、宣稱與 draft 現況一致；2026-12-17 再修訂（v2.8.6）：審核漏抓補強 Q2 升級／Q9 擴充／Q10–Q13
 - 依據：第二大腦長久架構研究（2026-12-12）與 AI 團隊諮詢（Claude、ChatGPT 獨立回答，Gemini 審查）；使用者 於 2026-12-12 拍板：不搬資料夾、加 aliases、舊頁現在分批補、內容授權 CC BY-SA 4.0、33 條 wikilinks 寫入。
 - 適用對象：Muse、AI 網頁團隊、未來的 CLI 團隊與 DESKTOP APP。任何 agent 寫入第二大腦前先讀本檔、index.md 與 purpose.md（目的與品質原則）。
 
@@ -179,13 +179,13 @@ categories 只用下表詞彙，兼具多列；與資料夾分工，不因分類
 3. **台語改寫閘門**：條目改寫成台語文（nan-TW）前，主文須先是 L2×F1／F2 定版，改寫走 Eng→Taigi Hanlo 規則，改寫後逐條主張對回定版 claim 清單，不在改寫過程順手改事實或降等級；台語版與華語版標明對應版本，一版更正、另一版列待同步。
 4. **讀者糾錯入口**：公開條目須有糾錯管道（repo issue 入口或頁尾說明）；糾錯進來行同一流程：主張登記、查原文、判 F 等級、更正入主文、舊說入附錄標 F4，不直接刪改無記錄；處理結果回覆提出者並記入附錄查證紀錄。
 
-機械檢查分工：CI（`scripts/check_docs.py` 無參數）警告形式問題（主文字數下限、sources 筆數、Facebook-only、缺出處與回訪／附錄、type 與深度矛盾）並把下述 Q1–Q9 以全庫警告列出 backlog，warn-only 不硬擋，私人 pattern 清單不入公開 CI 腳本；推前自查（`--pre-push`）對本批變更檔把 Q1–Q9 升級硬擋。事實正確性與矛盾並陳品質靠三查、顧問與人工簽核，腳本擋不住主文品質本身。
+機械檢查分工：CI（`scripts/check_docs.py` 無參數）警告形式問題（主文字數下限、sources 筆數、Facebook-only、缺出處與回訪／附錄、type 與深度矛盾）並把下述 Q1–Q13 以全庫警告列出 backlog，warn-only 不硬擋，私人 pattern 清單不入公開 CI 腳本；推前自查（`--pre-push`）對本批變更檔把 Q1–Q13 升級硬擋。事實正確性與矛盾並陳品質靠三查、顧問與人工簽核，腳本擋不住主文品質本身。
 
-### 推前 L2 自查硬檢查（2026-12-17 定，Q1–Q9）
+### 推前 L2 自查硬檢查（2026-12-17 定，Q1–Q13）
 
-病灶實測（2026-12-17，main ca4742e）：全庫 63 篇條目（notes 58＋guides 5）中 62 篇有 Q1–Q9 違規共 379 項，唯一全過的是範本蔡阿信；舊 CI 對此 exit 0 全放行（165 警告、0 錯誤）。若 Q1–Q9 直接套全庫硬擋，台灣文化 43 篇等舊頁會令任何 PR 的 CI 全紅、無人能 merge；故採「變更檔硬檢查、全庫警告」：
+病灶實測（2026-12-17，main ca4742e）：全庫 63 篇條目（notes 58＋guides 5）中 62 篇有 Q1–Q13 違規共 379 項，唯一全過的是範本蔡阿信；舊 CI 對此 exit 0 全放行（165 警告、0 錯誤）。若 Q1–Q13 直接套全庫硬擋，台灣文化 43 篇等舊頁會令任何 PR 的 CI 全紅、無人能 merge；故採「變更檔硬檢查、全庫警告」：
 
-- **CI（無參數）**：Q1–Q9 全庫列警告＋backlog 統計（逐碼計數），exit 不受影響，舊頁不擋 PR。
+- **CI（無參數）**：Q1–Q13 全庫列警告＋backlog 統計（逐碼計數），exit 不受影響，舊頁不擋 PR。
 - **推前必跑（本批條目逐檔列 scope）**，任一 FAIL 不得推、不得開 PR：
 
 ```bash
@@ -194,22 +194,26 @@ python3 scripts/check_docs.py --pre-push notes/<...>/<本批條目1>.md notes/<.
 python3 scripts/check_docs.py --pre-push --all   # 全庫稽核模式（預期 FAIL，只看 backlog 數字）
 ```
 
-- scope 只列本批要晉升／公開的條目（每批上限 3 篇）；僅為補反向連結而改的目標頁不列入 scope（其反向存在由本批條目的 Q6 驗證），避免舊頁 backlog 連坐擋下補連結。反過來說，列入 scope 的檔案就必須全過 Q1–Q9——改舊頁時要嘛一併修到過關、要嘛降 `status: draft` 並誠實標 quality，不准只改錯字就以 active 混過。
-- 技能端同口徑：`knowledge_quality_gate` 的 `validate_quality.py --pre-push --repo-root <repo> <本批檔案...>`，任一不過 exit 1，`--warn-only` 不得覆寫；未加 `--pre-push` 時 Q1–Q9 列 gaps 擋 L2 候選。
+- scope 只列本批要晉升／公開的條目（每批上限 3 篇）；僅為補反向連結而改的目標頁不列入 scope（其反向存在由本批條目的 Q6 驗證），避免舊頁 backlog 連坐擋下補連結。反過來說，列入 scope 的檔案就必須全過 Q1–Q13——改舊頁時要嘛一併修到過關、要嘛降 `status: draft` 並誠實標 quality，不准只改錯字就以 active 混過。
+- 技能端同口徑：`knowledge_quality_gate` 的 `validate_quality.py --pre-push --repo-root <repo> <本批檔案...>`，任一不過 exit 1，`--warn-only` 不得覆寫；未加 `--pre-push` 時 Q1–Q13 列 gaps 擋 L2 候選。
 
 | 碼 | 硬檢查（scope 內 FAIL） | 依據 |
 |---|---|---|
 | Q1 | 缺 `quality`（level/fact_level/publishable 任一缺漏或不合法）FAIL；`status: active` 但 publishable:false 或 level L0/L1 或無 quality FAIL；publishable:true 但 level 非 L2、status 非 active、fact_level 非 F1/F2、或 `reviewed.signoff` 缺漏 FAIL | done≠publishable；active 只給 publishable；未簽核不得 publishable |
-| Q2 | `fact_level: F2` 但 sources `independent: true` <2 FAIL（F2 灌水） | F2 定義：至少兩份獨立來源 |
-| Q3 | 缺 claim 對帳表 FAIL：須有 claim／對帳（或主張與來源對照）小節且含 markdown 表格、至少一列主張 | claim 覆蓋 100% 的可查載體 |
+| Q2 | `fact_level: F2` 但 sources `independent: true` <2 FAIL；claim 表 F2 列所引來源 independent:true 不同發布者 <2 FAIL（引 independent:false／withheld／同發布者多頁湊數不計，2026-12-17 補漏升級，取代 Q2W advisory） | F2 定義：至少兩份獨立來源、兩家發布者 |
+| Q3 | 缺 claim 對帳表 FAIL（全部 claim 表皆查，非只第一張）；「覆蓋率 100%」措辭 FAIL（分母自選，改「入表主張全對帳（n/n）」） | claim 對帳的可查載體，不宣稱假覆蓋率 |
 | Q4 | sources 每筆缺 `independent: true/false` FAIL（純 URL 格式同 FAIL）；sources 為空 FAIL | 獨立性逐筆判定，不事後宣稱 |
 | Q5 | 正文（frontmatter 之外，扣 code 區塊）出現角色名 `YEN` FAIL，改「使用者」或角色名 | 公開 repo 用角色名，不用私人稱呼 |
 | Q7 | `fact_level` 最弱主張原則：frontmatter `fact_level` 須等於 claim 表最弱等級（FU 最弱，其次 F3、F2、F1；F4 為已證偽／已過時舊說列、不計最弱，純推論列標 F3）；claim 表有 FU 列（複合列含 FU）而 fact_level 非 FU FAIL | fact_level 以主文最弱關鍵主張為準，2026-12-17 裁決（嚴門擴充至 F3） |
 | Q8 | 平台網域口徑：兩筆 `independent:true` 同發布者鍵 FAIL（一般網域同 host、平台同發布者如 github.com 同 owner 多 repo）；同平台不同發布者不 FAIL；doi.org／arxiv 等判不出發布者者 Q8W 警告，附錄註明發布者／作者機構並人工簽核。claim 表 F2 列另須引至少兩家發布者機構，單一機構（同機構多頁、同作者多 repo、同一聲明／聯盟稿轉載、複合列各子主張各單源）降 F3 或補第二機構來源（嚴門人工判定，腳本 Q2W 提醒） | 平台網域不算機構、依發布者判定；F2 須真屬不同機構，2026-12-17 麻糬複核裁決 |
-| Q9 | sources 有 `public_scope: unverified`／`url_status: withheld-private` 者，claim 表引該來源（S 編號依 sources 順序）且等級 F1／F2 FAIL；withheld 來源 `independent:true` FAIL | 公開範圍未核實只作線索登記，不支撐已證實主張，2026-12-17 裁決 |
+| Q9 | sources 有 `public_scope: unverified`／`url_status: withheld-private` 者，claim 表引該來源且等級 F1／F2 FAIL；withheld 來源 `independent:true` FAIL；公開範圍未核實貼文／留言摘要入主文 FAIL（連結移除不等於摘要可公開，先核實或降摘要範圍；附錄明標者 Q9W） | 公開範圍未核實只作線索登記，2026-12-17 裁決＋補漏擴充 |
+| Q10 | claim 列引未登記來源標籤（如 `[r1]`）FAIL；只引未登記內部紀錄（先行查證／前版查核／私人佇列等、無 S 編號）FAIL；部分引內部流程紀錄（定稿／起點材料等）Q10W，遷移 withheld 登記 | claim 追溯須公開可查，2026-12-17 補漏 |
+| Q11W | signoff 語意 advisory：缺 key／pending 未簽核／真簽核但 publishable 非 true 逐篇警告 | 三種寫法語意區分 |
+| Q12W | 規則洩漏／流程指紋 advisory：帳號用量與重設時刻、扣留件宣告、流程指紋密度、規則檔（SCHEMA/README/CHANGELOG/purpose/index）私人稱呼 | 公開版移除私人流程細節 |
+| Q13W | stale_after 到期懸崖 advisory：同日到期 ≥5 篇列警告，提前分批複查 | 避免批次到期無人複查 |
 | Q6 | wikilink 路徑式解析不到實際檔案 FAIL（全模式硬擋，既有）；裸名解析不到 FAIL（scope 內）；目標條目缺反向連結 FAIL（scope 內，CI 列警告）。反向以解析後檔案判定（路徑式／裸 slug／title／alias 皆可）；連到 index/SCHEMA 等非條目頁免反向 | 雙向連結須解析到實際檔案位置 |
 
-advisory（警告不硬擋，碼尾 W）：Q2W claim 表 F2 列（等級欄本身為 F2）來源引用 <2，降級註記含 F2 字樣不算（2026-12-17 降噪，145 條誤報降至真違規 1 條）——範本蔡阿信本身有 3 列 F2 只引單一檔案來源（如清信廣告著錄 S14），單一權威檔案是否足夠 F2 由人工簽核裁決，腳本只提醒不代判；Q5W frontmatter 出現 YEN，建議同步改角色名。
+advisory（警告不硬擋，碼尾 W）：Q5W frontmatter 出現 YEN；Q8W 平台寄存判不出發布者；Q9W／Q10W／Q11W／Q12W／Q13W 見上表。2026-12-17 補漏實測（72 頁）：Q2 F2 單發布者 36 列（範本蔡阿信 3 列＋覆蓋率措辭 1＝FAIL 4，與麻糬全庫審核一致）、Q9 未核實摘要入主文 14 篇、Q10 未登記內部紀錄 29 列（Q10W 另 254 列）、Q11W 72 篇、Q12W 25 處、Q13W 懸崖 2 日（2027-01-17 共 16 篇、2027-06-17 共 17 篇）；全庫 backlog 94 項／41 檔，CI warn-only、推前 scope 硬擋。
 
 ## map_entries 時期／區域詞彙表 v1（2026-12-16 定）
 
@@ -272,7 +276,7 @@ advisory（警告不硬擋，碼尾 W）：Q2W claim 表 F2 列（等級欄本�
 
 **Query**：先讀 index.md 找頁，再讀頁；回答附來源連結；查不到就說查不到，不用記憶補。查詢產生的好綜整，經查核後可晉升為 synthesis 頁（這是記憶進知識層的唯一閘門）。
 
-**Lint 執行方式（2026-12-17 回寫現況）**：CI 已上線，PR 觸發 `scripts/check_docs.py`。硬擋項：受控詞彙、版本一致性（index 與 CHANGELOG）、斷鏈、密鑰形狀，任一失敗 PR 不可合併；品質機械檢查（主文字數下限、sources 筆數、Facebook-only、缺出處與回訪／附錄、type 與深度矛盾）與 Q1–Q9 全庫 backlog 為 warn-only 警告，不硬擋、不入私人 pattern。推前另必跑 `python3 scripts/check_docs.py --pre-push <本批條目...>`（見「推前 L2 自查硬檢查」），FAIL 不得推。CI 與推前腳本只擋形式，事實正確性靠三查、顧問與人工簽核。
+**Lint 執行方式（2026-12-17 回寫現況）**：CI 已上線，PR 觸發 `scripts/check_docs.py`。硬擋項：受控詞彙、版本一致性（index 與 CHANGELOG）、斷鏈、密鑰形狀，任一失敗 PR 不可合併；品質機械檢查（主文字數下限、sources 筆數、Facebook-only、缺出處與回訪／附錄、type 與深度矛盾）與 Q1–Q13 全庫 backlog 為 warn-only 警告，不硬擋、不入私人 pattern。推前另必跑 `python3 scripts/check_docs.py --pre-push <本批條目...>`（見「推前 L2 自查硬檢查」），FAIL 不得推。CI 與推前腳本只擋形式，事實正確性靠三查、顧問與人工簽核。
 
 **Lint 清單**（定期或大批寫入後跑）：斷鏈、孤兒頁、缺 sources、新頁 sources 是否物件格式、categories 是否在受控詞彙表內、stale_after 已過期、frontmatter 格式、簡體字/Hanlo 語言檢查、公開 repo 誤入私人資訊（帳號、路徑、公司資料）、版本一致性（index 版本與 CHANGELOG 最新版相同；index 版本異動的同一 PR 必須同步 CHANGELOG）。Lint 只出報告與修正 PR，不直接改 main。
 
@@ -291,8 +295,3 @@ advisory（警告不硬擋，碼尾 W）：Q2W claim 表 F2 列（等級欄本�
 2. 舊頁補 frontmatter、sources 物件格式與 wikilinks 分批走 PR，每批上限 3 篇（品質閘門節奏），sources 補不齊標待查、不編造。
 3. 每批跑 CI Lint（見上），三查結果與已知缺口記 PR 說明。
 4. 圖譜／語意搜尋等衍生層待舊頁補完後再評估，不回寫真相層。
-
-
-## commit 信箱止血（2026-12-17 定案）
-
-git 歷史既有 commit 作者信箱暴露主帳號網域，使用者定案接受已公開、不重寫歷史；往後 commit 一律用 GitHub noreply 信箱（`users.noreply.github.com`），禁止主帳號信箱入 commit。connector（GitHub MCP）無 author 參數，作者信箱由 GitHub 帳號設定決定：帳號 Settings → Emails 開啟「Keep my email addresses private」與「Block command line pushes that expose my email」後，connector／網頁 commit 自動用 noreply。`scripts/check_commit_emails.py` 檢查新 commit 作者／提交者信箱網域（只印 commit 短碼，不印信箱本身），推前本地先跑；CI workflow 加此檢查一步待 workflows 權限或人工貼上（connector 無 workflows 權限，2026-12-17 實測 403），貼上後帳號設定啟用前警告不擋、啟用後改硬擋。本地 git 操作者另設 `git config user.email` 為帳號 noreply 信箱。

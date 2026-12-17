@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.8.6 — 2026-12-17
+
+- 審核漏抓補強（對照麻糬全庫審核報告）：`scripts/check_docs.py` 與 knowledge_quality_gate validate 同口徑升級——claim 表全查（非只第一張）、Q2 F2 列須 ≥2 家 independent 發布者（取代 Q2W advisory，範本蔡阿信 FAIL 4 可抓）、Q3 覆蓋率 100% 措辭、Q9 公開範圍未核實摘要入主文、Q10 claim 引未登記內部紀錄／標籤、Q11W signoff 語意、Q12W 規則洩漏與流程指紋（含規則檔掃描）、Q13W stale_after 到期懸崖。全庫實測 backlog 94 項／41 檔，CI warn-only 不擋、推前 scope 硬擋。
+
 ## v2.8.5 — 2026-12-17
 
 - 全庫審核收尾（阿文負責部分）：README／index「公開版」宣稱改與 draft 現況一致（72 頁全 draft、publishable false，L1 71 篇、L2 1 篇蔡阿信；index 狀態欄統一「公開 draft」）；purpose 數字同步（待補／待重寫舊口徑取代）。
