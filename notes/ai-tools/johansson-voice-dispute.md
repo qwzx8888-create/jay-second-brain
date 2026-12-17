@@ -54,6 +54,7 @@ reviewed:
 status: active
 stale_after: 2027-01-17
 lang: zh-TW
+created: 2026-12-16
 ---
 
 # OpenAI 與 Johansson 聲音爭議：同意、相似與聲音權利

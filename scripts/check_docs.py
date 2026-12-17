@@ -48,9 +48,16 @@ titles, stems = set(), set()
 for md in md_files:
     stems.add(md.stem)
     stems.add(str(md.relative_to(ROOT))[:-3])
-    m = re.search(r"^title:\s*(.+)$", md.read_text(encoding="utf-8", errors="replace"), re.M)
+    txt0 = md.read_text(encoding="utf-8", errors="replace")
+    m = re.search(r"^title:\s*(.+)$", txt0, re.M)
     if m:
         titles.add(m.group(1).strip().strip('"').strip("'"))
+    am = re.search(r"^aliases:\s*\[(.*)\]", txt0, re.M)
+    if am:
+        for a in am.group(1).split(","):
+            a = a.strip().strip('"').strip("'")
+            if a:
+                titles.add(a)
 
 # Version consistency: index version must equal latest CHANGELOG version.
 idx = (ROOT / "index.md").read_text(encoding="utf-8", errors="replace")
@@ -111,6 +118,15 @@ for md in md_files:
     for field in ("title:", "status:", "lang:", "sources:"):
         if not re.search(rf"^{field}", fm, re.M):
             warnings.append(f"{rel}: frontmatter missing {field[:-1]}")
+    # reviewed.by 口徑（SCHEMA 2026-12-17）：(a)交叉查核寫明哪幾家
+    # (b)編譯者簽核（誰+日期+開原文/編譯查核）；泛稱舊格式列警告。
+    bym = re.search(r"^\s+by:\s*(.+)$", fm, re.M)
+    if bym:
+        by = bym.group(1)
+        named = any(k in by for k in ("Claude","ChatGPT","Gemini","Grok","Perplexity"))
+        signer = bool(re.search(r"20\d\d-\d\d-\d\d", by)) and any(k in by for k in ("查核","簽核","編譯","實測","核對"))
+        if not (named or signer):
+            warnings.append(f"{rel}: reviewed.by 未寫明查核家數或編譯者簽核格式（待補記，不編造）")
     def scalar(field):
         m = re.search(rf"^{field}:\s*([^\s#]+)", fm, re.M)
         return m.group(1) if m else None

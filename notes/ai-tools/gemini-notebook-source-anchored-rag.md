@@ -46,6 +46,7 @@ reviewed:
 status: active
 stale_after: 2027-01-17
 lang: zh-TW
+created: 2026-12-16
 ---
 
 # Gemini Notebook（原 NotebookLM）與來源錨定方法（RAG 類比）

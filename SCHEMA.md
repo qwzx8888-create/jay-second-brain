@@ -37,7 +37,7 @@ sources:             # 必填；原創/待查標 sources: [] 並在內文說明�
     accessed: 2026-12-12
     type: article   # article | book | archive | video | audio | dataset | other
 reviewed:            # 非布林；未審留空，不准填假日期
-  by: Muse           # Muse | 使用者 | AI 團隊交叉查核（寫明哪幾家）
+  by: Muse           # 兩種合格格式：(a) AI 團隊交叉查核（寫明哪幾家）；(b) 編譯者簽核（誰＋日期＋開原文/編譯查核），家數查不到不編造
   at: 2026-12-12
 status: active       # active | draft | superseded | retired
 stale_after: 2027-06-12   # 只給快變事實（價格、版本、額度）；timeless 知識省略，不全填
@@ -56,6 +56,7 @@ updated: 2026-12-12  # 由腳本/git 更新，不手填
 - 主張就近附來源連結；AI 回答列來源、開原文確認後才寫入（既有硬規則不變）。不用投票決定真相。
 - 矛盾不投票、不自動調和：頁內並列矛盾與各自來源，舊說法標 `status: superseded` 並連到新頁，不直接刪。
 - 快變事實只存「指標 + as-of 日期」，不寫成永恆事實。
+- `reviewed.by` 口徑（2026-12-17 定）：合格格式二選一——(a) 交叉查核寫明哪幾家；(b) 編譯者簽核寫明誰、日期與開原文/編譯查核（如「阿文開原文查核（2026-12-17）」），不要求家數。家數或名單查不到不編造，寫編譯者簽核格式或標「查核者名單待補」。舊頁泛稱「交叉查核並核對原始來源」屬歷史格式，lint 列警告待補記，不擋 PR。
 - `reviewed.at` 是「最後一次開原文確認」的日期，不是寫作日期；沒開過原文就留空。不加 confidence 欄位（無校準的數字是假精確）。
 - 檔名用穩定 slug、全庫唯一；標題放 frontmatter。POJ 聲調符號全庫統一 Unicode NFC；注意中文檔名、空白、全形與大小寫在跨 OS 的不一致。
 - 台語文頁面 `lang: nan-TW`（BCP 47），Hanlo 是書寫策略，在 categories 或內文註明，走 Eng→Taigi Hanlo（POJ）規則；台灣文化等一般筆記預設台灣正體字 `lang: zh-TW`，台語文頁面才用漢羅；分析討論頁用台灣正體字，兩種模式分開，不混寫。

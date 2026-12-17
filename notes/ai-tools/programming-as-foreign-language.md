@@ -42,6 +42,7 @@ reviewed:
 status: active
 stale_after: 2027-01-17
 lang: zh-TW
+created: 2026-12-16
 ---
 
 # 程式當外文學：程世嘉選系論述與反例

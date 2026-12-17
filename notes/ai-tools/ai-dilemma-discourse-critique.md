@@ -46,6 +46,7 @@ reviewed:
 status: active
 stale_after: 2027-01-17
 lang: zh-TW
+created: 2026-12-16
 ---
 
 # 《The A.I. Dilemma》論述與證據分級
