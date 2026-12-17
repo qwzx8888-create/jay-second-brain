@@ -248,3 +248,4 @@ updated: 2026-12-17
 ## 相關條目
 
 - [[notes/taiwan-culture/heritage-preservation-taiwan|heritage-preservation-taiwan]]
+- [[notes/taiwan-culture/austronesian-view-curriculum|228 條福爾摩沙課綱／島嶼文題材清單：南島觀史的倡議與證據分層]]

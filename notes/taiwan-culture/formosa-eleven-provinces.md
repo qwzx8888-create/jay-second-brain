@@ -232,3 +232,7 @@ S6 把各郡省稱為「古王國」，並列舉大肚王國、卑南王朝、�
 - [[notes/taiwan-culture/lost-hundred-taiwan-history|失落的台灣歷史百大題材清單]]
 
 反向連結待補清單（簽核 publishable 前清零，須改目標檔、不擅自改其他篇）：台灣歷史總覽與失落的台灣歷史百大題材清單現均以裸標題「社邦時代／福爾摩沙十一郡省」連回本篇，title 不參與解析、屬斷鏈式反向，待改路徑式連結 notes/taiwan-culture/formosa-eleven-provinces。
+
+## 相關條目
+- [[notes/taiwan-culture/austronesian-view-curriculum|228 條福爾摩沙課綱／島嶼文題材清單：南島觀史的倡議與證據分層]]
+- [[notes/taiwan-culture/shitoushe-incident-1875|獅頭社事件（1875）：牡丹社事件後的大龜文社戰役]]

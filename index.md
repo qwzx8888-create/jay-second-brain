@@ -87,6 +87,16 @@
 | 62 | OpenAI 與 Johansson 聲音爭議：同意、相似與聲音權利 | `notes/ai-tools/johansson-voice-dispute.md` | 公開版（L1 待簽核，draft） |
 | 63 | 程式當外文學：程世嘉選系論述與反例 | `notes/ai-tools/programming-as-foreign-language.md` | 公開版（L1 待簽核，draft） |
 
+| 64 | 鐵道部地名對照表與 1920 年地名改正 | `notes/taiwan-culture/place-name-changes-1920.md` | 公開版（L1 待簽核，draft） |
+| 65 | 野百合時代與五二〇：1988 年農民運動到傳真社 | `notes/taiwan-culture/wild-lily-era-520.md` | 公開版（L1 待簽核，draft） |
+| 66 | 野百合首夜：1990 年 3 月 16 日中正紀念堂靜坐 | `notes/taiwan-culture/wild-lily-first-night-1990.md` | 公開版（L1 待簽核，draft） |
+| 67 | 228 條福爾摩沙課綱／島嶼文題材清單：南島觀史的倡議與證據分層 | `notes/taiwan-culture/austronesian-view-curriculum.md` | 公開版（L1 待簽核，draft） |
+| 68 | 高麗菜爆量與高山農業：產季重疊、榮民農場與超限利用 | `notes/taiwan-culture/cabbage-highland-agriculture.md` | 公開版（L1 待簽核，draft） |
+| 69 | 獅頭社事件（1875）：牡丹社事件後的大龜文社戰役 | `notes/taiwan-culture/shitoushe-incident-1875.md` | 公開版（L1 待簽核，draft） |
+| 70 | 許雪姬台灣史40年與口述歷史 | `notes/taiwan-culture/hsu-hsueh-chi-oral-history.md` | 公開版（L1 待簽核，draft） |
+| 71 | 台灣原住民族古文字主張 | `notes/taiwan-culture/indigenous-ancient-script-claim.md` | 公開版（L1 待簽核，draft） |
+| 72 | 新港文書與新港文 | `notes/taiwan-culture/sinkan-manuscripts.md` | 公開版（L1 待簽核，draft） |
+
 入口與規範檔：`README.md`（repo 說明）、`SCHEMA.md`（frontmatter 與寫入規範）、`purpose.md`（目的與品質原則）、`CHANGELOG.md`（版本紀錄）、`LICENSE`（CC BY-SA 4.0）。
 
 ## 新知識加入流程

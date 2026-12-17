@@ -290,3 +290,5 @@ updated: 2026-12-17
 ## 相關條目
 
 - [[notes/taiwan-culture/kheh-lang-not-hakka-name|kheh-lang-not-hakka-name]]
+- [[notes/taiwan-culture/austronesian-view-curriculum|228 條福爾摩沙課綱／島嶼文題材清單：南島觀史的倡議與證據分層]]
+- [[notes/taiwan-culture/cabbage-highland-agriculture|高麗菜爆量與高山農業：產季重疊、榮民農場與超限利用]]
