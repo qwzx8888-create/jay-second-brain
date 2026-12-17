@@ -277,7 +277,10 @@ def q_checks(rel, fm, body, status):
     else:
         for row in rows:
             cells = " | ".join(row)
-            if re.search(r"\bF2\b", cells):
+            # Q2W 降噪：只認等級欄本身為 F2（整格 F2 或 F2（註）），
+            # 降級註記「F2→F3」等含 F2 字樣不算 F2 列，避免誤報掩蓋真違規。
+            is_f2_row = any(re.match(r"^F2\s*([（(].*)?$", c.strip()) for c in row)
+            if is_f2_row:
                 refs = set(re.findall(r"\bS\d+\b|\[\d+\]", cells))
                 if len(refs) < 2:
                     out.append(("Q2W", "claim 表 F2 列來源引用 <2："

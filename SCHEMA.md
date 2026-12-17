@@ -188,7 +188,7 @@ python3 scripts/check_docs.py --pre-push --all   # 全庫稽核模式（預期 F
 | Q8 | 平台網域口徑：兩筆 `independent:true` 同發布者鍵 FAIL（一般網域同 host、平台同發布者如 github.com 同 owner 多 repo）；同平台不同發布者不 FAIL；doi.org／arxiv 等判不出發布者者 Q8W 警告，附錄註明發布者／作者機構並人工簽核。claim 表 F2 列另須引至少兩家發布者機構，單一機構（同機構多頁、同作者多 repo、同一聲明／聯盟稿轉載、複合列各子主張各單源）降 F3 或補第二機構來源（嚴門人工判定，腳本 Q2W 提醒） | 平台網域不算機構、依發布者判定；F2 須真屬不同機構，2026-12-17 麻糬複核裁決 |
 | Q6 | wikilink 路徑式解析不到實際檔案 FAIL（全模式硬擋，既有）；裸名解析不到 FAIL（scope 內）；目標條目缺反向連結 FAIL（scope 內，CI 列警告）。反向以解析後檔案判定（路徑式／裸 slug／title／alias 皆可）；連到 index/SCHEMA 等非條目頁免反向 | 雙向連結須解析到實際檔案位置 |
 
-advisory（警告不硬擋，碼尾 W）：Q2W claim 表 F2 列來源引用 <2——範本蔡阿信本身有 3 列 F2 只引單一檔案來源（如清信廣告著錄 S14），單一權威檔案是否足夠 F2 由人工簽核裁決，腳本只提醒不代判；Q5W frontmatter 出現 YEN，建議同步改角色名。
+advisory（警告不硬擋，碼尾 W）：Q2W claim 表 F2 列（等級欄本身為 F2）來源引用 <2，降級註記含 F2 字樣不算（2026-12-17 降噪，145 條誤報降至真違規 1 條）——範本蔡阿信本身有 3 列 F2 只引單一檔案來源（如清信廣告著錄 S14），單一權威檔案是否足夠 F2 由人工簽核裁決，腳本只提醒不代判；Q5W frontmatter 出現 YEN，建議同步改角色名。
 
 ## map_entries 時期／區域詞彙表 v1（2026-12-16 定）
 
@@ -270,3 +270,8 @@ advisory（警告不硬擋，碼尾 W）：Q2W claim 表 F2 列來源引用 <2�
 2. 舊頁補 frontmatter、sources 物件格式與 wikilinks 分批走 PR，每批上限 3 篇（品質閘門節奏），sources 補不齊標待查、不編造。
 3. 每批跑 CI Lint（見上），三查結果與已知缺口記 PR 說明。
 4. 圖譜／語意搜尋等衍生層待舊頁補完後再評估，不回寫真相層。
+
+
+## commit 信箱止血（2026-12-17 定案）
+
+git 歷史既有 commit 作者信箱暴露主帳號網域，使用者定案接受已公開、不重寫歷史；往後 commit 一律用 GitHub noreply 信箱（`users.noreply.github.com`），禁止主帳號信箱入 commit。connector（GitHub MCP）無 author 參數，作者信箱由 GitHub 帳號設定決定：帳號 Settings → Emails 開啟「Keep my email addresses private」與「Block command line pushes that expose my email」後，connector／網頁 commit 自動用 noreply。CI `scripts/check_commit_emails.py` 檢查新 commit 作者／提交者信箱網域（只印 commit 短碼，不印信箱本身）；帳號設定啟用前 CI 警告不擋，啟用後改硬擋。本地 git 操作者另設 `git config user.email` 為帳號 noreply 信箱。
