@@ -3,18 +3,32 @@ title: Taigi Production Specification v2.0.0 Stable
 type: guide
 aliases: []
 categories: [taigi, taigi-production]
-sources: []
+sources:
+  - title: ChhoeTaigi 台語辭典（ka-choa̍h 查證入口）
+    url: https://chhoe.taigi.info/s?s=su&f=e&lmjf=pu&lmj=ka-choa̍h
+    accessed: 2026-12-13
+    type: other
+  - title: ChhoeTaigi 台語辭典（ka-choa̍h 漢字查證入口）
+    url: https://chhoe.taigi.info/s?s=kianpun&f=c&v=ka-choa̍h
+    accessed: 2026-12-13
+    type: other
+  - title: 教育部《臺灣台語常用詞辭典》（ka-choa̍h 查證入口）
+    url: https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=tai_ku&tsha=ka-choa̍h
+    accessed: 2026-12-13
+    type: other
+reviewed:
+  by: Muse（阿文，2026-12-17 口徑統一補強；維護者人工簽核待補）
+  at: 2026-12-17
 status: active
 lang: en
 created: 2026-12-10
-updated: 2026-12-13
+updated: 2026-12-17
 ---
 
-> 來源說明：原創規範文件，無外部來源。
 # Taigi Production Specification v2.0.0 Stable
 
 **Status:** Stable
-**Scope:** English / Mandarin / other-language → Taiwanese Hokkien (Taigi) in Hanlo
+**Scope:** **English → Taiwanese Hokkien (Taigi) in Hanlo, only.** Mandarin or other-language material must first be rendered into English meaning outside this specification; no Mandarin → Taigi path is defined here (aligned 2026-12-17 across README, Runtime, and this Specification).
 **Mission and Purpose:** Produce a faithful, production-quality, natural Taigi Hanlo text.
 **Default output:** Taigi Hanlo only
 **Normative terms:** **MUST**, **MUST NOT**, **SHOULD**, **MAY**
@@ -51,7 +65,7 @@ For English → Taigi Hanlo, every high-information noun or substantive whose Ta
 ## §1. Semantic Production Architecture
 
 ### Rule 1.1 — Semantic Pivot
-English input MAY be interpreted directly. Non-English input MUST first be reduced internally to language-neutral or English-accessible meaning, especially when the source is Mandarin, so that source syntax is not copied into Taigi.
+English input is interpreted directly. Non-English material is out of scope for this specification: it MUST first be rendered into English meaning in a separate step, so that source syntax (especially Mandarin syntax) is not copied into Taigi.
 
 ### Rule 1.2 — Proposition and Intent Preservation
 Preserve who did what to whom, modality, polarity, tense/aspect, causality, comparison, presupposition, implicature, stance, politeness, irony, emphasis, and emotional force.
@@ -79,6 +93,8 @@ Search local project resources in this functional order:
 5. `TaihanSoanntengTuichiautian` — Large-scale POJ/Hanlo spelling-variant crosswalk
 6. Other available project dictionaries and specialist lexicons
 7. Reference corpus such as *Sió Ông-Chú* — style, collocation, syntax, and natural Hanlo usage
+
+**Limitation, stated plainly:** the local resources above (lexical workbook, dictionaries, corpus) are **not in this repository**. This specification is readable as method, but §2–§3 retrieval cannot be fully reproduced or audited from the repo alone; external readers fall back to public ChhoeTaigi and Ministry of Education dictionary verification.
 
 ### Rule 2.2 — Functional Source Roles
 Dictionaries provide lexical evidence; grammar resources validate construction; parallel examples validate usage; literary corpora guide rhythm and naturalness. A stylistic corpus MUST NOT overrule clear lexical meaning, and a dictionary gloss MUST NOT force an unnatural sentence.
@@ -160,7 +176,7 @@ If the result sounds like Mandarin spoken with Taigi readings, reconstruct the w
 Use `kā`, `hō͘`, topic-comment structure, serial verbs, reduplication, aspect markers, and sentence-final particles only where native usage calls for them. Never force them as decoration.
 
 ### Rule 5.3 — Negation and Modality
-Select `m̄`, `bô`, `bē`, `bē-tàng`, `m̄-thang`, `ài`, `beh`, `ē-sái`, `ē-tàng`, `tio̍h-ài`, or related forms according to semantic function, not by one-to-one substitution.
+Select `m̄`, `bô`, `bē`, `bē-tàng`, `m̄-thang`, `ài`, `beh`, `ē-sái`, `ē-tàng`, `tio̍h-ài` (orthography **undecided, FU**: POJ retained provisionally pending maintainer decision on POJ vs Hanji), or related forms according to semantic function, not by one-to-one substitution.
 
 ### Rule 5.4 — Cohesion and Discourse
 Connect clauses with natural Taigi discourse logic. Avoid importing Mandarin connective chains mechanically. Preserve contrast, concession, cause, consequence, sequence, and topic continuity.
@@ -269,3 +285,14 @@ When evidence remains incomplete, choose the least misleading defensible wording
 4. Local corpora remain the fast path; web retrieval is an escalation path.
 5. The reference corpus is for fluency and syntax, not automatic lexical authority.
 6. Diagnostic labels such as “辭典查無” are excluded from normal production output unless explicitly requested.
+
+
+## 出處與回訪 (Sources and revisit)
+
+- ChhoeTaigi: https://chhoe.taigi.info/s?s=su&f=e&lmjf=pu&lmj=ka-choa̍h
+- 教育部《臺灣台語常用詞辭典》: https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=tai_ku&tsha=ka-choa̍h
+
+## 附錄：查證紀錄與未裁決 (Appendix: verification record, lower fact grade than main text)
+
+- 2026-12-17 alignment pass: Scope narrowed from "English / Mandarin / other-language" to Eng → Taigi only, matching README and Runtime; Rule 1.1 rewritten accordingly; local-resources-not-in-repo limitation stated in §2.1; `tio̍h-ài` marked FU in §5.
+- Undecided (FU): `tio̍h-ài` POJ vs Hanji (maintainer decision pending; until then no document in this set may present either form as settled); publication of the lexical workbook or a public subset; maintainer human sign-off pending.

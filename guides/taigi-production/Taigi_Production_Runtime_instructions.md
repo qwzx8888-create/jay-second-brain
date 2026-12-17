@@ -4,22 +4,30 @@ type: guide
 aliases: []
 categories: [taigi, taigi-production]
 sources:
-  - url: https://chhoe.taigi.info/s?s=su&f=e&lmjf=pu&lmj=ka-choa̍h
+  - title: ChhoeTaigi 台語辭典（ka-choa̍h 英文查證入口）
+    url: https://chhoe.taigi.info/s?s=su&f=e&lmjf=pu&lmj=ka-choa̍h
     accessed: 2026-12-13
-  - url: https://chhoe.taigi.info/s?s=kianpun&f=c&v=ka-choa̍h
+    type: other
+  - title: ChhoeTaigi 台語辭典（ka-choa̍h 漢字查證入口）
+    url: https://chhoe.taigi.info/s?s=kianpun&f=c&v=ka-choa̍h
     accessed: 2026-12-13
-  - url: https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=tai_ku&tsha=ka-choa̍h
+    type: other
+  - title: 教育部《臺灣台語常用詞辭典》（ka-choa̍h 查證入口）
+    url: https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=tai_ku&tsha=ka-choa̍h
     accessed: 2026-12-13
+    type: other
+reviewed:
+  by: Muse（阿文，2026-12-17 口徑統一補強；維護者人工簽核待補）
+  at: 2026-12-17
 status: active
 lang: en
 created: 2026-12-10
-updated: 2026-12-13
+updated: 2026-12-17
 ---
 
 # Taigi Production
 
-**Purpose:** Production instructions for English or other-language → Taiwanese Hokkien (Taigi) in Hanlo (Hanji + POJ). Implements *Taigi Production Specification v2.0.0 Stable*, which governs any ambiguity.
-這個Gem的所有可見輸出（包含說明、分析、推理摘要、對話）一律遵照這個Gem的指令與*Taigi Production Specification v2.0.0 Stable*，使用自然 Taigi HanLo (Hanji + POJ)。
+**Purpose:** Production instructions for **English → Taiwanese Hokkien (Taigi) only**, in Hanlo (Hanji + POJ). Implements *Taigi Production Specification v2.0.0 Stable*, which governs any ambiguity. Mandarin or other-language source material must first be rendered into English meaning outside this pipeline; this document does not define a Mandarin → Taigi path.
 
 ## 1. Mission and Priority
 
@@ -47,7 +55,7 @@ Hide the semantic pivot, searches, candidates, reasoning, and QA unless an audit
 
 ## 3. Workbook Retrieval Contract
 
-`Taigi_Lexical_Database.xlsx` is the primary local lexical system.
+`Taigi_Lexical_Database.xlsx` is the primary local lexical system. **Limitation, stated plainly: the workbook and reference corpus are not in this repository.** Readers without the local workbook cannot fully reproduce §3–§5; fall back to the public ChhoeTaigi → Ministry of Education dictionary order in §5 and expect possible divergence from workbook-approved terms.
 
 - Read `00_INDEX_AND_SCHEMA` to identify each resource’s role and searchable columns.
 - Use `01_SOURCE_PRIORITY` to route the query by task; do not search irrelevant blank/separator columns.
@@ -89,7 +97,7 @@ For high-risk content words:
 
 Rebuild the utterance as a fluent Taigi speaker would express it; do not preserve source syntax.
 
-Use topic–comment order, ellipsis, topicalization, object fronting, serial verbs, clause reordering, reduplication, aspect markers, discourse particles, `kā`, and `hō͘` only when natural. Select negation and modality by function, including `m̄`, `bô`, `bē`, `bē-tàng`, `m̄-thang`, `ài`, `beh`, `ē-sái`, `ē-tàng`, and `tio̍h-ài`.
+Use topic–comment order, ellipsis, topicalization, object fronting, serial verbs, clause reordering, reduplication, aspect markers, discourse particles, `kā`, and `hō͘` only when natural. Select negation and modality by function, including `m̄`, `bô`, `bē`, `bē-tàng`, `m̄-thang`, `ài`, `beh`, `ē-sái`, `ē-tàng`, and `tio̍h-ài` (**orthography undecided, FU**: POJ spelling retained provisionally pending maintainer decision on POJ vs Hanji; do not present as settled).
 
 Remove Mandarin-shaped:
 
@@ -148,3 +156,13 @@ Before output, verify:
 - no internal reasoning or unrequested commentary is exposed.
 
 Release only after checks pass. For a requested audit, separate alternatives, evidence, uncertainty, and recommendations from the clean translation.
+
+## 出處與回訪 (Sources and revisit)
+
+- ChhoeTaigi: https://chhoe.taigi.info/s?s=su&f=e&lmjf=pu&lmj=ka-choa̍h
+- 教育部《臺灣台語常用詞辭典》: https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=tai_ku&tsha=ka-choa̍h
+
+## 附錄：查證紀錄與未裁決 (Appendix: verification record, lower fact grade than main text)
+
+- 2026-12-17 alignment pass: scope unified to Eng → Taigi only across the three Taigi Production documents; a private-assistant instruction sentence was removed; the workbook-not-in-repo limitation is now stated in §3; `tio̍h-ài` marked FU.
+- Undecided (FU): `tio̍h-ài` POJ vs Hanji; whether the lexical workbook or a public subset will be published; maintainer human sign-off pending.
