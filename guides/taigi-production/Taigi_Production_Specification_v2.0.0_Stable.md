@@ -8,28 +8,33 @@ sources:
     url: https://chhoe.taigi.info/s?s=su&f=e&lmjf=pu&lmj=ka-choa̍h
     accessed: 2026-12-13
     type: other
+    independent: true
   - title: ChhoeTaigi 台語辭典（ka-choa̍h 漢字查證入口）
     url: https://chhoe.taigi.info/s?s=kianpun&f=c&v=ka-choa̍h
     accessed: 2026-12-13
     type: other
+    independent: false
   - title: 教育部《臺灣台語常用詞辭典》（ka-choa̍h 查證入口）
     url: https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=tai_ku&tsha=ka-choa̍h
     accessed: 2026-12-13
     type: other
+    independent: true
 reviewed:
   by: Muse（阿文，2026-12-17 口徑統一補強；維護者人工簽核待補）
   at: 2026-12-17
-status: active
+status: draft
 lang: en
 quality:
-  level: L2
-  fact_level: F2
+  level: L1
+  fact_level: F3
   publishable: false
 created: 2026-12-10
 updated: 2026-12-17
 ---
 
 # Taigi Production Specification v2.0.0 Stable
+
+> ⚠️ 待簽核：本篇未經維護者人工簽核，`quality.level: L1`、`publishable: false`、`status: draft`；簽核前不作定版或公開宣稱，內容以查證日期與附錄等級為準。
 
 **Status:** Stable
 **Scope:** **English → Taiwanese Hokkien (Taigi) in Hanlo, only.** Mandarin or other-language material must first be rendered into English meaning outside this specification; no Mandarin → Taigi path is defined here (aligned 2026-12-17 across README, Runtime, and this Specification).
@@ -298,5 +303,21 @@ When evidence remains incomplete, choose the least misleading defensible wording
 
 ## 附錄：查證紀錄與未裁決 (Appendix: verification record, lower fact grade than main text)
 
+### claim 對帳（主文關鍵主張）
+
+| claim | 來源編號 | 事實等級 |
+|---|---|---|
+| 只做 Eng → Taigi、不直接做 Mandarin → Taigi（本專案規範，非外部事實） | 三件套內部規範（無外部來源） | F3（規範主張，待人工簽核） |
+| 蟑螂台語為虼蚻 ka-choa̍h | S1、S3（S2 與 S1 同機構，independent: false） | F2 |
+| 詞彙查證順序：本地詞彙庫 → ChhoeTaigi → 教育部辭典 | S1、S3 為公開查證入口；本地詞彙庫不在 repo | F3（不可完整重現） |
+| tio̍h-ài 用 POJ 或漢字 | 無定案來源 | FU（未定案） |
+| Hanlo 漢字為主、POJ 輔助、不用台羅（書寫規範） | 三件套內部規範 | F3（規範主張） |
+
 - 2026-12-17 alignment pass: Scope narrowed from "English / Mandarin / other-language" to Eng → Taigi only, matching README and Runtime; Rule 1.1 rewritten accordingly; local-resources-not-in-repo limitation stated in §2.1; `tio̍h-ài` marked FU in §5.
 - Undecided (FU): `tio̍h-ài` POJ vs Hanji (maintainer decision pending; until then no document in this set may present either form as settled); publication of the lexical workbook or a public subset; maintainer human sign-off pending.
+
+## 相關
+
+- [[guides/taigi-production/Taigi_Production_Runtime_instructions]]
+
+- [[guides/taigi-production/README]]
