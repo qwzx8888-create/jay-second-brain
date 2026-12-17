@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.8.4 — 2026-12-17
+
+- 台灣文化 43 篇擴寫全數簽 L1 入庫收尾：index 狀態同步（舊待補／待重寫口徑取代，台灣文化共 52 篇、L2 達標 1 篇蔡阿信、餘 51 篇 L1 待人工簽核 draft publishable false；敏感三篇維持 L1／FU 異說並列未升 L2）。
+- 4 條 sources private_queue_id 填寫（cunk、ishioka、lin-panlong、untold），維持 withheld-private／unverified／independent false（麻糬 PR #71 內容，因與 PR #70 格式衝突由本批承接）。
+
 ## v2.8.3 — 2026-12-17
 
 - 麻糬嚴門複核阿文自寫 20 篇（16/20 FAIL、44 項）修復，每批 3 篇 PR：F2 單機構 claim 列 36 列降 F3（真雙機構 13 列保留）；independent 同網域 4 篇依平台口徑裁決——github.com／doi.org 為平台網域不算機構、依發布者判定（FCC、MCP 彙總、LaMDA 三篇不同發布者維持 independent 並加註記），五家指南 Google 同發布者一筆改 independent: false；fact_level 依 claim 表最弱主張修正（handbook、第二大腦、LaMDA、AI Dilemma 原誤 4 篇，Desktop Commander 隨降級連動，共 5 篇改 F3）。正文與矛盾表同主張 F2 標記同步降級。20 篇維持 L1 draft、publishable false，待人工簽核。

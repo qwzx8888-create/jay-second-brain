@@ -46,7 +46,7 @@ sources:
   - title: "S8 周婉窈推薦蔡榮芳兩書貼文（2023-02-03，Facebook 貼文；本篇線索來源，不計獨立）"
     url: null
     url_status: withheld-private # 個人臉書連結不入公開版，線索存私人前期紀錄
-    private_queue_id: null # 待麻糬填私人佇列編號，不編造
+    private_queue_id: "fb-5636208409811378"
     public_scope: unverified
     accessed: 2026-12-15
     type: article
