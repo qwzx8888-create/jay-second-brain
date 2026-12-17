@@ -34,7 +34,7 @@ stale_after: 2027-01-17
 lang: zh-TW
 quality:
   level: L1
-  fact_level: F2
+  fact_level: F3
   publishable: false
 created: 2026-12-08
 updated: 2026-12-17
@@ -51,13 +51,13 @@ reviewed:
 
 ## 結論先講
 
-Desktop Commander 是開源（MIT）MCP server，能讓支援 MCP 的 AI 客戶端讀取、搜尋、修改本機檔案，並以使用者帳號權限執行終端指令[F2：官方 repo＋官方 Help]。它不是螢幕遙控，也不是微軟遠端桌面（RDP）：傳的是結構化工具呼叫（讀檔、寫檔、搜尋、跑程序），不是畫面。
+Desktop Commander 是開源（MIT）MCP server，能讓支援 MCP 的 AI 客戶端讀取、搜尋、修改本機檔案，並以使用者帳號權限執行終端指令[F3：單一機構官方 repo＋官方 Help，嚴門降級]。它不是螢幕遙控，也不是微軟遠端桌面（RDP）：傳的是結構化工具呼叫（讀檔、寫檔、搜尋、跑程序），不是畫面。
 
 三個常見誤解的更正：
 
 1. **「RDC」不是官方縮寫，不要用。** 官方產品只有兩個：本地版 Desktop Commander 與遠端版 Remote Desktop Commander。「RDC」在微軟語境指 Remote Desktop Connection，與此產品無關，社群貼文的口頭簡稱不可當產品名傳播。
 2. **「Gemini」必須分開講。** 終端機 agent（Gemini CLI／其後繼 Antigravity CLI）本身就內建讀檔、寫檔與 shell 工具，Desktop Commander 對它只是擴充（長駐程序、diff 編輯、ripgrep 搜尋、Office 文件支援）；真正「從無到有」的是 AI 網頁版——它本身碰不到本機，須靠 Remote Desktop Commander 中繼＋本機裝置代理。
-3. **免費額度分工前提已過期。** Google 於 2026-05-19 公告、2026-06-18 起 Gemini CLI 停止服務免費個人與 Google AI Pro／Ultra 用戶，由 Antigravity CLI 接替（企業授權與付費 API key 不受影響）[F2：Google Developers Blog 公告＋官方額度頁橫幅，2026-12-08 親驗；2026-12-17 搜尋再確認]。「用 Gemini CLI 免費額度做雜務省其他額度」的舊分工不可再照抄；各產品額度單位不同（日／週／共用池），不能直接相加比較，數字以官方現況為準、本頁不抄錄。
+3. **免費額度分工前提已過期。** Google 於 2026-05-19 公告、2026-06-18 起 Gemini CLI 停止服務免費個人與 Google AI Pro／Ultra 用戶，由 Antigravity CLI 接替（企業授權與付費 API key 不受影響）[F3：單一機構 Google 公告＋官方額度頁，嚴門降級，2026-12-08 親驗；2026-12-17 搜尋再確認]。「用 Gemini CLI 免費額度做雜務省其他額度」的舊分工不可再照抄；各產品額度單位不同（日／週／共用池），不能直接相加比較，數字以官方現況為準、本頁不抄錄。
 
 ## 兩個產品對照（原創轉換表）
 
@@ -69,11 +69,11 @@ Desktop Commander 是開源（MIT）MCP server，能讓支援 MCP 的 AI 客戶�
 | 典型客戶端 | 本機 CLI／桌面 AI App | AI 網頁版自訂連接器 |
 | 資料流向 | 不出本機（模型呼叫除外） | 經託管中繼轉發到本機 |
 
-MCP（Model Context Protocol）是開放協定：server 暴露 tools／resources／prompts，host 內的 client 與之對話，傳輸分 stdio（本機）與 Streamable HTTP（遠端）[F2]。理解這張表的關鍵是資料流向：本地版的工具執行不出本機，遠端版多一跳託管中繼，信任邊界不同。
+MCP（Model Context Protocol）是開放協定：server 暴露 tools／resources／prompts，host 內的 client 與之對話，傳輸分 stdio（本機）與 Streamable HTTP（遠端）[F3：本頁未引第二機構，嚴門降級]。理解這張表的關鍵是資料流向：本地版的工具執行不出本機，遠端版多一跳託管中繼，信任邊界不同。
 
 ## 能力與限制
 
-能做：讀／寫／搜尋檔案、diff 編輯、長駐終端指令與程序管理、部分 Office／PDF 文件處理[F2：官方 README 功能表]。限制：工具清單有上限、不是任意 GUI 操作；執行權限等同啟動它的使用者帳號——它能碰的，就是你帳號能碰的。Windows 原生與 WSL 的路徑、權限與 shell 差異會影響設定，雇主管理的電腦可能有 AppLocker／Intune 等政策阻擋，應先問 IT，不要自行繞過（通用原則）。
+能做：讀／寫／搜尋檔案、diff 編輯、長駐終端指令與程序管理、部分 Office／PDF 文件處理[F3：單一機構官方 README 功能表，嚴門降級]。限制：工具清單有上限、不是任意 GUI 操作；執行權限等同啟動它的使用者帳號——它能碰的，就是你帳號能碰的。Windows 原生與 WSL 的路徑、權限與 shell 差異會影響設定，雇主管理的電腦可能有 AppLocker／Intune 等政策阻擋，應先問 IT，不要自行繞過（通用原則）。
 
 ## 安全：護欄不是沙箱（最重要）
 
@@ -100,9 +100,9 @@ MCP（Model Context Protocol）是開放協定：server 暴露 tools／resources
 
 | claim | 來源編號 | 事實等級 |
 |---|---|---|
-| Desktop Commander 為 MIT 開源 MCP server、可讀寫檔案與執行終端指令 | S1（S2、S3 同機構，independent: false） | F2 |
-| 本地版 stdio／遠端版 Streamable HTTP 傳輸與資料流向差異 | S1、S2 | F2 |
-| Gemini CLI 免費個人服務 2026-06-18 停止、由 Antigravity CLI 接替 | S4 及公告查證紀錄 | F2 |
+| Desktop Commander 為 MIT 開源 MCP server、可讀寫檔案與執行終端指令 | S1（S2、S3 同機構，independent: false） | F3（單一機構，嚴門降級） |
+| 本地版 stdio／遠端版 Streamable HTTP 傳輸與資料流向差異 | S1、S2 | F3（單一機構，嚴門降級） |
+| Gemini CLI 免費個人服務 2026-06-18 停止、由 Antigravity CLI 接替 | S4 及公告查證紀錄 | F3（單一機構，嚴門降級） |
 | allowedDirectories／blockedCommands 是護欄不是沙箱 | S3 官方安全文件 | F1（官方原文） |
 | 本地安裝預設 allowedDirectories 為空陣列 | S5 第三方評測＋官方文件對照 | F2 |
 
