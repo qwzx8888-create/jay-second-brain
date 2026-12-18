@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.9.1 — 2026-12-18
+
+- 更新 `guides/ai-github-handbook.md`：併入 2026-12-16～17 實作經驗——第四步 CI 硬擋／警告兩級與私人 pattern 不入公開腳本；第五步 CI 先於 ruleset 的順序、無 bypass 與 approvals 0 的前提；第六步設定開啟不等於攔截證據、git 歷史與 metadata 也是公開面、recovery codes 存放原則；第七步逐版打 tag；新增第九步稽核留痕與 SYNC 全掃、第十步工具邊界與 429 退避；QUEST 對照表與 claim 對照同步（自家實作標 F3 個案）。手冊維持 L1 draft、publishable false，待維護者人工簽核。
+
 ## v2.9.0 — 2026-12-18
 
 - 新增知識頁 `notes/ai-tools/github-collaboration-practice-record.md`「兩個公開 repo 的 GitHub 安全與協作設定：一次實作紀錄」：2026-12-16～17 CI、Rulesets、安全設定、2FA、tag／Release、全庫審核、稽核留痕與 SYNC 全掃的實作經驗，逐條標證據等級（已實測／已查證／未證實），未證實與待辦入附錄。經 publish_gate 兩關（第一關自驗 scrub、第二關 Claude／ChatGPT 獨立審查＋Gemini 審查意見）修 P0 後，維護者 2026-12-18 簽核入庫；L1 draft、fact_level F3（自有實作紀錄單源）、publishable false。index 新增第 73 項。
