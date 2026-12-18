@@ -1,7 +1,7 @@
 # jay-second-brain 第二大腦總目錄
 
-> 版本：v2.8.9（2026-12-17 SYNC 機械檢查上線：scripts/check_sync_prs.py 全掃兩 repo open PR，逐領須有阿文 review/comment 留痕或 sync: 處理狀態 label，未處理 FAIL，每日排程 workflow 範本待貼入啟用（App 無 workflows 權限實測 403）；72 頁全 draft publishable false，L2 達標 1 篇蔡阿信，餘 71 篇 L1 待人工簽核）｜本頁是入口，先讀這頁、`SCHEMA.md` 與 `purpose.md`，再點進各檔案。
-> 本 repo 為公開可讀的 draft 知識庫：72 頁全數 draft、publishable false，尚未人工簽核定稿；狀態欄「公開 draft」指可讀與誠實標級，不等於已驗證定稿。內容授權 CC BY-SA 4.0（見 `LICENSE`）。
+> 版本：v2.9.0（2026-12-18 新增 GitHub 安全與協作設定實作紀錄，publish_gate 兩關＋維護者簽核入庫 L1 draft；73 頁全 draft publishable false，L2 達標 1 篇蔡阿信，餘 72 篇 L1 待人工簽核）｜本頁是入口，先讀這頁、`SCHEMA.md` 與 `purpose.md`，再點進各檔案。
+> 本 repo 為公開可讀的 draft 知識庫：73 頁全數 draft、publishable false，尚未人工簽核定稿；狀態欄「公開 draft」指可讀與誠實標級，不等於已驗證定稿。內容授權 CC BY-SA 4.0（見 `LICENSE`）。
 
 > **2026-12-17 品質檢討說明（收尾更新）**：台灣文化 43 篇擴寫全數簽 L1 入庫 merge（敏感三篇維持 L1／FU、draft、publishable false，異說並列，未升 L2）；連同批次 5 新增 9 篇，台灣文化共 52 篇，L2 達標 1 篇（蔡阿信範本，L2×FU、publishable false 待人工簽核），其餘 51 篇 L1 待人工簽核、draft、publishable false。舊「待補／待重寫」口徑已由擴寫入庫取代，狀態欄統一標 L1 待簽核。歷史維持誠實標級、異說並列入附錄，不為升 L2 硬找官方證據背書；AI 科技由阿文先推 L2。
 
@@ -96,6 +96,7 @@
 | 70 | 許雪姬台灣史40年與口述歷史 | `notes/taiwan-culture/hsu-hsueh-chi-oral-history.md` | 公開 draft（L1 待簽核，draft） |
 | 71 | 台灣原住民族古文字主張 | `notes/taiwan-culture/indigenous-ancient-script-claim.md` | 公開 draft（L1 待簽核，draft） |
 | 72 | 新港文書與新港文 | `notes/taiwan-culture/sinkan-manuscripts.md` | 公開 draft（L1 待簽核，draft） |
+| 73 | 兩個公開 repo 的 GitHub 安全與協作設定：一次實作紀錄 | `notes/ai-tools/github-collaboration-practice-record.md` | 公開 draft（L1 待簽核，draft） |
 
 入口與規範檔：`README.md`（repo 說明）、`SCHEMA.md`（frontmatter 與寫入規範）、`purpose.md`（目的與品質原則）、`CHANGELOG.md`（版本紀錄）、`LICENSE`（CC BY-SA 4.0）。
 
