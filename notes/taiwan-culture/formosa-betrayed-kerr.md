@@ -32,7 +32,7 @@ sources:
     url: https://zh.wikipedia.org/wiki/%E4%BA%8C%E4%BA%8C%E5%85%AB%E4%BA%8B%E4%BB%B6%E6%AD%BB%E5%82%B7%E4%BA%BA%E6%95%B8
     accessed: 2026-12-18
     type: article
-    independent: true
+    independent: false
   - title: "S6 版權書私人參考（英文原文與提取不入公開版，線索存私人區，不計獨立）"
     url: null
     url_status: withheld-private
@@ -48,7 +48,7 @@ reviewed:
 status: draft
 lang: zh-TW
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # 《被出賣的台灣》查核筆記——Kerr 親歷、主張與 FRUS 互證分層
