@@ -109,6 +109,7 @@
 | 83 | 十三本台灣歷史漫畫書單索引與史實分層 | `notes/taiwan-culture/taiwan-history-comics-index.md` | 公開 draft（L1 待簽核，draft） |
 | 84 | 臺灣首學爭議——1636 新港社學校、蕭壠神學院與新港文書 | `notes/taiwan-culture/taiwan-first-school-sinkan.md` | 公開 draft（L1 待簽核，draft） |
 | 85 | 《被出賣的台灣》查核筆記——Kerr 親歷、主張與 FRUS 互證分層 | `notes/taiwan-culture/formosa-betrayed-kerr.md` | 公開 draft（L1 待簽核，draft） |
+| 86 | Muse 自動化派工指南：免費 worker 與 AI CLI 團隊實作紀錄 | `guides/muse-automation-dispatch-guide.md` | 公開 draft（L1 待簽核，draft） |
 
 入口與規範檔：`README.md`（repo 說明）、`SCHEMA.md`（frontmatter 與寫入規範）、`purpose.md`（目的與品質原則）、`CHANGELOG.md`（版本紀錄）、`LICENSE`（CC BY-SA 4.0）。
 

@@ -302,3 +302,5 @@ Level 7 不是再問一題，而是用真實任務跑完整流程：把 Level 0 
 - [[notes/ai-tools/johansson-voice-dispute]]
 - [[notes/ai-tools/lamda-consciousness-turing-test]]
 - [[notes/ai-tools/socratic-ai-tutor-gpt4o-demo]]
+
+- [[guides/muse-automation-dispatch-guide|Muse 自動化派工指南：免費 worker 與 AI CLI 團隊實作紀錄]]
