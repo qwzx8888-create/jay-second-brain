@@ -197,3 +197,5 @@ AI 的 GitHub 連接器能力不等於 GitHub 本身：個案實測連接器不�
 
 - [[notes/ai-tools/gradient-descent-to-mingpt]]
 - [[guides/ai-team-free-record]]
+
+- [[guides/muse-automation-dispatch-guide|Muse 自動化派工指南：免費 worker 與 AI CLI 團隊實作紀錄]]
