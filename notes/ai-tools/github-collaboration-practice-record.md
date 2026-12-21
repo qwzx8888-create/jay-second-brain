@@ -133,3 +133,5 @@ CI 設計分兩級，是這次最重要的取捨：
 - 本文件為經驗整理，未經 publish_gate 兩關與人工簽核前不入公開 repo。
 
 相關頁：[[AI 與人協作 GitHub 指導手冊]]
+
+- [[guides/muse-automation-dispatch-guide|Muse 自動化派工指南：免費 worker 與 AI CLI 團隊實作紀錄]]
