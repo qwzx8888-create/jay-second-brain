@@ -33,6 +33,17 @@ sources:
     accessed: 2026-12-22
     type: article
     independent: false
+  - title: "S6 NVIDIA NIM〈Perplexity Decider v1.3 model card〉（基座 Qwen3.8-27B、hosted decisions API）"
+    url: "https://build.nvidia.com/perplexity-ai/pplx-decider-v1-3/modelcard"
+    accessed: 2026-12-22
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S7 Google〈Gemini Decision 2: A frontier decision model〉（Decisions API、免費層）"
+    url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    accessed: 2026-12-22
+    type: article
+    independent: true
     public_scope: public
 reviewed:
   by: 編譯者自驗（2026-12-21 實測紀錄彙整、2026-12-22 gh 路線更新）；麻糬 2026-12-22 第二實例實測補入（待交叉查核與人工簽核）
@@ -160,6 +171,14 @@ Codex 額度口徑（已查證 S1、S2）：2026-12 起 Plus／Pro／Business �
 - **模型選擇規則（維護者定案）**：所有 AI CLI 與免費 API worker 模型一律選免費、無中資——中國公司或中資背景模型（如 Qwen、GLM、Kimi、MiniMax、DeepSeek 等）不用，即使出現在免費清單內。派工前確認 model 免費且非中資，不確定就換。此規則已寫入任務包驗證器的黑名單機械擋下，不靠記憶。
 - 只餵公開材料、worker 不取代五家定稿與公開前三家審查，規則與前文相同，不重寫。
 
+### 免費模型盤點與決策模型路由（麻糬貢獻，2026-12-22 實測）
+
+- **先盤點、再派工**：三通道模型清單以 API 即時回傳為準，不以網頁目錄為準。實測 OpenRouter 451 個模型中真免費 15 個（另 3 個音樂模型 token 價 0 但逐首收費，非免費，勿誤判）；NVIDIA 此 key 可呼叫 33 個（網頁目錄大量模型為下載自架或此 key 叫不到）；Google 清單含 Gemini 3.5 Flash Lite、Gemini Helium、Gemini Decision 2，皆實測可呼叫。
+- **中資篩除要看血統，不只看公司**：免費清單內 GLM、Qwen、Kimi、MiniMax、StepFun 直接排除；公司非中資但基座為中國模型者同樣排除——如 OpenRouter 上以 DeepSeek 基座後訓練的模型、以及 Perplexity Decider v1.3（基座 Qwen3.8-27B，S6）。隨機路由的 free router 會落到中資模型，違反規則，不得作預設。
+- **候選池不重複**：同一模型在兩通道都有時只留一席，額度分開算但選擇不重複。實作候選 8 席：OpenRouter Nemotron 3 Ultra（長文粗工主力）、Nemotron 3.5 Super VL（圖／文件判讀）、Gemma 4 31B（中文整理第二意見）、Nemotron 3.5 Lightning（快分類）；NVIDIA Inkling 2 Small／Mini（多模態通用）；Google Gemini 3.5 Flash Lite（快而穩）、Gemini Helium。全免費、無中資。
+- **決策模型選工**：任務描述（不送材料本體）丟給決策模型的 choice 題，選項即候選池與各自適合範圍，回傳選擇與機率分布，再派選中的 worker 執行。主路由用 Gemini Decision 2（Decisions API，免費層，S7）；Decider 因 Qwen 基座只作交叉對照，兩邊不一致以 Decision 2 為準。實測三題：掃描照片轉錄表選 Super VL（0.74）、200 頁文件矛盾預檢兩邊一致選 Ultra（0.86／0.997）、500 則標題分類選 Lightning（0.89）。
+- **交叉對照與淘汰規則**：對照逐次記錄（任務、兩邊選擇、信心、機率分布差距）；累計 20 次真實派工對照，若選擇一致率 ≥90% 且平均機率分布差距 <15%，對照用決策模型即淘汰、只留主路由，避免長期維護一個中資血統元件。未達標保留再評估。
+
 ### 腳本預檢、任務包與派工 skill（第二實例補齊）
 
 - **統一預檢入口**：在既有 lint／盤點／架構檢查之上補齊缺口——sources 逐筆 independent 必填、彙編型來源標 independent:true 擋下、逐筆 public_scope 必填、非公開來源帶 url 擋下（Q9）、withheld 來源須 pq- 編號、隱私 grep、wikilink 解析、架構缺段。實測：合格範例 FAIL 0、不合格範例抓 11 項。形式檢查不驗深度與真偽，推公開仍走完整推前門與公開前驗證。
@@ -178,6 +197,8 @@ Codex 額度口徑（已查證 S1、S2）：2026-12 起 Plus／Pro／Business �
 - S3：Pi 官方 providers 文件，key 存放方式以此為準。https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/providers.md
 - S4：本 repo PR #102，gh 路線與 Copilot 備援路線的實測證據（自有紀錄，independent false）。
 - S5：本 repo PR #98，worker／CLI scope 劃界裁示留痕（自有紀錄，independent false）。
+- S6：NVIDIA NIM Perplexity Decider v1.3 model card，基座與 hosted API 契約以此為準。https://build.nvidia.com/perplexity-ai/pplx-decider-v1-3/modelcard
+- S7：Google Gemini Decision 2 公告，Decisions API 與免費層以此為準。https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
 - 其餘數字為 2026-12-21 編譯者實測紀錄（合成萃取題：埋入 1911-05-03 與 1911-05-04 日期矛盾，測 worker 能否正確輸出 JSON 並抓出矛盾），屬單一來源實測，F3 等級；工具版本 agy 1.6.1、Kiro CLI 3.13.0、Copilot CLI 1.0.129、Muse 0.164.0-alpha.9、OpenCode 2.6.6。
 
 ## 附錄：AI 查證紀錄與矛盾
@@ -193,6 +214,7 @@ Codex 額度口徑（已查證 S1、S2）：2026-12 起 Plus／Pro／Business �
 ### claim 對帳表
 
 入表主張全對帳（15/15）：
+入表主張全對帳（11/11）：
 
 | claim 主張 | sources 來源 | F等級 | 裁決 |
 |---|---|---|---|
@@ -211,6 +233,7 @@ Codex 額度口徑（已查證 S1、S2）：2026-12 起 Plus／Pro／Business �
 | 麻糬實例雲端五家登入、Grok Cloudflare 浮動與重載三擺、NotebookLM 68 本 | 編譯者實測 2026-12-22 | F3 | F3 實測紀錄，未裁決升級 |
 | 麻糬實例 gh／Copilot／Kiro／Codex 登入卡點與解法、agy 電話驗證暫停 | 編譯者實測 2026-12-22 | F3 | F3 實測紀錄，未裁決升級 |
 | 麻糬實例免費 API worker 三通道、免費無中資規則、預檢／任務包／派工 skill | 編譯者實測 2026-12-22 | F3 | F3 實測紀錄，未裁決升級 |
+| 麻糬貢獻免費模型盤點（API 清單為準、逐首收費非免費）、中資血統篩除、決策模型路由與交叉對照淘汰規則 | S6、S7、編譯者實測 2026-12-22 | F3 | F3 實測紀錄，未裁決升級 |
 
 ## 相關
 
