@@ -176,8 +176,8 @@ Codex 額度口徑（已查證 S1、S2）：2026-12 起 Plus／Pro／Business �
 - **先盤點、再派工**：三通道模型清單以 API 即時回傳為準，不以網頁目錄為準。實測 OpenRouter 451 個模型中真免費 15 個（另 3 個音樂模型 token 價 0 但逐首收費，非免費，勿誤判）；NVIDIA 此 key 可呼叫 33 個（網頁目錄大量模型為下載自架或此 key 叫不到）；Google 清單含 Gemini 3.5 Flash Lite、Gemini Helium、Gemini Decision 2，皆實測可呼叫。
 - **中資篩除要看血統，不只看公司**：免費清單內 GLM、Qwen、Kimi、MiniMax、StepFun 直接排除；公司非中資但基座為中國模型者同樣排除——如 OpenRouter 上以 DeepSeek 基座後訓練的模型、以及 Perplexity Decider v1.3（基座 Qwen3.8-27B，S6）。隨機路由的 free router 會落到中資模型，違反規則，不得作預設。
 - **候選池不重複**：同一模型在兩通道都有時只留一席，額度分開算但選擇不重複。實作候選 8 席：OpenRouter Nemotron 3 Ultra（長文粗工主力）、Nemotron 3.5 Super VL（圖／文件判讀）、Gemma 4 31B（中文整理第二意見）、Nemotron 3.5 Lightning（快分類）；NVIDIA Inkling 2 Small／Mini（多模態通用）；Google Gemini 3.5 Flash Lite（快而穩）、Gemini Helium。全免費、無中資。
-- **決策模型選工**：任務描述（不送材料本體）丟給決策模型的 choice 題，選項即候選池與各自適合範圍，回傳選擇與機率分布，再派選中的 worker 執行。主路由用 Gemini Decision 2（Decisions API，免費層，S7）；Decider 因 Qwen 基座只作交叉對照，兩邊不一致以 Decision 2 為準。實測三題：掃描照片轉錄表選 Super VL（0.74）、200 頁文件矛盾預檢兩邊一致選 Ultra（0.86／0.997）、500 則標題分類選 Lightning（0.89）。
-- **交叉對照與淘汰規則**：對照逐次記錄（任務、兩邊選擇、信心、機率分布差距）；累計 20 次真實派工對照，若選擇一致率 ≥90% 且平均機率分布差距 <15%，對照用決策模型即淘汰、只留主路由，避免長期維護一個中資血統元件。未達標保留再評估。
+- **決策模型選工**：任務描述（不送材料本體）丟給決策模型的 choice 題，選項即候選池與各自適合範圍，回傳選擇與機率分布，再派選中的 worker 執行。主路由用 Gemini Decision 2（Decisions API，免費層，S7）。實測：掃描照片轉錄表選 Super VL（0.74）、200 頁文件矛盾預檢選 Ultra（0.86）、500 則標題分類選 Lightning（0.89）。
+- **Decider 不用（維護者裁示）**：曾評估以 Decider 做交叉對照，但其 Qwen 基座屬中資血統，維護者 2026-12-22 裁示不核准對照期例外，停用 Decider、只用 Decision 2；路由工具已機械擋下 Decider 呼叫。
 
 ### 腳本預檢、任務包與派工 skill（第二實例補齊）
 
@@ -233,7 +233,7 @@ Codex 額度口徑（已查證 S1、S2）：2026-12 起 Plus／Pro／Business �
 | 麻糬實例雲端五家登入、Grok Cloudflare 浮動與重載三擺、NotebookLM 68 本 | 編譯者實測 2026-12-22 | F3 | F3 實測紀錄，未裁決升級 |
 | 麻糬實例 gh／Copilot／Kiro／Codex 登入卡點與解法、agy 電話驗證暫停 | 編譯者實測 2026-12-22 | F3 | F3 實測紀錄，未裁決升級 |
 | 麻糬實例免費 API worker 三通道、免費無中資規則、預檢／任務包／派工 skill | 編譯者實測 2026-12-22 | F3 | F3 實測紀錄，未裁決升級 |
-| 麻糬貢獻免費模型盤點（API 清單為準、逐首收費非免費）、中資血統篩除、決策模型路由與交叉對照淘汰規則 | S6、S7、編譯者實測 2026-12-22 | F3 | F3 實測紀錄，未裁決升級 |
+| 麻糬貢獻免費模型盤點（API 清單為準、逐首收費非免費）、中資血統篩除、決策模型路由（Decider 因 Qwen 基座停用） | S6、S7、編譯者實測 2026-12-22 | F3 | F3 實測紀錄，未裁決升級 |
 
 ## 相關
 
