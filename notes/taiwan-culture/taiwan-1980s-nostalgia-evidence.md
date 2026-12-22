@@ -13,12 +13,11 @@ sources:
     accessed: 2026-12-18
     type: archive
     independent: true
-  - title: "S2 起點貼文與留言（個人貼文，公開範圍未核實，連結不入公開版；線索存私人區，不計獨立）"
-    url: null
-    url_status: withheld-private
-    private_queue_id: "pq-103"
-    public_scope: unverified
-    accessed: 2026-12-18
+    public_scope: public
+  - title: "S2 起點貼文與留言（個人公開貼文，2024-08-03，作者遮名，公開範圍 2026-12-22 核實，不計獨立）"
+    url: https://www.facebook.com/lin.yu.ren.900028/posts/pfbid0a9E3BbCBHMt4obg47LyGJhiNDNGpdR1xBtRHRLrchyYV1UWfzN1fr9nCyszzgPXXl
+    public_scope: public
+    accessed: 2026-12-22
     type: other
     independent: false
 reviewed:
@@ -75,7 +74,7 @@ updated: 2026-12-22
 
 ## 附錄：留言精華（遮罩處置）
 
-- 公開範圍：公開與否未核實，比照非公開處置。
+- 公開範圍：公開貼文，2026-12-22 核實（粉專公開貼文／個人公開貼文，公開連結見 sources）。
 - 事實核實：部分核實，核實者已入主文事實節，其餘屬主張層。
 
 留言摘要不入公開附錄，完整留言精華與遮罩處理存私人區；公開版不附留言者姓名與個人檔案連結。經複核的薪資量級與勞基法年份已入主文，親歷數字未逐項核實，列未裁決清單；懷舊詮釋屬留言詮釋，學界系統研究待補。
@@ -99,7 +98,7 @@ updated: 2026-12-22
 ## 出處與回訪
 
 1. S1 廣播電視法歷史法規：https://ncclaw.ncc.gov.tw/FLAW/FLAWHIS0201.aspx?id=FL016419&ldate=19820607
-2. S2 起點材料：個人貼文（2024-08-03，作者遮名），公開範圍待核，連結不入公開版，回訪入口存私人區（pq-103）。親歷型長文，未見系列編號，後續回訪盤點同類社會記憶書寫，不以本則處理完畢視為來源完成。
+2. S2 起點材料：個人公開貼文（2024-08-03，作者遮名，2026-12-22 核實公開範圍，連結見 frontmatter sources）。親歷型長文，未見系列編號，後續回訪盤點同類社會記憶書寫，不以本則處理完畢視為來源完成。
 
 ## 附錄：未裁決清單（FU）
 

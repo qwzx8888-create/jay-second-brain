@@ -13,22 +13,23 @@ sources:
     accessed: 2026-12-18
     type: article
     independent: true
+    public_scope: public
   - title: "S2 Stoneking & Delfin 2010, Current Biology 20(4):R188-93（PubMed 20178766）"
     url: https://pubmed.ncbi.nlm.nih.gov/20178766/
     accessed: 2026-12-18
     type: article
     independent: true
+    public_scope: public
   - title: "S3 HUGO Pan-Asian SNP Consortium 2009, Science 326:1541-1545"
     url: https://www.science.org/doi/10.1126/science.1177074
     accessed: 2026-12-18
     type: article
     independent: true
-  - title: "S4 起點貼文與留言（公開範圍未核實，連結不入公開版；線索存私人區，不計獨立）"
-    url: null
-    url_status: withheld-private
-    private_queue_id: "pq-101"
-    public_scope: unverified
-    accessed: 2026-12-18
+    public_scope: public
+  - title: "S4 起點貼文與留言（我是台灣人．台灣是咱的國家粉專，2024-07-01，公開貼文 2026-12-22 核實，不計獨立）"
+    url: https://www.facebook.com/welovetaiwancountry/posts/pfbid0YagzqaX1fVxuHmGuWUqDEEHTRtFuZYzh5UJPTH1cTjM51zGdARW5oAsuUsGUTMhil
+    public_scope: public
+    accessed: 2026-12-22
     type: other
     independent: false
 reviewed:
@@ -83,7 +84,7 @@ HUGO Pan-Asian SNP Consortium（2009）以 73 族群 1,928 人常染色體 SNP �
 
 ## 附錄：留言精華（遮罩處置）
 
-- 公開範圍：公開與否未核實，比照非公開處置。
+- 公開範圍：公開貼文，2026-12-22 核實（粉專公開貼文／個人公開貼文，公開連結見 sources）。
 - 事實核實：部分核實，核實者已入主文事實節，其餘屬主張層。
 
 留言摘要不入公開附錄，完整留言精華與遮罩處理存私人區；公開版不附留言者姓名與個人檔案連結。經複核的方法論反駁與科技大觀園連結已入主文。
@@ -110,7 +111,7 @@ HUGO Pan-Asian SNP Consortium（2009）以 73 族群 1,928 人常染色體 SNP �
 1. S1 科技大觀園〈臺灣人群的基因源流〉：https://scitechvista.nat.gov.tw/Article/c000003/detail?ID=ec880da5-4ddf-447b-93a9-781d13c245b2
 2. S2 Stoneking & Delfin 2010：https://pubmed.ncbi.nlm.nih.gov/20178766/
 3. S3 HUGO Pan-Asian SNP Consortium 2009：https://www.science.org/doi/10.1126/science.1177074
-4. S4 起點材料：粉絲專頁貼文（2024-07-01），公開範圍待核，連結不入公開版，回訪入口存私人區（pq-101）。出處為系列型論述來源，未盤點完，不以本則處理完畢視為來源完成。
+4. S4 起點材料：粉絲專頁「我是台灣人．台灣是咱的國家」公開貼文（2024-07-01，2026-12-22 核實公開範圍，連結見 frontmatter sources）。出處為系列型論述來源，未盤點完，不以本則處理完畢視為來源完成。
 
 ## 附錄：未裁決清單（FU）
 
