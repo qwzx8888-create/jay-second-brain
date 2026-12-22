@@ -203,6 +203,7 @@ updated: 2026-12-17
 - [[notes/taiwan-culture/nationality-order-pingpu-status|平埔族群身分與國籍令]]
 - [[notes/taiwan-culture/pingpu-intermarriage-yeh|平埔通婚討論]]
 - [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
+- [[notes/taiwan-culture/taiwan-first-school-sinkan|臺灣首學爭議——1636 新港社學校、蕭壠神學院與新港文書]]
 
 反向連結清單（2026-12-17 核對公開 repo 現行版；簽核 publishable 前清零，不擅自改其他篇）：
 
