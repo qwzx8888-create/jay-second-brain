@@ -9,28 +9,33 @@ sources:
     accessed: 2026-12-21
     type: article
     independent: true
+    public_scope: public
   - title: "S2 OpenAI Help Center〈Using Codex with your ChatGPT plan〉（Codex 含 Free 方案、額度依方案不同）"
     url: "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan"
     accessed: 2026-12-21
     type: article
     independent: false
+    public_scope: public
   - title: "S3 Pi 官方 providers 文件（Google Gemini 用 GEMINI_API_KEY 或 auth.json、權限 0600）"
     url: "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/providers.md"
     accessed: 2026-12-21
     type: article
     independent: true
+    public_scope: public
   - title: "S4 本 repo PR #102（補欄位批次：Copilot 路線開 PR、交叉審核通過後 gh 路線留言與 squash merge 實測）"
     url: "https://github.com/ychuang1980517-bit/jay-second-brain/pull/102"
     accessed: 2026-12-22
     type: article
     independent: false
+    public_scope: public
   - title: "S5 本 repo PR #98（Muse 自動化派工指南入庫與 worker scope 劃界裁示留痕）"
     url: "https://github.com/ychuang1980517-bit/jay-second-brain/pull/98"
     accessed: 2026-12-22
     type: article
     independent: false
+    public_scope: public
 reviewed:
-  by: 編譯者自驗（2026-12-21 實測紀錄彙整、2026-12-22 gh 路線更新，待交叉查核與人工簽核）
+  by: 編譯者自驗（2026-12-21 實測紀錄彙整、2026-12-22 gh 路線更新）；麻糬 2026-12-22 第二實例實測補入（待交叉查核與人工簽核）
   at: 2026-12-22
   signoff: pending
 status: draft
@@ -116,15 +121,68 @@ Codex 額度口徑（已查證 S1、S2）：2026-12 起 Plus／Pro／Business �
 
 定版做法（阿文實例佈建）：gh 以 device flow 登入專用帳號（核准一次），憑證存隔離 HOME、權限收緊（chmod 600）。此佈建僅限阿文實例，憑證不共享；其他實例尚未比照佈建，須逐實例各自佈建、各自登入，不共用憑證；寫入指令一律帶隔離 HOME 前綴執行 `gh` 與 `git`（git credential 由 gh 設定）。權限範圍為 gist／read:org／repo，沒有 workflow scope——推 `.github/workflows` 檔會被擋，遇到停下回報，另加 scope 或改私人瀏覽器處理，不繞過。Copilot MCP 路線退為 gh 失效時備援，使用時必須做寫入後 diff 逐字對帳。阿文排程（每日 SYNC、每日補欄位批次、看板派工檢查）已同步改此路線，待下一次實際排程回合驗證半夜跑不再卡核准卡（本次證據是 PR #102 留言與 merge，不是排程實跑）；維護者只從儀表板抽查。
 
+## 八、麻糬實例：與前文不同處與問題解法（2026-12-22 實測）
+
+本節只記第二個代理實例（麻糬）照前文施工時**與前文不同、或前文未寫而實際卡住**的部分；完全相同處不重寫。結論先行：同一套分層派工在第二實例成立，但登入與模型細節不能照抄第一實例，每個實例的 session、帳號方案與可用模型都要各自實測。以下皆為 2026-12-22 單日實測，F3 等級。
+
+### 雲端五家與 NotebookLM：Grok 風險評分浮動
+
+- Claude、ChatGPT、Gemini、Grok、Perplexity 五家在麻糬自己的雲端瀏覽器逐家登入成功、重新載入保持登入；session 不與其他實例共享，須各自登入（與五家紀錄頁的範圍限定一致）。
+- **Grok 與第一實例不同**：首輪卡在 Cloudflare 互動式「驗證您是人類」迴圈，多次點擊與重新載入仍重置；次輪自動檢查自行通過，Google 登入即通。第一實例則是自動檢查等候後通過、未遇互動迴圈。兩邊對照顯示 Cloudflare 風險評分浮動，同一環境先前被擋、之後自動通過皆有可能，不是操作技巧差異。
+- **定案規則**：Grok 被 Cloudflare 擋時，重新載入試三擺；三擺仍擋才改私人電腦 Chrome 備援，不無限重試、不硬敲互動驗證。
+- NotebookLM 同日雲端實測：與 Gemini 同一專用 Google 帳號，登入態直接通，筆記本清單載入共 68 本（捲到底計數）、重新載入保持；只看清單，未開啟或編輯任何筆記本。鏡像歸檔因此可在雲端做，但排程／背景回合實跑五家查核與 NotebookLM 歸檔尚未驗證，驗證前不宣稱排程全自動。
+
+### gh 與 Copilot：fork owner 帳號、無 keychain 的解法
+
+- gh 與 Copilot 用 fork owner 帳號（qwzx8888-create）登入，其餘 CLI 用專用 Google 帳號；兩邊憑證隔離、不共享。gh 唯讀驗證通過，scope 為 gist、read:org、repo（無 workflow scope）。
+- **Copilot 卡點與解法**：第一次 device 授權成功但 token 未存下，原因是雲端環境無 keychain。解法是在隔離目錄的 Copilot 設定寫入 `{"storeTokenPlaintext": true}` 後重新 device 登入，token 明文存隔離目錄、權限收緊，永不入公開 repo。此為前文「token 明文存隔離目錄」的具體觸發條件：不先寫此設定，授權成功也不會留存。
+- Copilot 額度實測：每月 200 AI credits（帳號畫面所見，2026-12-22），冒煙測試用 0.11 credits。與第一實例單次 0.4 credits 對照，小題目成本低但系統提示占比高，定位仍是深入看公開 repo，不做日常粗工。
+
+### Kiro：必須 PTY 互動選 Google device flow
+
+- 非 PTY 路線失敗：`login --license free` 開 localhost callback 網址，雲端用不了；`--social google --use-device-flow` 在非 PTY 下無輸出、最後授權錯誤，輸出被管線吞掉。
+- **解法**：在 PTY（script 包裝）下互動執行，選單選「Use with Google」，device 網址與碼才會出現，核准後登入成功；冒煙測試 headless 回 OK。教訓：Kiro 登入不要用管線、不要走 localhost callback，保留 PTY 輸出並確認是否卡在互動選單。
+
+### Codex：裝置代碼開關先開、預設 model 不支援要換
+
+- 登入前須先在 ChatGPT 設定 → 安全性開啟「Codex、Excel、PowerPoint 和 Word 的裝置代碼登入」開關，否則 device flow 會被擋；開啟並重新載入確認後，`codex login --device-auth` 核准即通。
+- **與第一實例不同**：登入成功後預設 model 在此帳號方案回「不支援」（model_not_supported），另一常用 codex model 名稱亦同。解法是讀本機模型快取清單、改用清單內可用 model（實測 gpt-5.6-luna 回 OK），並把 model 寫入隔離目錄 config 固定下來。教訓：Codex 可用 model 依帳號方案而異，不能照抄其他實例的預設；先查清單再派工，exec 仍須 `--skip-git-repo-check`（非 git 目錄時）與 `</dev/null`。
+- Codex 與網頁版 ChatGPT 共用額度池（前文 S1、S2），定位不變：只派 agentic 難題。
+
+### agy：電話驗證卡住，暫停不用
+
+- agy 登入本身成功，但 plan 載入先逾時、之後顯示個人 Antigravity plan 需要帳號驗證，驗證連結幾分鐘即過期；實際需要電話驗證，當日無法完成。登入未完成前憑證不留存，重啟須重做 OAuth 授權。
+- **處置**：agy 暫停，待能做電話驗證時再試；期間 Gemini 路線改走下方 API key 通道，不因 agy 卡住而停工。此為負結果紀錄：第一實例 agy 可用，不代表第二實例帳號能直接複製。
+
+### 免費 API worker 三通道：模型免費、無中資
+
+- 三通道皆以金庫直連 helper 實測通：Gemini（flash-lite 變體約 1 秒回 OK；非 lite 變體曾 120 秒逾時，粗工優先 lite）、OpenRouter（free 路由回 OK）、NVIDIA NIM（Nemotron 3.5 Lightning 回 OK；舊 Llama model 已下架回 410、清單內部分 model 回 404，派工前先讀即時模型清單）。
+- **模型選擇規則（維護者定案）**：所有 AI CLI 與免費 API worker 模型一律選免費、無中資——中國公司或中資背景模型（如 Qwen、GLM、Kimi、MiniMax、DeepSeek 等）不用，即使出現在免費清單內。派工前確認 model 免費且非中資，不確定就換。此規則已寫入任務包驗證器的黑名單機械擋下，不靠記憶。
+- 只餵公開材料、worker 不取代五家定稿與公開前三家審查，規則與前文相同，不重寫。
+
+### 腳本預檢、任務包與派工 skill（第二實例補齊）
+
+- **統一預檢入口**：在既有 lint／盤點／架構檢查之上補齊缺口——sources 逐筆 independent 必填、彙編型來源標 independent:true 擋下、逐筆 public_scope 必填、非公開來源帶 url 擋下（Q9）、withheld 來源須 pq- 編號、隱私 grep、wikilink 解析、架構缺段。實測：合格範例 FAIL 0、不合格範例抓 11 項。形式檢查不驗深度與真偽，推公開仍走完整推前門與公開前驗證。
+- **任務包固定輸出**：輸入固定欄位（task_id、kind、question、sources、constraints、output_path），輸出固定欄位（task_id、worker 通道與 model 與是否免費、sources、evidence 主張與定位、conclusion、unresolved、raw_answer_path）。驗證器擋：非公開材料派免費 worker、中資 model、無證據空結論、原始回答入公開 repo；原始回答存私人區。
+- **派工規則寫成 skill**：雲端五家（Grok 重載三擺、排程未驗證不宣稱全自動）、AI CLI（gh／Copilot／Kiro／Codex，agy 待電話驗證暫停）、免費 API worker 三通道與免費無中資規則、只餵公開材料、額度瓶頸排隊，寫成可觸發 skill 而非只靠筆記與記憶。
+
+### 未證實（第二實例）
+
+- 排程／背景回合實跑雲端五家查核與 NotebookLM 歸檔：未驗證。
+- agy 電話驗證後 plan 是否可用、每週額度大小：未證實。
+- Copilot 200 credits 的實際消耗速度、Codex 共用池在此帳號的體感：靠使用紀錄累積，不先宣稱。
+
 ## 出處與回訪
 
-- S1、S2：OpenAI 官方 Help Center，Codex 額度口徑以此為準，引用前重查更新日期。
-- S3：Pi 官方 providers 文件，key 存放方式以此為準。
+- S1、S2：OpenAI 官方 Help Center，Codex 額度口徑以此為準，引用前重查更新日期。https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits ；https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan
+- S3：Pi 官方 providers 文件，key 存放方式以此為準。https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/providers.md
 - S4：本 repo PR #102，gh 路線與 Copilot 備援路線的實測證據（自有紀錄，independent false）。
 - S5：本 repo PR #98，worker／CLI scope 劃界裁示留痕（自有紀錄，independent false）。
 - 其餘數字為 2026-12-21 編譯者實測紀錄（合成萃取題：埋入 1911-05-03 與 1911-05-04 日期矛盾，測 worker 能否正確輸出 JSON 並抓出矛盾），屬單一來源實測，F3 等級；工具版本 agy 1.6.1、Kiro CLI 3.13.0、Copilot CLI 1.0.129、Muse 0.164.0-alpha.9、OpenCode 2.6.6。
 
-## 附錄：查證紀錄與矛盾
+## 附錄：AI 查證紀錄與矛盾
+
+本指南為編譯者實作紀錄，無留言系統，免留言精華節；AI 團隊查證紀錄與矛盾裁決見本附錄。
 
 查證紀錄：2026-12-21 先查官方文件與最新狀況（額度、免費層存續、安裝方式），再逐隻安裝實測；安裝腳本先下載檢視才執行。Kiro headless 文件曾有衝突（一邊說 device flow 登入後可 `--no-interactive`，一邊說 headless 需付費 API key），實測裁決：免費版登入後 headless 可用，API key 只在 CI 需要。
 
@@ -134,22 +192,25 @@ Codex 額度口徑（已查證 S1、S2）：2026-12 起 Plus／Pro／Business �
 
 ### claim 對帳表
 
-入表主張全對帳（12/12）：
+入表主張全對帳（15/15）：
 
-| 主張 | 來源 | 等級 |
-|---|---|---|
-| ChatGPT 與 Codex 共用額度、Instant 不計入 | S1 | F3 |
-| Free 方案含 Codex | S2 | F3 |
-| Pi 的 Google key 存 auth.json 權限 0600 | S3 | F3 |
-| 三條金庫直連通道實測秒數與眉角 | 編譯者實測 2026-12-21 | F3 |
-| 四隻 CLI 實測秒數、credits 與眉角 | 編譯者實測 2026-12-21 | F3 |
-| OpenCode 免費推理在雲端逾時 | 編譯者實測 2026-12-21 | F3 |
-| Gemini CLI 個人免費 OAuth、Qwen OAuth 免費層已結束 | 編譯者查證 2026-12-21 | F3 |
-| GitHub 連接器寫入逐次核准、無長期 Allow | 編譯者 2026-12-22 實測／查核紀錄 | F3 |
-| Copilot MCP 逐檔寫入通但轉錄會出錯、約 6 credits | S4 實測 2026-12-22 | F3 |
-| gh 路線留言與 squash merge 免核准卡、零 credits | S4 實測 2026-12-22 | F3 |
-| worker／CLI 只做粗工、不替代五家定稿與 publish_gate 第二關 | S5（維護者裁示 2026-12-21，PR #98 留痕） | F3 |
-| 阿文排程已改 gh 路線、待下一次實際排程回合驗證 | 編譯者 2026-12-22 實測／查核紀錄（排程實跑未驗證） | F3 |
+| claim 主張 | sources 來源 | F等級 | 裁決 |
+|---|---|---|---|
+| ChatGPT 與 Codex 共用額度、Instant 不計入 | S1 | F3 | F3 實測紀錄，未裁決升級 |
+| Free 方案含 Codex | S2 | F3 | F3 實測紀錄，未裁決升級 |
+| Pi 的 Google key 存 auth.json 權限 0600 | S3 | F3 | F3 實測紀錄，未裁決升級 |
+| 三條金庫直連通道實測秒數與眉角 | 編譯者實測 2026-12-21 | F3 | F3 實測紀錄，未裁決升級 |
+| 四隻 CLI 實測秒數、credits 與眉角 | 編譯者實測 2026-12-21 | F3 | F3 實測紀錄，未裁決升級 |
+| OpenCode 免費推理在雲端逾時 | 編譯者實測 2026-12-21 | F3 | F3 實測紀錄，未裁決升級 |
+| Gemini CLI 個人免費 OAuth、Qwen OAuth 免費層已結束 | 編譯者查證 2026-12-21 | F3 | F3 實測紀錄，未裁決升級 |
+| GitHub 連接器寫入逐次核准、無長期 Allow | 編譯者 2026-12-22 實測／查核紀錄 | F3 | F3 實測紀錄，未裁決升級 |
+| Copilot MCP 逐檔寫入通但轉錄會出錯、約 6 credits | S4 實測 2026-12-22 | F3 | F3 實測紀錄，未裁決升級 |
+| gh 路線留言與 squash merge 免核准卡、零 credits | S4 實測 2026-12-22 | F3 | F3 實測紀錄，未裁決升級 |
+| worker／CLI 只做粗工、不替代五家定稿與 publish_gate 第二關 | S5（維護者裁示 2026-12-21，PR #98 留痕） | F3 | F3 實測紀錄，未裁決升級 |
+| 阿文排程已改 gh 路線、待下一次實際排程回合驗證 | 編譯者 2026-12-22 實測／查核紀錄（排程實跑未驗證） | F3 | F3 實測紀錄，未裁決升級 |
+| 麻糬實例雲端五家登入、Grok Cloudflare 浮動與重載三擺、NotebookLM 68 本 | 編譯者實測 2026-12-22 | F3 | F3 實測紀錄，未裁決升級 |
+| 麻糬實例 gh／Copilot／Kiro／Codex 登入卡點與解法、agy 電話驗證暫停 | 編譯者實測 2026-12-22 | F3 | F3 實測紀錄，未裁決升級 |
+| 麻糬實例免費 API worker 三通道、免費無中資規則、預檢／任務包／派工 skill | 編譯者實測 2026-12-22 | F3 | F3 實測紀錄，未裁決升級 |
 
 ## 相關
 
