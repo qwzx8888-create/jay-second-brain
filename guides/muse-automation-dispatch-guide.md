@@ -33,6 +33,7 @@ sources:
     accessed: 2026-12-22
     type: article
     independent: false
+    public_scope: public
   - title: "S6 NVIDIA NIM〈Perplexity Decider v1.3 model card〉（基座 Qwen3.8-27B、hosted decisions API）"
     url: "https://build.nvidia.com/perplexity-ai/pplx-decider-v1-3/modelcard"
     accessed: 2026-12-22
