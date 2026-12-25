@@ -46,19 +46,25 @@ sources:
     type: article
     independent: true
     public_scope: public
+  - title: "S8 本 repo PR #109（Kerr 主題 00–02 公開筆記，八家制公開前審查新制實跑第一批）"
+    url: "https://github.com/ychuang1980517-bit/jay-second-brain/pull/109"
+    accessed: 2026-12-25
+    type: article
+    independent: false
+    public_scope: public
 reviewed:
-  by: 編譯者自驗（2026-12-21 實測紀錄彙整、2026-12-22 gh 路線更新）；麻糬 2026-12-22 第二實例實測補入（待交叉查核與人工簽核）
-  at: 2026-12-22
+  by: 編譯者自驗（2026-12-21 實測紀錄彙整、2026-12-22 gh 路線更新）；麻糬 2026-12-22 第二實例實測補入；麻糬 2026-12-25 八家制續段補入（待交叉查核與人工簽核）
+  at: 2026-12-25
   signoff: pending
 status: draft
-stale_after: 2027-01-21
+stale_after: 2027-01-25
 lang: zh-TW
 quality:
   level: L1
   fact_level: F3
   publishable: false
 created: 2026-12-21
-updated: 2026-12-22
+updated: 2026-12-25
 ---
 
 本文記錄 2026-12-21 一天內完成的實作，2026-12-22 補入 GitHub 寫入 gh 路線定版（第七節）：讓雲端 Muse 從「事事自己做、事事花自己額度」變成總指揮，把粗工派給免費 API worker 與四隻 AI CLI，自己只做派工與驗收。所有數字都是當日實測，證據等級標明**已實測**（親手跑過）、**已查證**（開官方文件確認）、**未證實**（查不到或未量測）。工具與免費額度變化很快，本文 stale_after 設一個月，過期先重查再引用。
@@ -193,6 +199,18 @@ Codex 額度口徑（已查證 S1、S2）：2026-12 起 Plus／Pro／Business �
 - agy 電話驗證後 plan 是否可用、每週額度大小：未證實。
 - Copilot 200 credits 的實際消耗速度、Codex 共用池在此帳號的體感：靠使用紀錄累積，不先宣稱。
 
+### AI 團隊八家制：選席取代固定五家（麻糬實例續段，2026-12-25 定版實測）
+
+維護者 2026-12-25 裁示 AI 團隊用法改版，麻糬實例同日實作並實跑一輪公開前審查。核心變化：顧問不再等於網頁五家，八家全員入池，角色由決策模型依能力與額度紀錄分配。以下皆 F3 實測／裁示紀錄。
+
+- **八家全員入池**：Claude（Kiro Sonnet／Haiku 4.5、網頁 Sonnet／Haiku）、OpenAI（Codex 兩領 Luna、網頁自動）、Google（API Flash Lite／Helium／Decision 2、網頁自動）、Grok 網頁、Perplexity 網頁、NVIDIA Inkling API、Nemotron（OpenRouter 免費四領）、Copilot 自動。最多八家、模型 13＋網頁可選 2＋4，全部免費、有額度與未發現的問題，只能用多樣性彌補。維護者給新 AI 時，代理主動問是否擴編入池。顧問／工人／工具人角色由 Gemini Decision 2 依任務分配，不再一刀切「worker 不取代定稿與審查」；定稿五家與公開前審查三家的家數與家族獨立性不變。
+- **選席取代固定五家（裁示定版）**：定稿五家由 Decision 2 從八家選五個家族（家族計數：同家族只算一席，取排列前五家，不是前五個模型）。理由（維護者原意）：固定五家最後常因額度牆變成三家或剩兩家做不下去；選席維持五家獨立性。額度剩三家以上可繼續、剩兩家停的舊門檻保留。
+- **公開前審查備選制（裁示定版，非試行）**：仍是三家（兩家獨立輸出、第三家審查），選席改輸出選三家用兩家、一家備選，審查選兩家用一家、一家備選；遇額度牆記錄重置時間、踢掉該席用備選重選，或同家族換通道（網頁卡附件額度改同家族 CLI 讀本機檔）。備選與換通道解決額度牆，不降低家數。
+- **稀缺額度觸發條件**：Claude Sonnet 不入自動選池（入選只給 Haiku），手動指派觸發＝高風險裁決、長文件深度審查、其他家結論衝突需強模型裁決、維護者指定，平常不燒。Copilot 月初只負責 GitHub，月中後非 GitHub 觸發＝16 日後且當月 credits 剩餘足以覆蓋預估 GitHub 需求、任務適合 Copilot（程式／工具搜尋）、其他家額度牆或能力不合。CLI credits 先用來確認額度牆、不囤積浪費，但確認時寫明用哪一領與成本上限。
+- **完整性與材料紀律**：覆蓋清單握手——顧問回答先列讀了哪幾篇、最後標題、各篇結論，代理機械對帳，未讀完或捏造實體整份作廢重問，不採「沒讀完但擋下」的結論。諮詢包逐批送、不跨批合併，避免附件截斷。非公開材料不送原文給任何團隊成員，可萃取成公開心得知識再送。能力實測入檔：全模型測附件文字檔、宣稱視覺者測可驗證圖檔、Perplexity 附來源獨特性對照測（其他所有模型與 Perplexity 同題上網附來源，測有無重大差異）；測試材料先過公開邊界。額度問題只記錄不故意測上限，記錄時間／通道／限制／重置時間作未來選席參考。
+- **實作與實跑證據**：路由工具擴池 18 席（13＋五網頁）逐席標家族，家族去重選席、審查備選制、Sonnet 手動專用、Copilot 日期規則、額度事件紀錄檔、覆蓋清單握手工具，27 項測試通過。2026-12-25 照新制實跑一輪公開前審查：輸出 Claude 家（Kiro Haiku）與 OpenAI 家（Codex）逐批獨立輸出、覆蓋握手全通過，審查 Google 家裁決兩批有條件放行，修正後第一批開 PR #109（S8）交交叉審核。過程中網頁通道附件額度牆、同家族換 CLI 通道、備選席逾時與 503 皆記錄入額度紀錄，未降低審查家數。
+- **工具化**：代理自己的額度問題能工具化就做成工具重複使用；GitHub 是開源工具寶庫，遇問題先搜尋公開工具／解法，過安全稽核、免費無中資才採用（維護者已授權自動搜尋）。
+
 ## 出處與回訪
 
 - S1、S2：OpenAI 官方 Help Center，Codex 額度口徑以此為準，引用前重查更新日期。https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits ；https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan
@@ -201,6 +219,7 @@ Codex 額度口徑（已查證 S1、S2）：2026-12 起 Plus／Pro／Business �
 - S5：本 repo PR #98，worker／CLI scope 劃界裁示留痕（自有紀錄，independent false）。
 - S6：NVIDIA NIM Perplexity Decider v1.3 model card，基座與 hosted API 契約以此為準。https://build.nvidia.com/perplexity-ai/pplx-decider-v1-3/modelcard
 - S7：Google Gemini Decision 2 公告，Decisions API 與免費層以此為準。https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
+- S8：本 repo PR #109，八家制公開前審查新制實跑第一批的證據（自有紀錄，independent false）。
 - 其餘數字為 2026-12-21 編譯者實測紀錄（合成萃取題：埋入 1911-05-03 與 1911-05-04 日期矛盾，測 worker 能否正確輸出 JSON 並抓出矛盾），屬單一來源實測，F3 等級；工具版本 agy 1.6.1、Kiro CLI 3.13.0、Copilot CLI 1.0.129、Muse 0.164.0-alpha.9、OpenCode 2.6.6。
 
 ## 附錄：AI 查證紀錄與矛盾
@@ -215,7 +234,7 @@ Codex 額度口徑（已查證 S1、S2）：2026-12 起 Plus／Pro／Business �
 
 ### claim 對帳表
 
-入表主張全對帳（18/18）：
+入表主張全對帳（21/21）：
 
 | claim 主張 | sources 來源 | F等級 | 裁決 |
 |---|---|---|---|
@@ -237,6 +256,9 @@ Codex 額度口徑（已查證 S1、S2）：2026-12 起 Plus／Pro／Business �
 | 麻糬貢獻免費模型盤點（API 清單為準、逐首收費非免費）、中資血統篩除、決策模型路由（Decider 因 Qwen 基座停用） | S6、S7、編譯者實測 2026-12-22 | F3 | F3 實測紀錄，未裁決升級 |
 | 路由候選池擴充 AI CLI 5 席（Kiro Sonnet／Haiku 4.5、Codex 兩領 Luna、Copilot auto，8→13 席）、CLI credits 稀缺原則、GitHub 任務關鍵字規則直達 Copilot（非決策模型選擇） | 編譯者實測 2026-12-22 | F3 | F3 實測紀錄，未裁決升級 |
 | 候選池動態收縮：OpenRouter 每日 50 次含所有模型、Gemini Helium 每日 20 次，本地計數＋429 標記、換日重置，模擬用滿 13 席縮到 8 席 | 維護者提供額度 2026-12-22、編譯者實測 | F3 | F3 實測紀錄，未裁決升級 |
+| AI 團隊八家全員入池、角色由 Decision 2 分配、定稿選席五家族取代固定五家、公開前審查備選制（仍三家） | 維護者裁示 2026-12-25、麻糬實測 | F3 | F3 實測紀錄，未裁決升級 |
+| Sonnet 手動指派與 Copilot 月中後非 GitHub 觸發條件、額度牆確認寫明領別與成本上限、測試材料先過公開邊界 | 維護者裁示 2026-12-25、麻糬實測 | F3 | F3 實測紀錄，未裁決升級 |
+| 路由擴池 18 席家族選席、額度紀錄、覆蓋握手工具 27 項測試通過，八家制公開前審查實跑第一批 PR #109 | S8、麻糬實測 2026-12-25 | F3 | F3 實測紀錄，未裁決升級 |
 
 ## 相關
 
