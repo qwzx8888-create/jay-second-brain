@@ -48,12 +48,12 @@ reviewed:
 status: draft
 lang: zh-TW
 created: 2026-12-18
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # 《被出賣的台灣》查核筆記——Kerr 親歷、主張與 FRUS 互證分層
 
-> 分級：L1×FU，status draft，publishable false，待人工簽核。版權分界：版權英文原文與分段提取只存私人區，不入公開版；公開的是 AI 團隊查詢筆記與查核心得。本筆記為自述整理，非逐段翻譯、非逐段對應改寫，不整段引用；書中內容僅短述並註明屬 Kerr 親歷、主張或詮釋層，公開來源逐項標示於 sources 與出處段。
+> 分級：L1×FU，status draft，publishable false，待人工簽核。版權分界：版權英文原文與分段提取只存私人區，不入公開版；公開的是 AI 團隊查詢筆記與查核心得。本筆記為自述整理，非逐段翻譯、非逐段對應改寫，不整段引用；書中內容僅短述並註明屬 Kerr 親歷、主張或詮釋層，公開來源逐項標示於 sources 與出處段。 狀態說明（白話）：本篇為 L1×FU 草稿，尚未完成核實；文中多屬 Kerr 歸屬主張（Kerr 如此記述／主張），不是已證實事實，不可用作定論；須待人工簽核後才算定稿。 版權聲明：《Formosa Betrayed》1965 年由 Houghton Mifflin 出版，版權仍屬原出版者／權利人；本篇為自述整理，不抄原文、不整段翻譯。
 
 ## 主文
 
@@ -64,6 +64,8 @@ FRUS 互證點：Wedemeyer 1947-08-17 電文嚴厲評價陳儀政府使台灣人
 死亡人數分層並列（S5）：當時官方數百至 1,860 死傷、Kerr 估計五千至一萬、1992 行政院報告推估 18,000–28,000。無定數，引用須帶出處與口徑。
 
 史料定位：一手見證與同時代美國官方文件互證價值高；詮釋與後段敘述須與接收政策、黨國體制、二二八後續研究對讀，不單獨定案。相關總覽見 [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]。
+主題分篇（逐領自述整理，L1×FU draft）：[[notes/taiwan-culture/kerr-frontier-tradition|邊疆傳統]]、[[notes/taiwan-culture/kerr-cairo-declaration|開羅宣言]]、[[notes/taiwan-culture/kerr-island-x|X 島]]。
+
 
 ## 出處與回訪
 
@@ -92,3 +94,7 @@ FRUS 互證點：Wedemeyer 1947-08-17 電文嚴厲評價陳儀政府使台灣人
 | 4 | 杜魯門 1950-01-05 不介入聲明 | S4 | FU | 主文 |
 | 5 | 死亡人數三層估計無定數 | S5 | F3 | 主文並列 |
 | 6 | 親歷價值與主張層分界 | S6 | FU | 主文分層 |
+
+## 附錄：留言精華
+
+本來源為書籍，無留言系統，免做留言精華。
