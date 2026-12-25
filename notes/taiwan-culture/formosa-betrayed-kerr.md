@@ -59,12 +59,12 @@ updated: 2026-12-25
 
 George H. Kerr《Formosa Betrayed》（1965）以 1945–47 駐台北副領事親歷為核心。五家查核共識：接收失序、專賣與米荒、二二八現場的親歷價值最高；陳儀個人貪腐關聯、託管意圖、死亡人數與 1950 年後敘述屬主張或二手層，須檔案對照，不寫成事實。
 
-FRUS 互證點：Wedemeyer 1947-08-17 電文嚴厲評價陳儀政府使台灣人離心（S1），與書開篇引述方向一致，完整報告細節未逐句對校。Kerr 備忘錄經司徒雷登 1947-04-18 面交蔣介石（S2），其判斷當時共產影響微小、改革須去軍事壓力；5 月評估引武官估計增援參與綏靖（S3）。杜魯門 1950-01-05 聲明不介入、不軍援、續經援（S4），屬公開史實；Kerr「出賣」詮釋屬主張層。
+FRUS 互證點：Wedemeyer 1947-08-17 電文嚴厲評價陳儀政府使台灣人離心（S1），與書開篇引述方向一致，完整報告細節未逐句對校。Kerr 備忘錄經司徒雷登 1947-04-18 面交蔣介石（S2），其判斷當時共產影響微小、改革須去軍事壓力；5 月評估引武官估計增援參與綏靖（S3）。杜魯門 1950-01-05 聲明不介入、不軍援、續經援（S4），為 S4 記載之公開聲明內容（核實狀態依 claim 表列）；Kerr「出賣」詮釋屬主張層。
 
 死亡人數分層並列（S5）：當時官方數百至 1,860 死傷、Kerr 估計五千至一萬、1992 行政院報告推估 18,000–28,000。無定數，引用須帶出處與口徑。
 
 史料定位：一手見證與同時代美國官方文件互證價值高；詮釋與後段敘述須與接收政策、黨國體制、二二八後續研究對讀，不單獨定案。相關總覽見 [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]。
-主題分篇（逐領自述整理，L1×FU draft）：[[notes/taiwan-culture/kerr-frontier-tradition|邊疆傳統]]、[[notes/taiwan-culture/kerr-cairo-declaration|開羅宣言]]、[[notes/taiwan-culture/kerr-island-x|X 島]]、[[notes/taiwan-culture/kerr-surrender-1945|1945 投降]]、[[notes/taiwan-culture/kerr-americans-in-uniform|穿制服的美國人]]、[[notes/taiwan-culture/kerr-government-of-merchants|商人政府]]。
+主題分篇（逐領自述整理，L1×FU draft）：[[notes/taiwan-culture/kerr-frontier-tradition|邊疆傳統]]、[[notes/taiwan-culture/kerr-cairo-declaration|開羅宣言]]、[[notes/taiwan-culture/kerr-island-x|X 島]]、[[notes/taiwan-culture/kerr-surrender-1945|1945 投降]]、[[notes/taiwan-culture/kerr-americans-in-uniform|穿制服的美國人]]、[[notes/taiwan-culture/kerr-government-of-merchants|商人政府]]、[[notes/taiwan-culture/kerr-necessary-state-socialism|必要國家社會主義]]、[[notes/taiwan-culture/kerr-unwelcome-witnesses|不受歡迎的見證者]]、[[notes/taiwan-culture/kerr-unrra-cnrra|UNRRA–CNRRA 的故事]]。
 
 
 ## 出處與回訪
@@ -84,7 +84,7 @@ FRUS 互證點：Wedemeyer 1947-08-17 電文嚴厲評價陳儀政府使台灣人
 
 ### 附錄 B claim 對帳表
 
-入表主張全對帳（6/6）。
+入表主張全對帳（6/6 已列入對帳表，核實狀態依各列 F 等級，未必均已核實）。
 
 | # | claim | sources | F 等級 | 裁決 |
 |---|---|---|---|---|
@@ -94,6 +94,10 @@ FRUS 互證點：Wedemeyer 1947-08-17 電文嚴厲評價陳儀政府使台灣人
 | 4 | 杜魯門 1950-01-05 不介入聲明 | S4 | FU | 主文 |
 | 5 | 死亡人數三層估計無定數 | S5 | F3 | 主文並列 |
 | 6 | 親歷價值與主張層分界 | S6 | FU | 主文分層 |
+
+## 附錄：AI 查核紀錄
+
+本篇為全書總覽，查核證據來自各主題分篇逐題查核與原文對照（見各分篇附錄），本篇主張逐列對帳如上，簽核 pending。
 
 ## 附錄：留言精華
 
