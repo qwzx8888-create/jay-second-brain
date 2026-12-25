@@ -64,7 +64,7 @@ FRUS 互證點：Wedemeyer 1947-08-17 電文嚴厲評價陳儀政府使台灣人
 死亡人數分層並列（S5）：當時官方數百至 1,860 死傷、Kerr 估計五千至一萬、1992 行政院報告推估 18,000–28,000。無定數，引用須帶出處與口徑。
 
 史料定位：一手見證與同時代美國官方文件互證價值高；詮釋與後段敘述須與接收政策、黨國體制、二二八後續研究對讀，不單獨定案。相關總覽見 [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]。
-主題分篇（逐領自述整理，L1×FU draft）：[[notes/taiwan-culture/kerr-frontier-tradition|邊疆傳統]]、[[notes/taiwan-culture/kerr-cairo-declaration|開羅宣言]]、[[notes/taiwan-culture/kerr-island-x|X 島]]。
+主題分篇（逐領自述整理，L1×FU draft）：[[notes/taiwan-culture/kerr-frontier-tradition|邊疆傳統]]、[[notes/taiwan-culture/kerr-cairo-declaration|開羅宣言]]、[[notes/taiwan-culture/kerr-island-x|X 島]]、[[notes/taiwan-culture/kerr-surrender-1945|1945 投降]]、[[notes/taiwan-culture/kerr-americans-in-uniform|穿制服的美國人]]、[[notes/taiwan-culture/kerr-government-of-merchants|商人政府]]。
 
 
 ## 出處與回訪
