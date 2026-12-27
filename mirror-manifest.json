@@ -853,6 +853,12 @@
    "owner": "arwen",
    "notebook": "ai-tools",
    "status": "pending"
+  },
+  {
+   "path": "guides/collaboration-shared-principles.md",
+   "owner": "arwen",
+   "notebook": "guides",
+   "status": "pending"
   }
  ]
 }
