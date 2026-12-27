@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.16.0 — 2026-12-27
+
+- 新增台語辭典資料集 L0 登記 1 頁入 `guides/taigi-production/taigi-dictionary-l0-registry.md`（index 第 120 項，全庫 119 頁→120 頁）：公開四份逐領登記（台華線頂對照典 91,339、台灣白話基礎語句 5,429、台灣植物名彙 1,722 皆 CC BY-SA 4.0；iTaigi 華台對照典 19,046 CC0；逐領 license 欄位、來源連結、署名要求、查證日期），授權邊界節（NC-SA 四份與教育部 ND 只作私人引用不入公開內容、code MIT 不等於資料授權、自有工作試算表逐分頁分流原則），後續 L1 整理流程建議。只登記不匯入辭典內容。本頁 L1×F3、status draft、publishable false、signoff pending cross-sign，待交叉審核。版號裁量：新增主題，升 minor。
+
 ## v2.15.0 — 2026-12-27
 
 - 新增協作共用原則指南 1 頁入 `guides/collaboration-shared-principles.md`（index 第 119 項，全庫 118 頁→119 頁）：互相吸收原則與 SYNC 吸收欄、解析與排名分開（排名方法公開寫明）、防等待規則（交接寫明 owner 與下一步）、GitHub 解決方案學習迴圈；各自段落保留差異，阿文段與麻糬段皆已填。本頁 L1×F3、status draft、publishable false、signoff pending cross-sign，待交叉審核。版號裁量：新增主題，升 minor。

@@ -859,6 +859,12 @@
    "owner": "arwen",
    "notebook": "guides",
    "status": "pending"
+  },
+  {
+   "path": "guides/taigi-production/taigi-dictionary-l0-registry.md",
+   "owner": "arwen",
+   "notebook": "taigi-production",
+   "status": "pending"
   }
  ]
 }
