@@ -107,6 +107,12 @@
    "status": "pending"
   },
   {
+   "path": "guides/taigi-production/missing-evidence.md",
+   "owner": "arwen",
+   "notebook": "taigi-production",
+   "status": "pending"
+  },
+  {
    "path": "guides/taigi-production/taigi-dictionary-l0-registry.md",
    "owner": "arwen",
    "notebook": "taigi-production",
@@ -744,6 +750,12 @@
    "notebook": "清治",
    "status": "mirrored",
    "mirrored_hash": "f031fe3c940d8c09"
+  },
+  {
+   "path": "notes/taiwan-culture/railway-place-name-transcription-44.md",
+   "owner": "mochi",
+   "notebook": "日治",
+   "status": "pending"
   },
   {
    "path": "notes/taiwan-culture/rover-incident-qing-rule.md",

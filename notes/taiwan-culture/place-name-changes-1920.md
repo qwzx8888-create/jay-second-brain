@@ -201,6 +201,7 @@ updated: 2026-12-18
 - [[notes/taiwan-culture/taiwan-old-place-names-map|臺灣古地名地圖]]
 - [[notes/taiwan-culture/heritage-preservation-taiwan|台灣文化資產保存]]
 - [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
+- [[notes/taiwan-culture/railway-place-name-transcription-44|鐵道部地名對照表 44 組逐格轉錄校正表]]
 
 反向連結清單（2026-12-17 逐條核對公開 repo 現行版；簽核 publishable 前清零，不擅自改其他篇）：
 
