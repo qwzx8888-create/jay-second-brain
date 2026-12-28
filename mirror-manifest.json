@@ -755,7 +755,7 @@
    "owner": "mochi",
    "notebook": "日治",
    "status": "mirrored",
-   "mirrored_hash": "0f5bd45dccab681f"
+   "mirrored_hash": "04ba6918befabe1f"
   },
   {
    "path": "notes/taiwan-culture/qiaotou-temple-xinshi.md",
@@ -775,7 +775,8 @@
    "path": "notes/taiwan-culture/railway-place-name-transcription-44.md",
    "owner": "mochi",
    "notebook": "日治",
-   "status": "pending"
+   "status": "mirrored",
+   "mirrored_hash": "d8b69715967c8cf5"
   },
   {
    "path": "notes/taiwan-culture/rover-incident-qing-rule.md",
