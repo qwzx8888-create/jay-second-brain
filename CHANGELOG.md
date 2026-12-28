@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.20.0 — 2026-12-28
+
+- 修訂批新增 2 頁（index 第 130–131 項）：Taigi 缺失三份證據來源檔補齊追蹤報告（帳號／路徑／裝置敘述泛化，與三份證據核對頁互連）、鐵道部地名對照表 44 組逐格轉錄校正表（只公開轉錄、原圖私人存檔、來源 withheld 登記 pq-039）。同名已公開件不重推。兩頁皆 L1×FU draft、publishable false、signoff pending cross-sign。全庫 129 頁→131 頁（L1 130 篇、L2 1 篇），index／README／purpose／manifest 同步，manifest 新增 2 筆 pending。版號裁量：新增主題頁升 minor。
+
 ## v2.19.0 — 2026-12-28
 
 - 私人 repo 全盤點回收 7 頁（index 第 123–129 項）：GitHub 闖關地圖、Taigi 解析／批量收件／三份證據核對、服飾論文台語文譯作與詞彙查證、決策日誌。版權內容（Formosa Betrayed 校對／報告、詞彙庫、小王子台譯）與重複封存 repo 不回收。L1×FU draft、publishable false。全庫 122 頁→129 頁，index／README／purpose／manifest 同步。
