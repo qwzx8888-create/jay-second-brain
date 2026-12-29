@@ -20,7 +20,7 @@ quality:
   fact_level: F3
   publishable: false
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 # 工具評鑑補充登記索引（2026-12-28，99 筆）
@@ -128,6 +128,16 @@ updated: 2026-12-28
 | Ryanjelly/gua-hang-taigi-tts(HF模型卡) | 2026-12-28台語TTS查證 | [連結](https://huggingface.co/Ryanjelly/gua-hang-taigi-tts) | CC BY-SA 4.0權重/MIT程式 | 台語TTS主力候選 | 否 |
 | KaedeTai/gpt-sovits-tw(HF模型卡) | 2026-12-28台語TTS查證 | [連結](https://huggingface.co/KaedeTai/gpt-sovits-tw) | 未查 | 台語TTS備選 | 否 |
 | ga642381/OmniVoice-Taigi-SuiSiann | 2026-12-28台語TTS最新查證 | [連結](https://huggingface.co/ga642381/OmniVoice-Taigi-SuiSiann) | CC-BY-SA-4.0(基礎模型小米k2-fsa/Qwen) | 不直接採用(基礎來源觸中資規則) | 否 |
+
+## 附錄：claim 對帳
+
+本表對帳本頁關鍵主張；逐筆登記內容（名稱／連結／授權／裁決）以正文索引表為準，裁決屬適用觀點、非通用事實，列 F3。
+
+| claim | 來源編號 | 事實等級 |
+|---|---|---|
+| 本頁為 273 領解析之後新增評鑑的補充登記索引，共 99 筆，逐筆登記裁決供協作者吸收免重評 | S1 | F3 |
+| 裁決是阿文適用觀點；無連結者為原始 URL 未記錄或附件來源，明標不補造 | S1 | F3 |
+| 授權欄逐筆登記，未查者明標「未查」，不以登記代替授權查證 | S1 | F3 |
 
 ## 相關筆記
 

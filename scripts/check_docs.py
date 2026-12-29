@@ -11,7 +11,10 @@ expired stale_after) -- known P1/P2 tracked by the hourly lint and the
 daily backfill batch, so phase 1 must not block PRs on them. Promote to
 hard fail once the backlog is cleared.
 Pre-push L2 self-check (2026-12-17, notes/ + guides/ entries, codes
-Q1-Q18; Q14-Q18 added 2026-12-29): status/quality consistency, F2
+Q1-Q18; Q14-Q18 added 2026-12-29; guides claim-table exemption and
+Q9 marked-attribution convergence proposed 2026-12-29, backlog
+1-b-5/1-b-6, effective only after cross-review alignment/merge):
+status/quality consistency, F2
 independent-source count, claim reconciliation table, per-source
 independent field, role name YEN in body, wikilink path resolution +
 reverse link, attribution-row locator (Q14), inference rows kept out
@@ -339,7 +342,16 @@ def q_checks(rel, fm, body, status):
                 out.append(("Q9", f"sources[{n}] 公開範圍未核實卻 independent:true"
                                    "（withheld 線索不計獨立來源）"))
     found, rows = _claim_table(body)
-    if not found:
+    # Q3 guides exemption (2026-12-29 proposal, backlog 1-b-5):
+    # guides/ are normative method/decision documents whose main
+    # content is prescriptions and rulings, not external factual
+    # claims, so an L1 non-publishable guide needs no claim table.
+    # The exemption is narrow: an L2 or publishable:true guide still
+    # needs one, a table that exists is still checked row by row,
+    # and the 覆蓋率 100% wording ban below applies regardless.
+    guides_exempt = (bool(rel.parts) and rel.parts[0] == "guides"
+                     and level != "L2" and pub != "true")
+    if not found and not guides_exempt:
         out.append(("Q3", "缺 claim 對帳表（附錄 claim/對帳小節須含"
                           "表格且至少一列主張）"))
     if re.search(r"覆蓋率[^\n]{0,30}100\s*%|claim 覆蓋[^\n]{0,20}100\s*%", body):
@@ -401,14 +413,44 @@ def q_checks(rel, fm, body, status):
         if weakest and fact != weakest:
             out.append(("Q7", f"fact_level:{fact} 非 claim 表最弱等級 {weakest}"
                               "（最弱主張原則，複合列有 FU 改 FU）"))
-    # Q9 ext (2026-12-17): unverified post/comment summary already public
-    main_part = re.split(r"^#{1,6}\s+.*附錄", body, flags=re.M)[0]
-    if re.search(r"公開範圍未核實", body) and re.search(
-            r"留言精華|留言主張|貼文主張|原貼文主張|留言形成|留言討論", main_part):
-        out.append(("Q9", "公開範圍未核實貼文/留言摘要入主文（先核實公開範圍，"
-                          "或降摘要範圍只寫公開查證部分）"))
-    elif re.search(r"公開範圍未核實", body):
-        out.append(("Q9W", f"公開範圍未核實 {len(re.findall(r'公開範圍未核實', body))} 處待逐篇核實或降摘要範圍"))
+    # Q9 ext (2026-12-17; heuristic convergence proposed 2026-12-29,
+    # backlog 1-b-6): an unverified post/comment summary in the main
+    # text is Q9, but an attribution paragraph explicitly marked
+    # unverified in the same paragraph is the attribution layer the
+    # 2026-12-21 ruling keeps in the main text, so it only earns the
+    # Q9W advisory (still tracked, never erased). Convergence rules:
+    # main text excludes 出處與回訪/附錄/相關/編者思考 sections and
+    # heading lines (a heading or source-register mention is not a
+    # summary); the marker must be in the same paragraph as the
+    # trigger wording -- a marker elsewhere in the file does not
+    # cover an unmarked paragraph. Messages never quote content.
+    if re.search(r"公開範圍未核實", body):
+        _main_lines, _excluded = [], False
+        for _line in body.splitlines():
+            _h = re.match(r"^#{1,6}\s+(.*)$", _line)
+            if _h:
+                _excluded = any(k in _h.group(1) for k in
+                                ("出處與回訪", "附錄", "相關", "編者思考"))
+                continue
+            if not _excluded:
+                _main_lines.append(_line)
+        _trigger = re.compile(
+            r"留言精華|留言主張|貼文主張|原貼文主張|留言形成|留言討論")
+        _marker = re.compile(
+            r"公開範圍未核實|事實未核實|未核實|主張層|轉述等級|未裁決|"
+            r"\bFU\b|\bF3\b|作者立場|作者詮釋|詮釋層|登記立場|遮名登記")
+        _paras = [p for p in re.split(r"\n\s*\n", "\n".join(_main_lines))
+                  if _trigger.search(p)]
+        _unmarked = [p for p in _paras if not _marker.search(p)]
+        if _unmarked:
+            out.append(("Q9", f"公開範圍未核實貼文/留言摘要入主文且未明標"
+                              f"（主文 {len(_unmarked)} 段觸發措辭無同段未核實/"
+                              "主張層標記；先核實公開範圍、補明標歸屬層，"
+                              "或降摘要範圍只寫公開查證部分）"))
+        else:
+            out.append(("Q9W", f"公開範圍未核實 {len(re.findall(r'公開範圍未核實', body))} 處待逐篇核實或降摘要範圍"
+                               + (f"（主文 {len(_paras)} 段歸屬措辭皆同段明標未核實/主張層，"
+                                  "照歸屬層保留、仍列 advisory 追蹤）" if _paras else "")))
     # Q14/Q15 claim row types (2026-12-21 ruling, scripted 2026-12-29).
     # Messages never quote row content (Q17 privacy routing).
     for header, trows in _claim_tables(body):
