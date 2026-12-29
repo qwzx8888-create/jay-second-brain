@@ -151,6 +151,18 @@ CI 設計分兩級，是這次最重要的取捨：
 - fork 端配合事項（fork main 不設保護、開三項安全設定、確認其帳號 2FA）已通知，待回覆確認；通訊以傳話「SYNC 看最新更新」為主，不假設對方已收到。
 - SYNC 全掃 workflow 範本尚未啟用，啟用前手動跑 `check_sync_prs.py`；每日 SYNC 排程與緊急傳話的分工待實跑驗證。
 
+## 附錄：claim 對帳
+
+本表對帳本頁關鍵主張；證據等級（已實測／已查證／未證實）以正文逐節標示為準，全篇列 F3，不作普遍宣稱。
+
+| claim | 來源編號 | 事實等級 |
+|---|---|---|
+| 分支保護 required status check 須先有 CI check 存在，順序是 CI 先上線、Rulesets 後設 | S1 | F3 |
+| protect-main 取捨：無 admin bypass、required approvals 為 0、不要求分支 up-to-date、只在上游設 | S1 | F3 |
+| 兩領公開 repo 的 Secret scanning、Push protection、Dependabot alerts 於 2026-12-16 逐項開啟；Push protection 實際攔截能力未證實 | S1、S2 | F3 |
+| git 歷史是公開面：commit 作者信箱 clone 即可讀，正文乾淨不代表歷史乾淨 | S1 | F3 |
+| SYNC 須全掃兩領 repo open PR 與 open Issue 並逐領處置對帳，只看自己開的會漏 | S1、S2 | F3 |
+
 ## 出處與回訪
 
 - QUEST 闖關紀錄：維護者私人區的闖關清單（Level 5／6／7／9 完成紀錄，2026-12-16～17），公開版不附連結。
