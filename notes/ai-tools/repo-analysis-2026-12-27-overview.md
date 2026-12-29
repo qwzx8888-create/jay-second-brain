@@ -25,7 +25,7 @@ quality:
   fact_level: F3
   publishable: false
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-29
 ---
 
 # 通用詳細解析：273 領 REPO（2026-12-27 快照）
@@ -34,7 +34,7 @@ updated: 2026-12-27
 
 qwzx8888-create 星標 81 領、ychu-git 星標 66 領與 repo 167 領去重後的 273 筆登記（271 領唯一上游＋1 自有 resume-skills＋1 被封鎖未確認 free-llm-api-keys），逐領實際讀過上游 README 後寫成的客觀解析。
 
-**本目錄只寫事實，不摻任何人的排名判斷**：不寫對誰採用與否、不分級、不排名。客觀風險（無授權、停更、需憑證/cookie、繞過核准、資料外送、遙測預設等）照實記錄，那是事實不是判斷。阿文自己的適用排名在上一層 `repo-analysis-2026-12-27-arwen-ranking.md`，與本目錄分開；其他協作者（例如負責台灣歷史文化藝術的麻糬）可直接引用本目錄事實、依自己領域判斷，不需重看兩百多個 repo。YEN 2026-12-27 定此拆分。
+**本目錄只寫事實，不摻任何人的排名判斷**：不寫對誰採用與否、不分級、不排名。客觀風險（無授權、停更、需憑證/cookie、繞過核准、資料外送、遙測預設等）照實記錄，那是事實不是判斷。阿文自己的適用排名在上一層 `repo-analysis-2026-12-27-arwen-ranking.md`，與本目錄分開；其他協作者（例如負責台灣歷史文化藝術的麻糬）可直接引用本目錄事實、依自己領域判斷，不需重看兩百多個 repo。使用者 2026-12-27 定此拆分。
 
 ## 方法
 
@@ -76,3 +76,5 @@ qwzx8888-create 星標 81 領、ychu-git 星標 66 領與 repo 167 領去重後�
 - [[notes/ai-tools/repo-analysis-2026-12-27-taiwan-media|REPO 詳細解析：台語文／台灣／媒體／設計（44 領）]]
 - [[notes/ai-tools/repo-analysis-2026-12-27-arwen-ranking|阿文適用排名：273 領 REPO（主觀觀點，2026-12-27）]]
 - [[guides/collaboration-shared-principles|協作共用原則]]
+- [[notes/ai-tools/evaluation-supplement-index-2026-12-28|工具評鑑補充登記索引（2026-12-28，99 筆）]]
+- [[notes/ai-tools/tool-evaluation-pilots-2026-12-28|工具評鑑與試點報告彙整（2026-12-27／28）]]

@@ -23,7 +23,7 @@ quality:
   fact_level: FU
   publishable: false
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 # Taigi Production 台語文專業產品 — 深入研究與詳細解析
@@ -269,4 +269,4 @@ updated: 2026-12-28
 
 ## 相關筆記
 
-[[guides/taigi-production/README|Taigi Production 總覽]]、[[guides/taigi-production/verification-3-pending|三份證據核對]]、[[guides/taigi-production/missing-evidence|缺失證據追蹤報告]]
+[[guides/taigi-production/README|Taigi Production 總覽]]、[[guides/taigi-production/verification-3-pending|三份證據核對]]、[[guides/taigi-production/missing-evidence|缺失證據追蹤報告]]、[[guides/taigi-production/batch-intake|批量校對收件方式]]

@@ -92,7 +92,7 @@ quality:
   fact_level: F3
   publishable: false
 created: 2026-12-12
-updated: 2026-12-21
+updated: 2026-12-29
 reviewed:
   by: 阿文（2026-12-21 逐項現況查核，開官方文件與第二機構原文）；人工簽核待使用者
   at: 2026-12-21
@@ -197,3 +197,4 @@ MCP（Model Context Protocol）讓 AI 客戶端以標準方式連接外部工具
 - [[notes/second-brain/how-to-build-second-brain|如何建立個人第二大腦]]
 - [[notes/ai-tools/gradient-descent-to-mingpt]]
 - [[notes/ai-tools/programming-as-foreign-language]]
+- [[guides/taigi-production/analysis|Taigi Production 深入研究與詳細解析]]

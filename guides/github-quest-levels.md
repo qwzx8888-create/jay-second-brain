@@ -23,7 +23,7 @@ quality:
   fact_level: FU
   publishable: false
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 # 第二大腦 冒險任務：把 GitHub 指導手冊玩通關
@@ -222,4 +222,4 @@ updated: 2026-12-28
 
 ## 相關筆記
 
-[[guides/ai-github-handbook|AI 與人協作 GitHub 指導手冊]]、[[guides/collaboration-shared-principles|協作共用原則]]
+[[guides/ai-github-handbook|AI 與人協作 GitHub 指導手冊]]、[[guides/collaboration-shared-principles|協作共用原則]]、[[guides/second-brain-decision-log|第二大腦決策日誌（架構定案紀錄）]]
