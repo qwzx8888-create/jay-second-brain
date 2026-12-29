@@ -60,7 +60,7 @@ quality:
   level: L1
   fact_level: FU
   publishable: false
-updated: 2026-12-17
+updated: 2026-12-29
 ---
 
 # Gemini Notebook（原 NotebookLM）與來源錨定方法（RAG 類比）
@@ -103,7 +103,7 @@ Google 官方部落格於 2026-07-16 宣布 NotebookLM 改名為 **Gemini Notebo
 | NotebookLM 2026-07-16 改名 Gemini Notebook、雲端電腦分級推出 | S1 官方公告（S9 為依官方整理，independent: false） | F1（官方原典） |
 | 來源類型、單源 500,000 字／200 MB 上限、Web URL 只擷取文字 | S2 官方說明（與 S1 同機構，independent: false） | F1（官方） |
 | 方案來源上限免費 50／Plus 100／Pro 300／Ultra 500–600 | S3 官方方案頁 | F1（官方標示可能變動） |
-| 官方清單未列 Evernote／ENEX 直接匯入、公開實作走匯出再上傳 | S2 清單缺席＋S4 公開實作 | F2 |
+| 官方清單未列 Evernote／ENEX 直接匯入、公開實作走匯出再上傳 | S2 清單缺席＋S4 公開實作 | F3（S2 與 S1 同機構 independent: false，獨立發布者僅 S4 一家，嚴門降級） |
 | 2026-06-08 升級 Gemini 3.5／Antigravity、100 多個 skills | S6 官方升級文（同機構） | F1（官方） |
 | confabulation 須驗證引用；RAG 為參數加非參數索引組合 | S7 NIST、S8 Lewis 等 | F3（複合列各子主張單一機構，嚴門降級） |
 | Google 內部檢索實作就是 RAG | Google 未公開 | FU（本頁只主張方法類比） |

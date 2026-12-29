@@ -44,6 +44,11 @@ sources:
     accessed: 2026-12-17
     type: other
     independent: false
+  - title: "Llama 2: Open Foundation and Fine-Tuned Chat Models (Touvron et al., 2023，§2.2 架構配方：RMSNorm／SwiGLU／RoPE，大型號另用 GQA)"
+    url: https://arxiv.org/abs/2307.09288
+    accessed: 2026-12-29
+    type: article
+    independent: false
 reviewed:
   by: 阿文開原文查核（2026-12-17）；待使用者人工簽核，未簽核
   at: 2026-12-17
@@ -55,7 +60,7 @@ quality:
   level: L1
   fact_level: FU
   publishable: false
-updated: 2026-12-17
+updated: 2026-12-29
 ---
 
 # 從梯度下降到 minGPT：讀原始碼學 Transformer
@@ -80,7 +85,7 @@ minGPT 是 Karpathy 的 PyTorch GPT 教學重實作，作者以約 300 行描述
 
 minGPT 自 2023-01 起 semi-archived，作者明言新發展看重寫版 nanoGPT；nanoGPT 的 README 已於 2025-11 更新標示 **deprecated，後繼為 nanochat**。今天要訓練或讀新碼，入口已換，但 minGPT「最小可讀」的教學價值不變。
 
-現代架構與 minGPT 的差距（配方細節逐項一手來源未登記，屬 F3／FU，已移入附錄，不在主文作標準配置宣稱；主文只保留「骨架可讀、配方已變、入口換代」的限定結論）。
+現代架構與 minGPT 的差距（配方以 Llama 2 技術報告 §2.2 為一手錨點登記於 sources S9，跨家族普遍性未逐一核，屬 F3／FU，細節在附錄，不在主文作標準配置宣稱；主文只保留「骨架可讀、配方已變、入口換代」的限定結論）。
 
 ## 算例：一步梯度下降親手算（原創轉換）
 
@@ -122,7 +127,7 @@ for step in range(3):
 | minGPT 三檔分工、MIT 授權、2023-01 起 semi-archived | S1、S2 | F3（同一作者，嚴門降級） |
 | nanoGPT 2025-11 標示 deprecated、後繼 nanochat | S5、S8（同作者） | F3（同一作者，嚴門降級） |
 | 一步梯度下降算例數字（w=1→1.8→2.28；η=0.3 時 L=31.36） | 本頁原創手算，可複核 | F3（原創手算無第二機構，嚴門降級） |
-| 2026 年現代配方（RoPE／RMSNorm／SwiGLU／GQA 等）為常見取向 | 逐項一手來源未登記（見附錄） | F3／FU（已移附錄） |
+| 2026 年現代配方（RoPE／RMSNorm／SwiGLU／GQA 等）為常見取向 | S9 Llama 2 技術報告 §2.2（一手錨點；跨家族普遍性未逐一核，見附錄） | F3／FU（細節在附錄） |
 
 本附錄目的：保存查證過程；算例與程式片段為本頁原創示範，數字可手算複核。
 
@@ -143,11 +148,11 @@ for step in range(3):
 
 ### 現代配方對照（F3／FU，2026-12-17 自主文移入）
 
-現代差距的修正歸納（2026 年常見配方對照，非統一標準配置，各模型家族取捨不同）：learned 位置編碼換 RoPE、LayerNorm 換 RMSNorm、GELU 換 SwiGLU 類閘門 FFN、頭共享走向 GQA 以縮小 KV cache；MoE 是大模型常見選擇而非通則，MLA 是特定家族特徵。工程層另有混合精度、FlashAttention 與推論引擎。對照表加查證日期欄，配方會再變；上列是 2026 年的常見取向，不是所有模型都採用的標準配置。
+現代差距的修正歸納（2026 年常見配方對照，非統一標準配置，各模型家族取捨不同；一手錨點為 Llama 2 技術報告 §2.2 登記於 sources S9——pre-normalization 用 RMSNorm、SwiGLU 啟用、RoPE 位置編碼，大型號（34B／70B）另用 GQA）：learned 位置編碼換 RoPE、LayerNorm 換 RMSNorm、GELU 換 SwiGLU 類閘門 FFN、頭共享走向 GQA 以縮小 KV cache；MoE 是大模型常見選擇而非通則，MLA 是特定家族特徵。工程層另有混合精度、FlashAttention 與推論引擎。對照表加查證日期欄，配方會再變；上列是 2026 年的常見取向，不是所有模型都採用的標準配置。
 
 ### 未裁決清單（FU）
 
-- FU：2026 年現代配方對照的逐項一手來源（各模型技術報告）未逐一登記；回訪時補或維持「常見取向」的限定講法。
+- FU：2026 年現代配方對照已登記 Llama 2 一手錨點（S9），但各模型家族技術報告未逐一核，跨家族普遍性仍屬 FU；回訪時補或維持「常見取向」的限定講法。
 - FU：nanochat 後續版本變化快，現況段以 stale_after 為準回訪。
 
 ## 出處與回訪
@@ -155,6 +160,7 @@ for step in range(3):
 - Stanford CS230 梯度下降與反傳遞：https://cs230.stanford.edu/section/2/
 - CS231n 反傳遞筆記：https://cs231n.github.io/optimization-2/
 - nanochat（nanoGPT 後繼）：https://github.com/karpathy/nanochat
+- Llama 2 技術報告（現代配方一手錨點，§2.2）：https://arxiv.org/abs/2307.09288
 - 回訪（2027-01-17 前）：後繼 repo 狀態與現代配方對照；方法段與算例耐久。
 
 - minGPT 定位、半封存狀態與授權：repo README 原文（查證 2026-12-16）。

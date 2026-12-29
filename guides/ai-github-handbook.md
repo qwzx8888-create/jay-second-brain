@@ -55,7 +55,7 @@ quality:
   fact_level: F3
   publishable: false
 created: 2026-12-09
-updated: 2026-12-18
+updated: 2026-12-29
 ---
 
 # AI 與人協作 GitHub 指導手冊
@@ -151,7 +151,7 @@ AI 的 GitHub 連接器能力不等於 GitHub 本身：個案實測連接器不�
 | 貢獻前先讀指引檔 | [4] GitHub Docs | F1 |
 | Codespaces 為雲端環境、dev container 設定 | [5] GitHub 官方頁 | F1 |
 | 新手先學 commit／branch／PR 心智模型 | [6] 教學影片（僅標題／描述／章節核對） | F3，僅作學習路徑建議 |
-| CI 關卡組成與「CI 是底線」 | [7] 教學影片＋[8] 實作文章 | F2 |
+| CI 關卡組成與「CI 是底線」 | [7] 教學影片＋[8] 實作文章 | F3（[7] 與 [6] 同作者 independent: false，獨立發布者僅 [8] 一家，嚴門降級） |
 | Actions workflow 放 `.github/workflows/` | [8] 實作文章 | F3（單一機構，嚴門降級） |
 | CI 兩級、ruleset 取捨、留痕與全掃、工具邊界 | 本 repo 實作紀錄頁（2026-12-16～17 個案） | F3（自家紀錄，個案不作普遍宣稱） |
 
@@ -178,7 +178,7 @@ AI 的 GitHub 連接器能力不等於 GitHub 本身：個案實測連接器不�
 | 貢獻前先讀 README／CONTRIBUTING 等指引 | S4 | F1 |
 | Codespaces 為雲端託管開發環境、dev container 設定 | S5 | F1 |
 | 新手先建立 commit／branch／PR 心智模型（學習路徑建議） | S6 | F3（僅標題／描述／章節核對） |
-| CI 是底線而非品質保證、workflow 放 .github/workflows/ | S7、S8 | F2 |
+| CI 是底線而非品質保證、workflow 放 .github/workflows/ | S7、S8 | F3（S7 independent: false，獨立發布者僅 S8 一家，嚴門降級） |
 | 本 repo QUEST 狀態（CI／ruleset／安全三項／tag） | 本 repo CHANGELOG／index（非外部來源） | F3（自家紀錄，引用前查 repo 現況） |
 
 目的：保留 2026-12-12 研究的證據與矛盾，不讓研究過程冒充手冊知識。附錄主張未經主文等級查證者標 F3／FU。
