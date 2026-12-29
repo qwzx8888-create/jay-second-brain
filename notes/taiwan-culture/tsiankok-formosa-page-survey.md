@@ -247,6 +247,7 @@ Facebook 主頁為專業頁面型態，帳號 @tsiankok，2026-12-17 查閱追�
 - [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
 - [[notes/taiwan-culture/keelung-before-spanish|大雞籠：西班牙人來到之前的雞籠]]
 - [[notes/taiwan-culture/tea-gold-business-war|茶金的商戰與姜阿新]]
+- [[notes/taiwan-culture/nineteenth-century-martial-society-taiwan|19 世紀尚武社會論述（戰國福摩薩主張與留言反駁）]]
 
 反向連結待補清單（簽核 publishable 前清零，不擅自改其他篇）：
 
