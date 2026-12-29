@@ -65,7 +65,7 @@ quality:
   level: L1
   fact_level: F3
   publishable: false
-updated: 2026-12-17
+updated: 2026-12-29
 ---
 
 # LaMDA 意識爭議與圖靈測試的邊界
@@ -95,7 +95,7 @@ Butlin、Long 等 19 位作者 2023 年的報告由神經科學意識理論導�
 | 2022-01 | LaMDA 論文公開，談對話品質與安全微調 [LaMDA 論文][r3] | 原典，F1 |
 | 2022-06-11 | Washington Post 報導 Lemoine 主張 LaMDA 有知覺並被行政休假；Google 否認 [Times of Israel 轉述][lam1] | 媒體轉述雙方說法，F3（單一機構轉述，嚴門降級） |
 | 2022-06 | Lemoine 公開剪輯對話，自承跨多段聊天、提示經編輯 [Lemoine 原文存檔][r1] | 當事人材料，F3（軼事） |
-| 2022-07-22 | Google 解僱 Lemoine，稱主張「完全無根據」、理由為持續違反雇用與資料安全政策 [Engadget 引述 Google 聲明][r2]、[Times of Israel 轉述][lam1] | 兩家獨立媒體一致，F2 |
+| 2022-07-22 | Google 解僱 Lemoine，稱主張「完全無根據」、理由為持續違反雇用與資料安全政策 [Engadget 引述 Google 聲明][r2]、[Times of Israel 轉述][lam1] | 媒體報導（Times of Israel 為轉述、independent: false），F3（單一獨立發布者） |
 | 2023-05／2024-02-08 | Bard 改用 PaLM 2，其後更名 Gemini [Google 官方][r4]、[Google 官方][r5] | 官方公告，F1 |
 | 2026 | Jones 與 Bergen 三方圖靈測試（PNAS）與 Butlin 等指標報告期刊版（TiCS）刊出 [Jones & Bergen, PNAS 2026][r8]、[Butlin 等, TiCS 2026][r9] | 同儕審查，F1／F2 |
 
@@ -108,7 +108,7 @@ Butlin、Long 等 19 位作者 2023 年的報告由神經科學意識理論導�
 | claim | 來源編號 | 事實等級 |
 |---|---|---|
 | Lemoine 公開剪輯拼接對話、自承跨多段聊天與提示編輯 | S2 當事人材料 | F3（軼事） |
-| Google 稱主張「完全無根據」、解僱理由為違反雇用與資料安全政策 | S3 引述 Google 聲明、S10 轉述（independent: false） | F2 |
+| Google 稱主張「完全無根據」、解僱理由為違反雇用與資料安全政策 | S3 引述 Google 聲明、S10 轉述（independent: false） | F3（獨立發布者僅 S3 一家） |
 | LaMDA 為對話 Transformer 家族、論文談對話品質與安全微調 | S1 原始論文 | F1 |
 | Bard 2023-05 改用 PaLM 2、2024-02-08 更名 Gemini | S8、S9 Google 官方（S9 independent: false） | F1（官方） |
 | Lemoine 自承看法基於宗教信念、無科學判定框架 | S7 學術文獻引述 | F3（單一機構，嚴門降級） |
@@ -128,7 +128,7 @@ Butlin、Long 等 19 位作者 2023 年的報告由神經科學意識理論導�
 
 | 主張 | 一方說法（來源） | 另一方說法（來源） | F 等級與裁決 |
 |---|---|---|---|
-| LaMDA 有知覺、是人 | Lemoine 剪輯對話與公開主張 [r1] | Google 稱「完全無根據」 [r2][lam1] | 主張本身 F3（單一當事人、剪輯材料）；「無公認證據」為 F2，主文採證據狀態表述 |
+| LaMDA 有知覺、是人 | Lemoine 剪輯對話與公開主張 [r1] | Google 稱「完全無根據」 [r2][lam1] | 主張本身 F3（單一當事人、剪輯材料）；「無公認證據」為 F3（解僱聲明獨立發布者僅 S3 一家），主文採證據狀態表述 |
 | 通過圖靈測試等於有意識 | 通俗轉述常把 73% 講成通過 | Jones & Bergen 數字隨人設提示由 73% 降至 36% [r8] | 推論 F4（範疇錯誤）；數字本身 F1，須連條件引用 |
 | 現有 AI 皆非有意識 | Butlin 等結論現有系統皆非有意識 [r9] | 同文稱無明顯技術障礙、滿足指標不等於確定有意識 [r9] | F3（單一機構，嚴門降級），兩句並列，不壓成「已證明沒有」 |
 | ELIZA 效應解釋擬人化投射 | 本頁概念整理 | 未附一手文獻 | F3，只作概念標籤，不作關鍵結論 |

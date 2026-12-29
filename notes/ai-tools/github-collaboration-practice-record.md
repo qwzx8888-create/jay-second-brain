@@ -3,7 +3,33 @@ title: 兩個公開 repo 的 GitHub 安全與協作設定：一次實作紀錄
 type: guide
 aliases: []
 categories: [github, ai-tools, method]
-sources: []
+sources:
+  - title: jay-second-brain 公開 repo（index／CHANGELOG／Releases／ruleset protect-main 現況入口，本文實作對象之一）
+    url: https://github.com/ychuang1980517-bit/jay-second-brain
+    accessed: 2026-12-29
+    type: other
+    independent: true
+  - title: jay-muse-skills 公開 repo（本文實作對象之二，與 S1 同 owner，不計獨立）
+    url: https://github.com/ychuang1980517-bit/jay-muse-skills
+    accessed: 2026-12-29
+    type: other
+    independent: false
+  - title: "QUEST 闖關清單（維護者私人紀錄，Level 5／6／7／9 完成紀錄 2026-12-16～17，公開版不附連結；線索存私人區，不計獨立）"
+    url: null
+    url_status: withheld-private
+    private_queue_id: null
+    public_scope: unverified
+    accessed: 2026-12-18
+    type: other
+    independent: false
+  - title: "全庫審核報告（維護者私人紀錄，2026-12-17，含 PR 統計、429 紀錄、證據索引，公開版不附連結；線索存私人區，不計獨立）"
+    url: null
+    url_status: withheld-private
+    private_queue_id: null
+    public_scope: unverified
+    accessed: 2026-12-18
+    type: other
+    independent: false
 reviewed:
   by: 交叉查核 Claude、ChatGPT、Gemini（2026-12-17 publish_gate 第二關顧問驗證）
   at: 2026-12-17
@@ -16,7 +42,7 @@ quality:
   fact_level: F3
   publishable: false
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-29
 ---
 
 本文整理兩天內在公開 repo `jay-second-brain` 與 `jay-muse-skills` 上實際做過的 GitHub 協作補洞：CI、分支保護、安全設定、2FA、tag／Release、全庫審核與交叉簽。每一條都標明證據等級：**已實測**（親手做過並驗證）、**已查證**（開原文或設定頁確認）、**未證實**（做過但結果無法證明，或查不到）。查證紀錄與矛盾放附錄，不混入主文結論。
@@ -129,7 +155,7 @@ CI 設計分兩級，是這次最重要的取捨：
 
 - QUEST 闖關紀錄：維護者私人區的闖關清單（Level 5／6／7／9 完成紀錄，2026-12-16～17），公開版不附連結。
 - 全庫審核報告：維護者私人區審核報告（2026-12-17，含 PR 統計、429 紀錄、證據索引），公開版不附連結；關鍵數字已寫入主文並標證據等級。
-- 公開 repo 現況：jay-second-brain index 頁首（版本以該處為準）、CHANGELOG.md、Releases 頁 v2.6.0、ruleset protect-main 設定頁。
+- 公開 repo 現況：jay-second-brain index 頁首（版本以該處為準）、CHANGELOG.md、Releases 頁 v2.6.0、ruleset protect-main 設定頁（sources S1）；jay-muse-skills 公開 repo（sources S2，與 S1 同 owner 不計獨立）。上列兩筆私人紀錄登記為 withheld（sources S3、S4，private_queue_id 待填、不編造）。
 - 本文件為經驗整理，未經 publish_gate 兩關與人工簽核前不入公開 repo。
 
 相關頁：[[guides/ai-github-handbook|AI 與人協作 GitHub 指導手冊]]
