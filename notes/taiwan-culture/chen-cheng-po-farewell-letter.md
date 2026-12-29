@@ -223,3 +223,4 @@ updated: 2026-12-17
 - [[notes/taiwan-culture/228-folk-commemoration|二二八民間紀念]]
 - [[notes/taiwan-culture/march-8-reinforcements-keelung-1947|三月八日增援基隆]]
 - [[notes/taiwan-culture/lin-family-massacre-james-boag|林家血案與薄若格]]
+- [[notes/taiwan-culture/lu-pin-chin-farewell-letter-1947|盧鈵欽遺書要旨與嘉義三次公開處決]]
