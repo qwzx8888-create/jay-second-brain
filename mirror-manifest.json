@@ -478,6 +478,12 @@
    "mirrored_hash": "7d4a2380ea2b1ac7"
   },
   {
+   "path": "notes/taiwan-culture/japanese-era-rural-life-footage.md",
+   "owner": "mochi",
+   "notebook": "日治",
+   "status": "pending"
+  },
+  {
    "path": "notes/taiwan-culture/keelung-before-spanish.md",
    "owner": "mochi",
    "notebook": "史前與原住民",
@@ -744,6 +750,12 @@
    "mirrored_hash": "4edc58ccfc363ecc"
   },
   {
+   "path": "notes/taiwan-culture/nineteenth-century-martial-society-taiwan.md",
+   "owner": "mochi",
+   "notebook": "清治",
+   "status": "pending"
+  },
+  {
    "path": "notes/taiwan-culture/pingpu-intermarriage-yeh.md",
    "owner": "mochi",
    "notebook": "跨時期總覽",
@@ -945,6 +957,12 @@
    "notebook": "中華殖民(1945後)",
    "status": "mirrored",
    "mirrored_hash": "982aedcdc4aa80aa"
+  },
+  {
+   "path": "notes/taiwan-culture/yi-chin-chuan-tokyo-office.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "pending"
   },
   {
    "path": "purpose.md",
