@@ -283,3 +283,4 @@ updated: 2026-12-17
 - [[notes/taiwan-culture/untold-herstory-review|untold-herstory-review]]
 - [[notes/taiwan-culture/lithuania-taiwan-representative-office|lithuania-taiwan-representative-office]]
 - [[notes/taiwan-culture/wild-lily-first-night-1990|野百合首夜：1990 年 3 月 16 日中正紀念堂靜坐]]
+- [[notes/taiwan-culture/red-ball-tainan-ncku-nanrong-square|紅球臺南與成大南榕廣場命名爭議]]
