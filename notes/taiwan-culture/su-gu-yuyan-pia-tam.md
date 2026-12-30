@@ -4,38 +4,38 @@ type: synthesis
 aliases: []
 categories: [taiwan-culture, taigi]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
- url: https://facebook.com/100082855406463/posts/pfbid02uCmCCKsa8aa5WiPMnf5uuzffoEd3LzTy1UFyQg3vAfb6fnK4vk4WXd3Xxr9GWU1El/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 台語萌典「痟貪軁雞籠。」條目"
- url: "https://www.moedict.tw/'%E7%97%9F%E8%B2%AA%E8%BB%81%E9%9B%9E%E7%B1%A0%E3%80%82"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S2 教育部臺灣台語常用詞辭典（痟貪軁雞籠詞目與用例）"
- url: "https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=tai_su&tsha=%E9%9B%9E&iahbe=3&pitsoo=50"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S3 臺灣台語語料庫應用檢索系統（雞籠語料，教典／TATMOE／授權辭典）"
- url: "https://tggl.naer.edu.tw/corpora?text=%E9%9B%9E%E7%B1%A0&type=kanji"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
+    url: https://facebook.com/100082855406463/posts/pfbid02uCmCCKsa8aa5WiPMnf5uuzffoEd3LzTy1UFyQg3vAfb6fnK4vk4WXd3Xxr9GWU1El/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 台語萌典「痟貪軁雞籠。」條目"
+    url: "https://www.moedict.tw/'%E7%97%9F%E8%B2%AA%E8%BB%81%E9%9B%9E%E7%B1%A0%E3%80%82"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S2 教育部臺灣台語常用詞辭典（痟貪軁雞籠詞目與用例）"
+    url: "https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=tai_su&tsha=%E9%9B%9E&iahbe=3&pitsoo=50"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S3 臺灣台語語料庫應用檢索系統（雞籠語料，教典／TATMOE／授權辭典）"
+    url: "https://tggl.naer.edu.tw/corpora?text=%E9%9B%9E%E7%B1%A0&type=kanji"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30

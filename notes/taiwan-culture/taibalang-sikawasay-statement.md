@@ -4,32 +4,32 @@ type: synthesis
 aliases: []
 categories: [taiwan-history, taiwan-culture]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏部落聲明（原文未完成據珍藏title全文，公開貼文，僅作線索登記）"
- url: https://facebook.com/100094416798496/posts/pfbid022brFGbV9Hedf44BNnrYXMBiuuBwg7ZyqJcTzs9veGHRext4oK2z5jErPUfvcouUUl/
- public_scope: public
- accessed: 2026-12-29
- type: article
- independent: false
- - title: "S1 原住民族文獻第14輯太巴塱祖祠Kakita'an（發祥地Sak-sak-kay、太陽神子女遷徙傳說）"
- url: "https://alilin.cip.gov.tw/ebook/4479739898734bc46c79/files/basic-html/page297.html"
- accessed: 2026-12-30
- type: archive
- independent: true
- public_scope: public
- - title: "S2 原住民族文獻sikawasay儀式移動（原英子2005田野：組織階級soday至sakakaay、kawas、calay）"
- url: "https://alilin.cip.gov.tw/ebook/4479739898734bc46c79/files/basic-html/page20.html"
- accessed: 2026-12-30
- type: archive
- independent: false
- public_scope: public
+  - title: "S0 臉書珍藏部落聲明（原文未完成據珍藏title全文，公開貼文，僅作線索登記）"
+    url: https://facebook.com/100094416798496/posts/pfbid022brFGbV9Hedf44BNnrYXMBiuuBwg7ZyqJcTzs9veGHRext4oK2z5jErPUfvcouUUl/
+    public_scope: public
+    accessed: 2026-12-29
+    type: article
+    independent: false
+  - title: "S1 原住民族文獻第14輯太巴塱祖祠Kakita'an（發祥地Sak-sak-kay、太陽神子女遷徙傳說）"
+    url: "https://alilin.cip.gov.tw/ebook/4479739898734bc46c79/files/basic-html/page297.html"
+    accessed: 2026-12-30
+    type: archive
+    independent: true
+    public_scope: public
+  - title: "S2 原住民族文獻sikawasay儀式移動（原英子2005田野：組織階級soday至sakakaay、kawas、calay）"
+    url: "https://alilin.cip.gov.tw/ebook/4479739898734bc46c79/files/basic-html/page20.html"
+    accessed: 2026-12-30
+    type: archive
+    independent: false
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30
