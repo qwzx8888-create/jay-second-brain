@@ -77,3 +77,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 
 - [[notes/taiwan-culture/hua-ru-nu-cultural-framework|「華、儒、奴」文化枷鎖論述（歸屬層）]]
 - [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
+
+## 相關條目（反向連結補齊）
+
+- [[notes/taiwan-culture/do-not-feed-stray-dogs-cats|「不要餵流浪犬貓」主張分享（歸屬層）]]
+- [[notes/taiwan-culture/tsai-lai-speech-video-2019|2019 蔡賴初選期宣講影片分享（歸屬層）]]
