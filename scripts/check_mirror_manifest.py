@@ -7,9 +7,13 @@
 guides／second-brain-method），分類長大到 50 來源才開同類第二本。
 每本上限 50 來源（免費版 100 本，用好 5,000 來源）。
 
-真相是 mirror-manifest.json：每頁恰好一列，標 owner／notebook／
-status（pending|mirrored）／mirrored_hash。CI 擋三件事：
-1. repo 有頁、manifest 無列（漏分工）或 manifest 有列、repo 無頁（殭屍列）
+真相是內容頁；mirror-manifest.json 是衍生登記：每頁恰好一列，
+標 owner／notebook／status（pending|mirrored）／mirrored_hash。
+2026-12-30 使用者核可：新頁缺列降 WARN 不擋 merge（先 merge
+才有鏡像、回真相補列是先後死結），merge 後由
+scripts/autofill_mirror_manifest.py 自動補 pending 列，
+缺列數由每日 SYNC 追蹤。CI 仍擋：
+1. manifest 有列、repo 無頁（殭屍列）
 2. 同頁重複列（兩邊重工）
 3. 任一筆記本 >50 來源、或 owner 與分工規則不符
 status=mirrored 但檔案 hash 已變 = 鏡像過期，列 warning 不擋 CI，
@@ -66,7 +70,8 @@ def check() -> tuple[list[str], list[str]]:
             errors.append(f"{path}: manifest 重複 {n} 列（重工）")
     pages = set(repo_pages())
     for path in sorted(pages - set(paths)):
-        errors.append(f"{path}: 未列入 mirror-manifest（漏分工）")
+        warnings.append(f"{path}: 未列入 mirror-manifest"
+                        "（merge 後 autofill 補 pending 列，SYNC 追蹤）")
     for path in sorted(set(paths) - pages):
         errors.append(f"{path}: manifest 有列但 repo 無此頁（殭屍列）")
     for nb, n in Counter(e["notebook"] for e in entries).items():
