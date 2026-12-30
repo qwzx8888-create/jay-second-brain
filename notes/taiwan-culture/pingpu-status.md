@@ -4,50 +4,50 @@ type: synthesis
 aliases: []
 categories: [taiwan-history, taiwan-culture]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
- url: https://facebook.com/100005343641513/posts/pfbid0G5uSSMgWcYpDrvNZqy627LnjMkYoAahb7QwQrrXBU5wBVcSm72CS7QXVg1KDJAptl/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 原住民族文獻第53期熟註記卑親屬重登記釋憲（1947山地山胞、1956平地山胞登記、1957/1958/1959/1963補登記、熟註記例外可登記）"
- url: "https://alilin.cip.gov.tw/ebook/272383812106cdd30f20/files/basic-html/page344.html"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
- - title: "S2 葉高華平埔族群身分認定研究摘要（排除論對放棄論、山胞原為高砂族延續、1956普查兩萬餘人自稱平埔族卻未登記）"
- url: "https://toaj.stpi.niar.org.tw/index/journal/volume/article/4b1141f98b5ba094018b5be490900120"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
- - title: "S3 憲法法庭111年憲判字第17號判決摘要2022-10-28（南島語系民族均受保障、原住民身分法第2條違憲、3年內修法或另定特別法）"
- url: "https://cons.judicial.gov.tw/download/download.aspx?id=484789"
- accessed: 2026-12-30
- type: archive
- independent: true
- public_scope: public
- - title: "S4 原住民族委員會2025-10-17平埔原住民族群身分法三讀通過（民族認定要件、成員身分要件及登記程序）"
- url: "https://ncsd.ndc.gov.tw/Fore/News_detail/3249ed9d-0ca9-4d55-971c-38ed8e26f3f9"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S5 Taipei Times 2026-07-31行政院核定西拉雅族為第17個法定原住民族（平埔專法首例）"
- url: "https://www.taipeitimes.com/News/front/archives/2026/07/31/2003861685"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
+    url: https://facebook.com/100005343641513/posts/pfbid0G5uSSMgWcYpDrvNZqy627LnjMkYoAahb7QwQrrXBU5wBVcSm72CS7QXVg1KDJAptl/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 原住民族文獻第53期熟註記卑親屬重登記釋憲（1947山地山胞、1956平地山胞登記、1957/1958/1959/1963補登記、熟註記例外可登記）"
+    url: "https://alilin.cip.gov.tw/ebook/272383812106cdd30f20/files/basic-html/page344.html"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S2 葉高華平埔族群身分認定研究摘要（排除論對放棄論、山胞原為高砂族延續、1956普查兩萬餘人自稱平埔族卻未登記）"
+    url: "https://toaj.stpi.niar.org.tw/index/journal/volume/article/4b1141f98b5ba094018b5be490900120"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S3 憲法法庭111年憲判字第17號判決摘要2022-10-28（南島語系民族均受保障、原住民身分法第2條違憲、3年內修法或另定特別法）"
+    url: "https://cons.judicial.gov.tw/download/download.aspx?id=484789"
+    accessed: 2026-12-30
+    type: archive
+    independent: true
+    public_scope: public
+  - title: "S4 原住民族委員會2025-10-17平埔原住民族群身分法三讀通過（民族認定要件、成員身分要件及登記程序）"
+    url: "https://ncsd.ndc.gov.tw/Fore/News_detail/3249ed9d-0ca9-4d55-971c-38ed8e26f3f9"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S5 Taipei Times 2026-07-31行政院核定西拉雅族為第17個法定原住民族（平埔專法首例）"
+    url: "https://www.taipeitimes.com/News/front/archives/2026/07/31/2003861685"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30
