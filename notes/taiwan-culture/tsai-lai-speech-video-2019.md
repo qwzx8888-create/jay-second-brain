@@ -78,3 +78,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 未裁決清單（FU）
 
 - 原影片連結、宣講者與場合、逐字稿；留言回覆補讀。
+
+## 相關
+
+- [[notes/taiwan-culture/information-war-73-points|資訊戰 73 點長文轉分享（歸屬層）]]
+- [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]

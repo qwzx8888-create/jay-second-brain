@@ -4,62 +4,62 @@ type: synthesis
 aliases: []
 categories: [taiwan-history, taiwan-culture]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S1 nippon.com 2026年日本眾議院選舉結果分析（自民黨316席）"
- url: https://www.nippon.com/en/articles/-/19222
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S2 僑務委員會轉載中央社：《世紀血案》爭議與文化部長回應（2026-02-11）"
- url: https://www.ocac.gov.tw/OCAC/SubSites/Pages/Detail.aspx?site=875142bc-6845-4686-bc02-23d6d5dddc2d&nodeid=1986&pid=83572003
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S3 行政院人權及轉型正義處教材：柯旗化《新英文法》與兩度入獄"
- url: https://www.ey.gov.tw/File/C3FA737C35DFB50D/7c67b8e5-347b-476d-b16d-27daf5ed86fd?A=C
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S4 Taipei Times 丁窈窕與施水環白色恐怖專題（2021）"
- url: https://www.taipeitimes.com/News/feat/archives/2021/07/18/2003761034
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S5 Taiwan News 國家人權博物館白色恐怖口述：張常美與歐陽劍華（2026-12-23）"
- url: https://www.taiwannews.com.tw/news/6491955
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S6 German Law Journal（Cambridge）Oskar Gröning案與追訴時效分析"
- url: https://www.cambridge.org/core/journals/german-law-journal/article/300000-counts-of-aiding-and-abetting-murder/9F84BEB9DB7B8806FBA8248DC13747C4
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S7 Taipei Times 社論：盧修一1997年選前跪求支持蘇貞昌"
- url: https://www.taipeitimes.com/News/editorials/archives/2014/07/08/2003594593
- accessed: 2026-12-29
- type: article
- independent: false
- public_scope: public
- - title: "S8 起點貼文、附圖與留言（公開貼文，公開貼文，不計獨立）"
- url: https://facebook.com/772811806/posts/pfbid02WnQ39AF639YUUxCBco3fJThRwrfcTRL575Yncqakit9K4MZqwMaPi9qzFBMyygu1l/
- public_scope: public
- accessed: 2026-12-29
- type: other
- independent: false
+  - title: "S1 nippon.com 2026年日本眾議院選舉結果分析（自民黨316席）"
+    url: https://www.nippon.com/en/articles/-/19222
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S2 僑務委員會轉載中央社：《世紀血案》爭議與文化部長回應（2026-02-11）"
+    url: https://www.ocac.gov.tw/OCAC/SubSites/Pages/Detail.aspx?site=875142bc-6845-4686-bc02-23d6d5dddc2d&nodeid=1986&pid=83572003
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S3 行政院人權及轉型正義處教材：柯旗化《新英文法》與兩度入獄"
+    url: https://www.ey.gov.tw/File/C3FA737C35DFB50D/7c67b8e5-347b-476d-b16d-27daf5ed86fd?A=C
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S4 Taipei Times 丁窈窕與施水環白色恐怖專題（2021）"
+    url: https://www.taipeitimes.com/News/feat/archives/2021/07/18/2003761034
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S5 Taiwan News 國家人權博物館白色恐怖口述：張常美與歐陽劍華（2026-12-23）"
+    url: https://www.taiwannews.com.tw/news/6491955
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S6 German Law Journal（Cambridge）Oskar Gröning案與追訴時效分析"
+    url: https://www.cambridge.org/core/journals/german-law-journal/article/300000-counts-of-aiding-and-abetting-murder/9F84BEB9DB7B8806FBA8248DC13747C4
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S7 Taipei Times 社論：盧修一1997年選前跪求支持蘇貞昌"
+    url: https://www.taipeitimes.com/News/editorials/archives/2014/07/08/2003594593
+    accessed: 2026-12-29
+    type: article
+    independent: false
+    public_scope: public
+  - title: "S8 起點貼文、附圖與留言（公開貼文，公開貼文，不計獨立）"
+    url: https://facebook.com/772811806/posts/pfbid02WnQ39AF639YUUxCBco3fJThRwrfcTRL575Yncqakit9K4MZqwMaPi9qzFBMyygu1l/
+    public_scope: public
+    accessed: 2026-12-29
+    type: other
+    independent: false
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-29
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-29
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-29

@@ -4,50 +4,50 @@ type: synthesis
 aliases: []
 categories: [taiwan-history, taiwan-culture]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S1 金石堂書目《臺灣人的歷史：若林正丈拆解臺灣躊躇又持續變動的國族認同》"
- url: https://www.kingstone.com.tw/basic/2017330357764/
- accessed: 2026-12-29
- type: book
- independent: true
- public_scope: public
- - title: "S2 講談社《台湾の歴史》增補改題說明"
- url: https://news.kodansha.co.jp/books/10091
- accessed: 2026-12-29
- type: book
- independent: true
- public_scope: public
- - title: "S3 臺大出版中心《戰後臺灣政治史》書頁（七二年體制概念與作者背景）"
- url: https://press.ntu.edu.tw/tw/publish/show.php?act=book&refer=ntup_book00704&page=6&field=bpub
- accessed: 2026-12-29
- type: book
- independent: true
- public_scope: public
- - title: "S4 立法院議案關係文書（第七次修憲門檻條文）"
- url: https://ppg.ly.gov.tw/ppg/download/agenda1/02/pdf/08/07/16/LCEWA01_080716_00544.pdf
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S5 特殊的國與國關係（彙編條目，僅作線索對照，不計獨立）"
- url: https://zh.wikipedia.org/zh-hk/%E7%89%B9%E6%AE%8A%E7%9A%84%E5%9C%8B%E8%88%87%E5%9C%8B%E9%97%9C%E4%BF%82
- accessed: 2026-12-29
- type: other
- independent: false
- public_scope: public
- - title: "S6 起點貼文與留言（粉專公開貼文，粉專公開貼文，不計獨立）"
- url: https://facebook.com/100063527388078/posts/pfbid02p2KpfYxUM8b5JqnkZ17y7AGAGtkY57Scj4YXHApzCsuq7fKuWNmFBTuth2nifGnel/
- public_scope: public
- accessed: 2026-12-29
- type: other
- independent: false
+  - title: "S1 金石堂書目《臺灣人的歷史：若林正丈拆解臺灣躊躇又持續變動的國族認同》"
+    url: https://www.kingstone.com.tw/basic/2017330357764/
+    accessed: 2026-12-29
+    type: book
+    independent: true
+    public_scope: public
+  - title: "S2 講談社《台湾の歴史》增補改題說明"
+    url: https://news.kodansha.co.jp/books/10091
+    accessed: 2026-12-29
+    type: book
+    independent: true
+    public_scope: public
+  - title: "S3 臺大出版中心《戰後臺灣政治史》書頁（七二年體制概念與作者背景）"
+    url: https://press.ntu.edu.tw/tw/publish/show.php?act=book&refer=ntup_book00704&page=6&field=bpub
+    accessed: 2026-12-29
+    type: book
+    independent: true
+    public_scope: public
+  - title: "S4 立法院議案關係文書（第七次修憲門檻條文）"
+    url: https://ppg.ly.gov.tw/ppg/download/agenda1/02/pdf/08/07/16/LCEWA01_080716_00544.pdf
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S5 特殊的國與國關係（彙編條目，僅作線索對照，不計獨立）"
+    url: https://zh.wikipedia.org/zh-hk/%E7%89%B9%E6%AE%8A%E7%9A%84%E5%9C%8B%E8%88%87%E5%9C%8B%E9%97%9C%E4%BF%82
+    accessed: 2026-12-29
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S6 起點貼文與留言（粉專公開貼文，粉專公開貼文，不計獨立）"
+    url: https://facebook.com/100063527388078/posts/pfbid02p2KpfYxUM8b5JqnkZ17y7AGAGtkY57Scj4YXHApzCsuq7fKuWNmFBTuth2nifGnel/
+    public_scope: public
+    accessed: 2026-12-29
+    type: other
+    independent: false
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-29
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-29
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-29
