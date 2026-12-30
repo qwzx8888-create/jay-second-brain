@@ -112,3 +112,7 @@ updated: 2026-12-29
 
 - [[notes/taiwan-culture/place-name-changes-1920|臺灣地名變更對照（1920）]]
 - [[notes/taiwan-culture/taiwan-old-place-names-map|臺灣古地名地圖]]
+
+## 相關條目（反向連結補齊）
+
+- [[notes/taiwan-culture/tainan-illustrated-map-yamasakki|台南可愛地圖插畫轉分享（歸屬層）]]

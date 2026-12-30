@@ -84,3 +84,7 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 
 - [[notes/taiwan-culture/kinship-terms-chart|台灣人親族稱謂圖與留言討論（歸屬層）]]
 - [[notes/taiwan-culture/taigi-color-names|台語顏色名稱圖表與留言色名（歸屬層）]]
+
+## 相關條目（反向連結補齊）
+
+- [[notes/taiwan-culture/taigi-hanji-line-image|台文漢字 Line 序大圖「佮意罔鬥湠」（歸屬層）]]
