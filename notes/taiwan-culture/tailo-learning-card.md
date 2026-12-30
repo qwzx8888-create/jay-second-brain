@@ -72,3 +72,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 未裁決清單（FU）
 
 - 卡面逐字轉錄與拼寫核對；作者與授權；系列件數。
+
+## 相關
+
+- [[notes/taiwan-culture/taigisia-poj-teaching|台語社 POJ 教學與以台灣話講台灣史（歸屬層）]]
+- [[notes/taiwan-culture/taigi-romanization-vs-zhuyin-80-years|「台語拼音比注音早 80 年」主張查核（歸屬層）]]
