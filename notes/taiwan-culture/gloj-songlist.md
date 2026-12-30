@@ -4,44 +4,44 @@ type: synthesis
 aliases: []
 categories: [taiwan-history, taiwan-culture]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（粉專公開貼文，僅作線索登記）"
- url: https://facebook.com/100063469460005/posts/pfbid018EL4AK6iiWhhys7ZYdcngVwHf8pwzJrTZwoth3GWJGAj5vT8aLxB2K2Ls2p9smdl/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 二七部隊整理（1947-03-06干城集結約400人、謝雪紅總指揮鍾逸人隊長、命名紀念2月27日緝煙血案、飯丸後勤）"
- url: "https://taiwan.md/history/%E4%BA%8C%E4%B8%83%E9%83%A8%E9%9A%8A/"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S2 Taipei Times鍾逸人逝世報導（改名二七部隊紀念2月27日首名死者、糾正陳儀2月28日起點敘事）"
- url: "https://www.taipeitimes.com/News/taiwan/archives/2023/03/22/2003796537"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
- - title: "S3 關鍵評論網白恐時代之歌（珂拉琪〈萬千花蕊慈母悲哀〉2020、白色恐怖聯想與私書寫自述）"
- url: "https://www.thenewslens.com/article/16未完成0"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
- - title: "S4 行政院人權及轉型正義處運用指引（珂拉琪、閃靈等白恐題材歌曲教育素材）"
- url: "https://tjb.ey.gov.tw/File/F167F7E165783AD9/11ecd8a5-573d-416b-ab88-7ebe3403752a?A=C"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏貼文（粉專公開貼文，僅作線索登記）"
+    url: https://facebook.com/100063469460005/posts/pfbid018EL4AK6iiWhhys7ZYdcngVwHf8pwzJrTZwoth3GWJGAj5vT8aLxB2K2Ls2p9smdl/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 二七部隊整理（1947-03-06干城集結約400人、謝雪紅總指揮鍾逸人隊長、命名紀念2月27日緝煙血案、飯丸後勤）"
+    url: "https://taiwan.md/history/%E4%BA%8C%E4%B8%83%E9%83%A8%E9%9A%8A/"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S2 Taipei Times鍾逸人逝世報導（改名二七部隊紀念2月27日首名死者、糾正陳儀2月28日起點敘事）"
+    url: "https://www.taipeitimes.com/News/taiwan/archives/2023/03/22/2003796537"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S3 關鍵評論網白恐時代之歌（珂拉琪〈萬千花蕊慈母悲哀〉2020、白色恐怖聯想與私書寫自述）"
+    url: "https://www.thenewslens.com/article/16未完成0"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S4 行政院人權及轉型正義處運用指引（珂拉琪、閃靈等白恐題材歌曲教育素材）"
+    url: "https://tjb.ey.gov.tw/File/F167F7E165783AD9/11ecd8a5-573d-416b-ab88-7ebe3403752a?A=C"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30

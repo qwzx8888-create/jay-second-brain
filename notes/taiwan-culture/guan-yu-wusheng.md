@@ -4,62 +4,62 @@ type: synthesis
 aliases: []
 categories: [taiwan-history, taiwan-culture]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
- url: https://facebook.com/100000865406669/posts/pfbid02MewuJdHhJLat6RRVNHprbD7qQwMgW54tPYcYKBVL5qsnTbd9Y4JEKZD94ANG4sDgl/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 三國志卷三十六蜀書六關羽傳全文（正文離曹自述、裴注引蜀記求娶秦宜祿妻曹操自納羽心不自安）"
- url: "https://www.shidianguji.com/zh/book/HY2028/chapter/1knwz34ebnc4o"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S2 秦宜祿彙編（明帝紀裴注引魏氏春秋：關羽屢請杜氏、曹操自納、張飛殺秦宜祿；杜夫人生二子）"
- url: "https://zh.wikipedia.org/wiki/%E7%A7%A6%E5%AE%9C%E7%A5%BF"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S3 關羽信仰封號沿革彙編（明萬曆1614關聖帝君、清順治1652忠義神武關聖大帝、雍正1725武廟入祀典）"
- url: "https://zh.wikipedia.org/zh-hans/%E9%97%9C%E7%BE%BD%E4%BF%A1%E4%BB%B0"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S4 劉聲木苌楚斋续笔卷二（清人筆記主張明奉岳武穆為武聖、清改奉關壯繆，乾隆改諡忠義）"
- url: "https://www.shidianguji.com/book/CADAL02023327/chapter/1lmn4oyjjczyi"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S5 過五關斬六將彙編（三國演義第27回虛構情節、六將未載史料）"
- url: "https://zh.wikipedia.org/wiki/%E8%BF%87%E4%BA%94%E5%85%B3%E6%96%A9%E5%85%AD%E5%B0%86"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S6 行天宮彙編（恩主公信仰主神關聖帝君、1943行天堂、1968台北本宮落成、五聖恩主含岳飛）"
- url: "https://zh.wikipedia.org/wiki/%E8%A1%8C%E5%A4%A5%E5%AE%AE"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S7 東海大學圖書館館刊第26期關公夫人神格初考（裴注蜀記杜氏事建安3年198、關夫人無正史姓名）"
- url: "https://dcollection.lib.thu.edu.tw/wp-content/uploads/2024/12/%e7%ac%ac26%e6%9c%9f%e9%a4%a8%e5%88%8a26-33.pdf"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
+    url: https://facebook.com/100000865406669/posts/pfbid02MewuJdHhJLat6RRVNHprbD7qQwMgW54tPYcYKBVL5qsnTbd9Y4JEKZD94ANG4sDgl/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 三國志卷三十六蜀書六關羽傳全文（正文離曹自述、裴注引蜀記求娶秦宜祿妻曹操自納羽心不自安）"
+    url: "https://www.shidianguji.com/zh/book/HY2028/chapter/1knwz34ebnc4o"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S2 秦宜祿彙編（明帝紀裴注引魏氏春秋：關羽屢請杜氏、曹操自納、張飛殺秦宜祿；杜夫人生二子）"
+    url: "https://zh.wikipedia.org/wiki/%E7%A7%A6%E5%AE%9C%E7%A5%BF"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S3 關羽信仰封號沿革彙編（明萬曆1614關聖帝君、清順治1652忠義神武關聖大帝、雍正1725武廟入祀典）"
+    url: "https://zh.wikipedia.org/zh-hans/%E9%97%9C%E7%BE%BD%E4%BF%A1%E4%BB%B0"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S4 劉聲木苌楚斋续笔卷二（清人筆記主張明奉岳武穆為武聖、清改奉關壯繆，乾隆改諡忠義）"
+    url: "https://www.shidianguji.com/book/CADAL02023327/chapter/1lmn4oyjjczyi"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S5 過五關斬六將彙編（三國演義第27回虛構情節、六將未載史料）"
+    url: "https://zh.wikipedia.org/wiki/%E8%BF%87%E4%BA%94%E5%85%B3%E6%96%A9%E5%85%AD%E5%B0%86"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S6 行天宮彙編（恩主公信仰主神關聖帝君、1943行天堂、1968台北本宮落成、五聖恩主含岳飛）"
+    url: "https://zh.wikipedia.org/wiki/%E8%A1%8C%E5%A4%A5%E5%AE%AE"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S7 東海大學圖書館館刊第26期關公夫人神格初考（裴注蜀記杜氏事建安3年198、關夫人無正史姓名）"
+    url: "https://dcollection.lib.thu.edu.tw/wp-content/uploads/2024/12/%e7%ac%ac26%e6%9c%9f%e9%a4%a8%e5%88%8a26-33.pdf"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30
