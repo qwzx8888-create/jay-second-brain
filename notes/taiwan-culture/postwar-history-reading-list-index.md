@@ -91,3 +91,7 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 
 - [[notes/taiwan-culture/taiwan-history-reading-list-26|台灣史書單26本＋留言擴充（書目索引層）]]
 - [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
+
+## 相關條目（反向連結補齊）
+
+- [[notes/taiwan-culture/liberty-times-66-years-ago-taiwan-team|自由時報「66 年前台灣隊」回顧報導轉介（歸屬層）]]

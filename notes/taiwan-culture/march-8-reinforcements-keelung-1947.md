@@ -279,3 +279,7 @@ updated: 2026-12-29
 
 - [[notes/taiwan-culture/chiang-kai-shek-reassessment|chiang-kai-shek-reassessment]]
 - [[notes/taiwan-culture/chen-cheng-po-farewell-letter|chen-cheng-po-farewell-letter]]
+
+## 相關條目（反向連結補齊）
+
+- [[notes/taiwan-culture/lu-pin-chin-farewell-letter-1947|盧鈵欽遺書要旨與 1947 年嘉義火車站廣場三次公開處決（周婉窈主張層；遺書只自述整理）]]

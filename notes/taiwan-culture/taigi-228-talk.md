@@ -91,3 +91,7 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 相關
 
 - [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
+
+## 相關條目（反向連結補齊）
+
+- [[notes/taiwan-culture/li-qinan-taigi-poetry-video|李勤岸台語詩影片分享（歸屬層）]]
