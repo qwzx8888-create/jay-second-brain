@@ -4,44 +4,44 @@ type: synthesis
 aliases: []
 categories: [taiwan-history, taiwan-culture]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏轉貼（公開貼文，僅作線索登記）"
- url: https://facebook.com/1202863446/posts/pfbid0xT3PcwwC5Kk93aLu9D7PFaBj8Tn95sVQdB7KQ9rSGNh3dzW9EkqrovqAThsJyVREl/
- public_scope: public
- accessed: 2026-12-29
- type: article
- independent: false
- - title: "S1 臺大經濟系亮點（2024臺北國際書展大獎非小說首獎）"
- url: "https://ntuhighlights.ntu.edu.tw/News_Content_n_171094_s_233719.html"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S2 臺大開放式課程台灣經濟四百年（課程簡介至第28章雁行千里）"
- url: "https://ocw.aca.ntu.edu.tw/courses/111S207"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S3 人文島嶼吳聰敏數據看四百年經濟史（2023春山、四段分期、研究來源）"
- url: "https://humanityisland.nccu.edu.tw/wucongmin_a/"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
- - title: "S4 林文凱書評《台灣社會學》46期2023（春山2023年2月552頁、28章）"
- url: "https://www.ios.sinica.edu.tw/upload/completetext/20240522171442.pdf"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏轉貼（公開貼文，僅作線索登記）"
+    url: https://facebook.com/1202863446/posts/pfbid0xT3PcwwC5Kk93aLu9D7PFaBj8Tn95sVQdB7KQ9rSGNh3dzW9EkqrovqAThsJyVREl/
+    public_scope: public
+    accessed: 2026-12-29
+    type: article
+    independent: false
+  - title: "S1 臺大經濟系亮點（2024臺北國際書展大獎非小說首獎）"
+    url: "https://ntuhighlights.ntu.edu.tw/News_Content_n_171094_s_233719.html"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S2 臺大開放式課程台灣經濟四百年（課程簡介至第28章雁行千里）"
+    url: "https://ocw.aca.ntu.edu.tw/courses/111S207"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S3 人文島嶼吳聰敏數據看四百年經濟史（2023春山、四段分期、研究來源）"
+    url: "https://humanityisland.nccu.edu.tw/wucongmin_a/"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S4 林文凱書評《台灣社會學》46期2023（春山2023年2月552頁、28章）"
+    url: "https://www.ios.sinica.edu.tw/upload/completetext/20240522171442.pdf"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30

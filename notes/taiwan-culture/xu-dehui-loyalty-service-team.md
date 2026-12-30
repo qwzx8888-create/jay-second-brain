@@ -4,38 +4,38 @@ type: synthesis
 aliases: []
 categories: [taiwan-history]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏（粉專公開貼文，僅作線索登記）"
- url: https://facebook.com/100068485951246/posts/pfbid02VkSYYfFiXAxqiH5aYFvAbAiEYHBs9dciYhtXgsmeuNyG2paB4tX7arMop9Y2j2ytl/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 中研院研之有物特務專文（許德輝保密局通訊員化名高登進、滲透處委會、忠義服務隊總隊長、反間報告書，引林正慧研究）"
- url: "https://research.sinica.edu.tw/spy-special-agent-secret-228-transitional-justice/"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
- - title: "S2 報導者台北二二八專文（1947-03-03許德輝受命組忠義服務隊、林頂立特別行動隊）"
- url: "https://www.twreporter.org/a/photos-228-taipei-english"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
- - title: "S3 許德輝條目彙編（1907年生、義勇糾察隊1945年組織解散、忠義服務隊勒索事例、反間報告書）"
- url: "https://zh.wikipedia.org/wiki/%E8%A8%B1%E5%BE%B7%E8%BC%9D"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
+  - title: "S0 臉書珍藏（粉專公開貼文，僅作線索登記）"
+    url: https://facebook.com/100068485951246/posts/pfbid02VkSYYfFiXAxqiH5aYFvAbAiEYHBs9dciYhtXgsmeuNyG2paB4tX7arMop9Y2j2ytl/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 中研院研之有物特務專文（許德輝保密局通訊員化名高登進、滲透處委會、忠義服務隊總隊長、反間報告書，引林正慧研究）"
+    url: "https://research.sinica.edu.tw/spy-special-agent-secret-228-transitional-justice/"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S2 報導者台北二二八專文（1947-03-03許德輝受命組忠義服務隊、林頂立特別行動隊）"
+    url: "https://www.twreporter.org/a/photos-228-taipei-english"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S3 許德輝條目彙編（1907年生、義勇糾察隊1945年組織解散、忠義服務隊勒索事例、反間報告書）"
+    url: "https://zh.wikipedia.org/wiki/%E8%A8%B1%E5%BE%B7%E8%BC%9D"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30

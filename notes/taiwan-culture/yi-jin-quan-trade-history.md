@@ -4,38 +4,38 @@ type: synthesis
 aliases: []
 categories: [taiwan-history]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（粉專公開貼文，僅作線索登記）"
- url: https://facebook.com/100064602912959/posts/pfbid02PXHR3fz8ExBe93o5siZuBCMxFnjispFDgMm76KkA35RxEDhEPPFdbm1qe5NehdXol/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 東吳大學建校105年傑出校友簡介（易錦銓47級會計系、台泥財務主任、世貿中心台灣貿易代表兼遠東貿易中心東京辦事處主任、台經院東京研究所所長、紡拓會東京辦事處主任、經濟部科技顧問室高科技移轉中心主任）"
- url: "https://www.scu.edu.tw/alumni/mgz7/105/105elites.htm"
- accessed: 2026-12-30
- type: archive
- independent: true
- public_scope: public
- - title: "S2 台灣守護周刊第107期悼念文（2014-01-30，1928年生、2014-01-25辭世享壽85歲、1972台日斷交後赴日、漸凍症、未竟回憶錄）"
- url: "http://www.taiwanenews.com/doc/weekly107.pdf"
- accessed: 2026-12-30
- type: article
- independent: false
- public_scope: public
- - title: "S3 維基百科易錦銓條目（彙編，1928-2014-01-25、早稻田商學博士、1970-2008活躍、機構清單；引東吳校友與悼念文）"
- url: "https://zh.wikipedia.org/wiki/%E6%98%93%E9%8C%A6%E9%8A%93"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
+  - title: "S0 臉書珍藏貼文（粉專公開貼文，僅作線索登記）"
+    url: https://facebook.com/100064602912959/posts/pfbid02PXHR3fz8ExBe93o5siZuBCMxFnjispFDgMm76KkA35RxEDhEPPFdbm1qe5NehdXol/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 東吳大學建校105年傑出校友簡介（易錦銓47級會計系、台泥財務主任、世貿中心台灣貿易代表兼遠東貿易中心東京辦事處主任、台經院東京研究所所長、紡拓會東京辦事處主任、經濟部科技顧問室高科技移轉中心主任）"
+    url: "https://www.scu.edu.tw/alumni/mgz7/105/105elites.htm"
+    accessed: 2026-12-30
+    type: archive
+    independent: true
+    public_scope: public
+  - title: "S2 台灣守護周刊第107期悼念文（2014-01-30，1928年生、2014-01-25辭世享壽85歲、1972台日斷交後赴日、漸凍症、未竟回憶錄）"
+    url: "http://www.taiwanenews.com/doc/weekly107.pdf"
+    accessed: 2026-12-30
+    type: article
+    independent: false
+    public_scope: public
+  - title: "S3 維基百科易錦銓條目（彙編，1928-2014-01-25、早稻田商學博士、1970-2008活躍、機構清單；引東吳校友與悼念文）"
+    url: "https://zh.wikipedia.org/wiki/%E6%98%93%E9%8C%A6%E9%8A%93"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30
