@@ -4,32 +4,32 @@ type: synthesis
 aliases: []
 categories: [taiwan-history]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文兩則（起點貼文、起點貼文，粉專公開貼文，僅作線索登記）"
- url: https://facebook.com/100063748490386/posts/pfbid0i66YyCa7Q1jUW6m6uqCm1Ze7sjKa1KPhpvM8NnzpRXHDEEqVsvHBVEt9n6dDx8REl/
- public_scope: public
- accessed: 2026-12-29
- type: article
- independent: false
- - title: "S1 蔣渭水〈臨床講義〉1921知識營養不良診斷（Taiwan.md彙編，註立法院民主議政園區等）"
- url: "https://taiwan.md/history/awakening-taiwanese-identity-1920s/"
- accessed: 2026-12-29
- type: other
- independent: false
- public_scope: public
- - title: "S2 文化部中小學生讀物選介《餐桌上的臺灣史》書目頁（作者鞭神老師李廼澔）"
- url: "https://book.moc.gov.tw/book/new/books-detail/?id=25625"
- accessed: 2026-12-29
- type: archive
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏貼文兩則（起點貼文、起點貼文，粉專公開貼文，僅作線索登記）"
+    url: https://facebook.com/100063748490386/posts/pfbid0i66YyCa7Q1jUW6m6uqCm1Ze7sjKa1KPhpvM8NnzpRXHDEEqVsvHBVEt9n6dDx8REl/
+    public_scope: public
+    accessed: 2026-12-29
+    type: article
+    independent: false
+  - title: "S1 蔣渭水〈臨床講義〉1921知識營養不良診斷（Taiwan.md彙編，註立法院民主議政園區等）"
+    url: "https://taiwan.md/history/awakening-taiwanese-identity-1920s/"
+    accessed: 2026-12-29
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S2 文化部中小學生讀物選介《餐桌上的臺灣史》書目頁（作者鞭神老師李廼澔）"
+    url: "https://book.moc.gov.tw/book/new/books-detail/?id=25625"
+    accessed: 2026-12-29
+    type: archive
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-29
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-29
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-29

@@ -86,3 +86,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 未裁決清單（FU）
 
 - 26本＋留言擴充逐本開國家圖書館／出版社書目核作者出版社出版年絕版現況；長留言截斷續文與回覆串補讀；公開範圍核實。
+
+## 相關
+
+- [[notes/taiwan-culture/postwar-history-reading-list-index|戰後臺灣史研究彙整書單索引（書目索引層）]]
+- [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
