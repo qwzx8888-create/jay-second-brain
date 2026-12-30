@@ -38,6 +38,18 @@ sources:
     type: article
     independent: true
     public_scope: public
+  - title: "S5 GJ台灣網站首頁（prep連結補登記，回訪入口）"
+    url: "https://www.gjtaiwan.com"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S6 GJ台灣文章頁 p=72806（prep連結補登記）"
+    url: "https://www.gjtaiwan.com/new/?p=72806"
+    accessed: 2026-12-30
+    type: article
+    independent: false
+    public_scope: public
 reviewed:
   by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
   at: 2026-12-30

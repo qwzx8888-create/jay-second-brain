@@ -71,6 +71,12 @@ sources:
     accessed: 2026-12-17
     type: article
     independent: false
+  - title: "S13 英文維基Hsu Chung-hsin條目（prep連結補登記，彙編不計獨立）"
+    url: "https://en.wikipedia.org/wiki/Hsu_Chung-hsin"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
 reviewed:
   by: 五家交叉查核（Claude、ChatGPT、Gemini、Grok、Perplexity，2026-12-15 定稿，原始回答未存檔見附錄 A）並於 2026-12-17 開公開機構原文複核；整理：麻糬
   at: 2026-12-17
