@@ -21,7 +21,7 @@ reviewed:
 status: draft
 lang: zh-TW
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # 自稱日治時期農村生活錄影（待核，影像入口與判讀框架）
@@ -104,4 +104,5 @@ updated: 2026-12-29
 
 ## 相關
 
+- [[notes/taiwan-culture/old-life-films-1-7|台灣古早生活影片第 1–7 集（系列清單）]]
 - [[notes/taiwan-culture/place-name-changes-1920|鐵道部地名對照表與 1920 年地名改正]]
