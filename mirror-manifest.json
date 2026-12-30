@@ -1048,6 +1048,24 @@
    "owner": "mochi",
    "notebook": "跨時期總覽",
    "status": "pending"
+  },
+  {
+   "path": "notes/taiwan-culture/losin-watan-lin-rui-chang.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "pending"
+  },
+  {
+   "path": "notes/taiwan-culture/potato-to-taiwan.md",
+   "owner": "mochi",
+   "notebook": "荷西明鄭",
+   "status": "pending"
+  },
+  {
+   "path": "notes/taiwan-culture/wakabayashi-taiwan-identity-history.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "pending"
   }
  ]
 }
