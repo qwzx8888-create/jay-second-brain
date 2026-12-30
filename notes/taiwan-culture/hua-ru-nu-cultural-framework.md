@@ -86,3 +86,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 未裁決清單（FU）
 
 - 影片逐字稿與上傳日期、YouTube 留言補讀；框架在台灣基進等論述脈絡的先行使用；祭孔與倫理教材史料原文；公開範圍核實（個人貼文部分）。
+
+## 相關
+
+- [[notes/taiwan-culture/language-competition-oppression|語言自然競爭與壓迫——台客原母語論述（歸屬層）]]
+- [[notes/taiwan-culture/privilege-language-generations-debate|特權討論與華語社會本位／母語世代權力關係主張：群體概括主張的證據邊界（歸屬層）]]
