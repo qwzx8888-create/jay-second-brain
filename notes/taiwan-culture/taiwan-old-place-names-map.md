@@ -258,3 +258,7 @@ updated: 2026-12-29
 - [[notes/taiwan-culture/heritage-preservation-taiwan|heritage-preservation-taiwan]]
 - [[notes/taiwan-culture/keelung-before-spanish|keelung-before-spanish]]
 - [[notes/taiwan-culture/map-1894-qinggang-ao|map-1894-qinggang-ao]]
+
+## 相關條目（反向連結補齊）
+
+- [[notes/taiwan-culture/houjia-roundabout-tainan-history|後甲圓環演變主張（日治規劃說、東寧路與台1線改道、南紡車流；起源爭議 FU）]]
