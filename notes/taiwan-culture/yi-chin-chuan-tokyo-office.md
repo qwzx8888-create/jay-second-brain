@@ -113,3 +113,7 @@ updated: 2026-12-29
 ## 相關
 
 - [[notes/taiwan-culture/wu-tsung-min-taiwan-economy-400-years|吳聰敏台灣經濟四百年]]
+
+## 相關條目（反向連結補齊）
+
+- [[notes/taiwan-culture/formosa-plastics-science-park-critique|台塑起源、新竹科學園區與美援敘事批判（段震宇主張層；國家扶植與民間經營並存）]]
