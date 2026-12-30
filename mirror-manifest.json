@@ -1258,6 +1258,24 @@
    "owner": "mochi",
    "notebook": "中華殖民(1945後)",
    "status": "pending"
+  },
+  {
+   "path": "notes/taiwan-culture/kaohsiung-20y-video.md",
+   "owner": "mochi",
+   "notebook": "跨時期總覽",
+   "status": "pending"
+  },
+  {
+   "path": "notes/taiwan-culture/kaohsiung-museum-228.md",
+   "owner": "mochi",
+   "notebook": "日治",
+   "status": "pending"
+  },
+  {
+   "path": "notes/taiwan-culture/lalakus-gao-yisheng.md",
+   "owner": "mochi",
+   "notebook": "日治",
+   "status": "pending"
   }
  ]
 }
