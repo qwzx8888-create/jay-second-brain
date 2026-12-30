@@ -4,44 +4,44 @@ type: synthesis
 aliases: []
 categories: [taiwan-history]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S1 歐素瑛〈四六事件對臺灣大學之衝擊〉臺灣學研究12期（2011）"
- url: https://wwwacc.ntl.edu.tw/public/Attachment/112269543758.pdf
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S2 陳翠蓮〈白色恐怖時期的臺大校長傅斯年（1949-1950）〉臺大歷史學報62期摘要（2018）"
- url: https://toaj.stpi.niar.org.tw/journals/4b1141f97ce46933017ce469b64000a5/issues/4b1141f984364572018437597d2b000d/articles/4b1141f984364572018437a8fd11003b
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S3 臺大出版中心《四六事件與臺灣大學》書頁（陳翠蓮、李鎧揚，2017）"
- url: https://press.ntu.edu.tw/en/publish/show.php?act=book&refer=ntup_book01010&page=1&field=bpub
- accessed: 2026-12-29
- type: book
- independent: true
- public_scope: public
- - title: "S4 傅斯年（彙編條目，僅作線索對照，不計獨立）"
- url: https://zh.wikipedia.org/wiki/%E5%82%85%E6%96%AF%E5%B9%B4
- accessed: 2026-12-29
- type: other
- independent: false
- public_scope: public
- - title: "S5 起點貼文與留言（公開貼文，公開貼文，不計獨立）"
- url: https://facebook.com/1833594957/posts/pfbid032qcJ2ugaqC4KQFnBLhtujeSrFS2mQrVV2kDYPNv7Q6QaJEz2ot473i5L7RPSCvaAl/
- public_scope: public
- accessed: 2026-12-29
- type: other
- independent: false
+  - title: "S1 歐素瑛〈四六事件對臺灣大學之衝擊〉臺灣學研究12期（2011）"
+    url: https://wwwacc.ntl.edu.tw/public/Attachment/112269543758.pdf
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S2 陳翠蓮〈白色恐怖時期的臺大校長傅斯年（1949-1950）〉臺大歷史學報62期摘要（2018）"
+    url: https://toaj.stpi.niar.org.tw/journals/4b1141f97ce46933017ce469b64000a5/issues/4b1141f984364572018437597d2b000d/articles/4b1141f984364572018437a8fd11003b
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S3 臺大出版中心《四六事件與臺灣大學》書頁（陳翠蓮、李鎧揚，2017）"
+    url: https://press.ntu.edu.tw/en/publish/show.php?act=book&refer=ntup_book01010&page=1&field=bpub
+    accessed: 2026-12-29
+    type: book
+    independent: true
+    public_scope: public
+  - title: "S4 傅斯年（彙編條目，僅作線索對照，不計獨立）"
+    url: https://zh.wikipedia.org/wiki/%E5%82%85%E6%96%AF%E5%B9%B4
+    accessed: 2026-12-29
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S5 起點貼文與留言（公開貼文，公開貼文，不計獨立）"
+    url: https://facebook.com/1833594957/posts/pfbid032qcJ2ugaqC4KQFnBLhtujeSrFS2mQrVV2kDYPNv7Q6QaJEz2ot473i5L7RPSCvaAl/
+    public_scope: public
+    accessed: 2026-12-29
+    type: other
+    independent: false
 reviewed:
- by: AI團隊查核（OpenAI、Nemotron、Copilot 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-29
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Nemotron、Copilot 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-29
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-29

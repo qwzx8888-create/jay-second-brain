@@ -4,50 +4,50 @@ type: synthesis
 aliases: []
 categories: [taiwan-culture, taigi]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
- url: https://facebook.com/1124724010/posts/pfbid036EQVr7iTkgtUEMoSJ9GHyMBSkeJa2Wb7zujBqFkvzBYDqoaDmCwg3u1icVrhcCuyl/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 臺南市政府文化局出版品資訊網《好話一牛車—臺灣勸世四句聯》書籍頁"
- url: "http://publications.culture.tainan.gov.tw/index.php?inter=publication&did=1530&page=4"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S2 臺南市政府「台南奇人帶路」系列報導27—龍崎草地博士林仙化（2025-09-05）"
- url: "https://www.tainan.gov.tw/News_Content.aspx?n=13370&sms=9748&s=8766492"
- accessed: 2026-12-30
- type: article
- independent: false
- public_scope: public
- - title: "S3 教育部臺灣台語常用詞辭典「四句聯」詞條"
- url: "https://sutian.moe.edu.tw/und-hani/tshiau/?lui=tai_su&tsha=%E5%9B%9B%E5%8F%A5%E8%81%AF"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S4 歌子戲載體【七字調】（歌謠）之探討（國立臺灣戲曲學院）"
- url: "https://rb009.tcpa.edu.tw/var/file/5/1005/img/547/13-1.pdf"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
- - title: "S5 博客來《好話一牛車：臺灣勸世四句聯》商品頁"
- url: "https://www.books.com.tw/products/0010912916"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
+    url: https://facebook.com/1124724010/posts/pfbid036EQVr7iTkgtUEMoSJ9GHyMBSkeJa2Wb7zujBqFkvzBYDqoaDmCwg3u1icVrhcCuyl/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 臺南市政府文化局出版品資訊網《好話一牛車—臺灣勸世四句聯》書籍頁"
+    url: "http://publications.culture.tainan.gov.tw/index.php?inter=publication&did=1530&page=4"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S2 臺南市政府「台南奇人帶路」系列報導27—龍崎草地博士林仙化（2025-09-05）"
+    url: "https://www.tainan.gov.tw/News_Content.aspx?n=13370&sms=9748&s=8766492"
+    accessed: 2026-12-30
+    type: article
+    independent: false
+    public_scope: public
+  - title: "S3 教育部臺灣台語常用詞辭典「四句聯」詞條"
+    url: "https://sutian.moe.edu.tw/und-hani/tshiau/?lui=tai_su&tsha=%E5%9B%9B%E5%8F%A5%E8%81%AF"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S4 歌子戲載體【七字調】（歌謠）之探討（國立臺灣戲曲學院）"
+    url: "https://rb009.tcpa.edu.tw/var/file/5/1005/img/547/13-1.pdf"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S5 博客來《好話一牛車：臺灣勸世四句聯》商品頁"
+    url: "https://www.books.com.tw/products/0010912916"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30
