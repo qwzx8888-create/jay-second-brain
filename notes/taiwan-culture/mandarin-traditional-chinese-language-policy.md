@@ -268,3 +268,8 @@ updated: 2026-12-17
 
 - [[notes/taiwan-culture/hu-ren-dou|hu-ren-dou]]
 - [[notes/taiwan-culture/lin-panlong-taiwan-classics|lin-panlong-taiwan-classics]]
+
+## 相關條目（反向連結補齊）
+
+- [[notes/taiwan-culture/taiwan-folk-song-post-folk-era|民歌與「後民歌時代」論述（體制「斷」主張、邱晨與 1949–1975；非正式定名）]]
+- [[notes/taiwan-culture/taiwan-miracle-taigi-decline|台灣奇蹟反諷與台語衰退（周婉窈主張層；表演場域、萬年國會與批示死刑數字 FU）]]
