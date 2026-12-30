@@ -4,50 +4,50 @@ type: synthesis
 aliases: []
 categories: [taiwan-history]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏連結型（公開貼文分享之原文連結，僅作線索登記）"
- url: https://www.thenewslens.com/article/37774
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 關鍵評論網轉載雪羊視界原文（2016-03-11刊、十二大林場、4456萬對663萬立方公尺引李根政、嵐山1952-1989）"
- url: "https://www.thenewslens.com/article/37774"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
- - title: "S2 林務局台灣林業期刊專題（1912-45立木處分1734萬立方公尺、1946-89伐採4815萬、年均比較與政策評審）"
- url: "https://www.forest.gov.tw/MagazineFile/5073"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S3 林業保育署新竹分署林產處分頁（民國35-78年伐採382909公頃、立木4765萬立方公尺、1992年起禁伐天然林）"
- url: "https://hsinchu.forest.gov.tw/0000055"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S4 Taipei Times竹東林業專文（1964年引進McCulloch鏈鋸、1976改革方案、1985禁伐天然林）"
- url: "https://www.taipeitimes.com/News/feat/archives/2025/06/01/2003837841"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
- - title: "S5 嘉義分署阿里山歷史影像（日治初期無鏈鋸、人力斧鋸伐木）"
- url: "http://chiayi.forest.gov.tw/0000664"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
+  - title: "S0 臉書珍藏連結型（公開貼文分享之原文連結，僅作線索登記）"
+    url: https://www.thenewslens.com/article/37774
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 關鍵評論網轉載雪羊視界原文（2016-03-11刊、十二大林場、4456萬對663萬立方公尺引李根政、嵐山1952-1989）"
+    url: "https://www.thenewslens.com/article/37774"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S2 林務局台灣林業期刊專題（1912-45立木處分1734萬立方公尺、1946-89伐採4815萬、年均比較與政策評審）"
+    url: "https://www.forest.gov.tw/MagazineFile/5073"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S3 林業保育署新竹分署林產處分頁（民國35-78年伐採382909公頃、立木4765萬立方公尺、1992年起禁伐天然林）"
+    url: "https://hsinchu.forest.gov.tw/0000055"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S4 Taipei Times竹東林業專文（1964年引進McCulloch鏈鋸、1976改革方案、1985禁伐天然林）"
+    url: "https://www.taipeitimes.com/News/feat/archives/2025/06/01/2003837841"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S5 嘉義分署阿里山歷史影像（日治初期無鏈鋸、人力斧鋸伐木）"
+    url: "http://chiayi.forest.gov.tw/0000664"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30
