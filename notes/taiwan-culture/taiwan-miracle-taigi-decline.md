@@ -14,6 +14,12 @@ sources:
     type: other
     independent: false
     public_scope: public
+  - title: "S2 Cho Kang-a Lang網站（prep連結補登記，回訪入口）"
+    url: "https://cho-kang-a-lang.github.io/"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
 reviewed:
   by: 麻糬編譯查核（2026-12-29 開公開原文核對公開範圍、貼文時間與留言數；前期查核四家、Gemini 額度跳過，原始回答未存檔見附錄）
   at: 2026-12-29
