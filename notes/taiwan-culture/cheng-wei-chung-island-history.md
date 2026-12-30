@@ -4,38 +4,38 @@ type: synthesis
 aliases: []
 categories: [taiwan-history]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
- url: https://facebook.com/1724338318/posts/pfbid0eDzoTKraPDUs4R2Gnn7mDPSFC7itZtfzbA1GHYw7kdUuzKSojXU9wJX9W4U1eRbJl/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 中央研究院臺灣史研究所鄭維中專任研究人員頁（萊頓大學歷史學博士2012、專長東亞海洋史與早期臺灣史、2023《島嶼歷史超展開》春山出版社349頁）"
- url: "https://www.ith.sinica.edu.tw/members_faculty_look.php?l=c&no=3&id=473&page=1&ps=15"
- accessed: 2026-12-30
- type: archive
- independent: true
- public_scope: public
- - title: "S2 博客來書目頁（春山出版2023-08-01、ISBN 9786267236420、352頁、七章目錄與導論節錄、春山臺灣講座首作）"
- url: "https://www.books.com.tw/products/0010962630?loc=P_0002_070"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S3 維基百科鄭清和議條目（彙編，1662-1683十次和議、1678歸還海澄、1679共同管理海澄、1680海澄通商互市爭點）"
- url: "https://zh.wikipedia.org/wiki/%E9%84%AD%E6%B8%85%E5%92%8C%E8%AD%B0"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
+  - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
+    url: https://facebook.com/1724338318/posts/pfbid0eDzoTKraPDUs4R2Gnn7mDPSFC7itZtfzbA1GHYw7kdUuzKSojXU9wJX9W4U1eRbJl/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 中央研究院臺灣史研究所鄭維中專任研究人員頁（萊頓大學歷史學博士2012、專長東亞海洋史與早期臺灣史、2023《島嶼歷史超展開》春山出版社349頁）"
+    url: "https://www.ith.sinica.edu.tw/members_faculty_look.php?l=c&no=3&id=473&page=1&ps=15"
+    accessed: 2026-12-30
+    type: archive
+    independent: true
+    public_scope: public
+  - title: "S2 博客來書目頁（春山出版2023-08-01、ISBN 9786267236420、352頁、七章目錄與導論節錄、春山臺灣講座首作）"
+    url: "https://www.books.com.tw/products/0010962630?loc=P_0002_070"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S3 維基百科鄭清和議條目（彙編，1662-1683十次和議、1678歸還海澄、1679共同管理海澄、1680海澄通商互市爭點）"
+    url: "https://zh.wikipedia.org/wiki/%E9%84%AD%E6%B8%85%E5%92%8C%E8%AD%B0"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30

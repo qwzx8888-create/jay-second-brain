@@ -79,3 +79,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 未裁決清單（FU）
 
 - 分享本體逐字與所指事件；2015 懷錶事件原文核對；吉祥成語傳入史文獻。
+
+## 相關
+
+- [[notes/taiwan-culture/qixi-women-children-festival|七夕是台灣的「婦幼節」主張與七娘媽習俗（歸屬層）]]
+- [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]

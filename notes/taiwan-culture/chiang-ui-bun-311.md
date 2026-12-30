@@ -4,50 +4,50 @@ type: synthesis
 aliases: []
 categories: [taiwan-history, taiwan-culture]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
- url: https://facebook.com/100000658454093/posts/pfbid0KncRbZrKx2fjhjepXdnnj6z6RpEsqeSYtd88e4kNV6CSPaEZ39v9EDmpT2uB8kNSl/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 二二八事件紀念基金會林茂生（1947-03-11上午武裝人員以校長約談為由帶走後失蹤）"
- url: "https://www.taiwan-history.org.tw/onlineexhibitdetailus/25"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S2 成大台語測驗中心二二八民俗活動頁（311台灣教師節／314台灣詩人節倡議、魷魚粥源於李瑞漢家屬紀念、活動持續十多年、主辦協辦名單）"
- url: "https://ctlt.twl.ncku.edu.tw/taiwan/taiwan-history/"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S3 臺南市政府二二八追思會（安平區二二八紀念公園、建平路1號）"
- url: "https://www.tainan.gov.tw/News_Content.aspx?n=13371&s=7748252"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S4 臺南市二二八紀念碑彙編（安平區二二八紀念公園、1993年開工、1995-02-28揭幕、座標）"
- url: "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8D%97%E5%B8%82%E4%BA%8C%E4%BA%8C%E5%85%AB%E7%BA%80%E5%BF%B5%E7%A2%91"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S5 淡江時報蔣為文（成大台文系主任、推展臺語30年獲台語文教育貢獻獎、台語文社創社）"
- url: "https://tkutimes.az.tku.edu.tw/fpdf/54136.pdf"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
+    url: https://facebook.com/100000658454093/posts/pfbid0KncRbZrKx2fjhjepXdnnj6z6RpEsqeSYtd88e4kNV6CSPaEZ39v9EDmpT2uB8kNSl/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 二二八事件紀念基金會林茂生（1947-03-11上午武裝人員以校長約談為由帶走後失蹤）"
+    url: "https://www.taiwan-history.org.tw/onlineexhibitdetailus/25"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S2 成大台語測驗中心二二八民俗活動頁（311台灣教師節／314台灣詩人節倡議、魷魚粥源於李瑞漢家屬紀念、活動持續十多年、主辦協辦名單）"
+    url: "https://ctlt.twl.ncku.edu.tw/taiwan/taiwan-history/"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S3 臺南市政府二二八追思會（安平區二二八紀念公園、建平路1號）"
+    url: "https://www.tainan.gov.tw/News_Content.aspx?n=13371&s=7748252"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S4 臺南市二二八紀念碑彙編（安平區二二八紀念公園、1993年開工、1995-02-28揭幕、座標）"
+    url: "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8D%97%E5%B8%82%E4%BA%8C%E4%BA%8C%E5%85%AB%E7%BA%80%E5%BF%B5%E7%A2%91"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S5 淡江時報蔣為文（成大台文系主任、推展臺語30年獲台語文教育貢獻獎、台語文社創社）"
+    url: "https://tkutimes.az.tku.edu.tw/fpdf/54136.pdf"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30
