@@ -4,44 +4,44 @@ type: synthesis
 aliases: []
 categories: [taiwan-history]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏粉專貼文（粉專公開貼文，僅作線索登記）"
- url: https://facebook.com/100076044584967/posts/pfbid0yGL4wU6WDY6GodujJtick3gsjf5mi2Nmg8Au8x4qyGDBJpV7hktedQ2PVvsBgszSl/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 影想文化藝術基金會白團在大陸與台灣的活動全文（三階段1949-1952／1952-1964／1965-1969、光計畫、人員削減）"
- url: "https://www.imageandimagine.org.tw/post/白團在大陸與台灣的活動"
- accessed: 2026-12-30
- type: article
- independent: false
- public_scope: public
- - title: "S2 國防部回顧1950至1970年美日德軍事顧問團研究（岡村寧次推薦、白鴻亮1949-11-01抵台、圓山軍官訓練團、實踐學社至1969年底）"
- url: "https://www.mnd.gov.tw/NewUpload/202204/p55-71%E6%88%911950_402165.pdf"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
- - title: "S3 國防部八二三砲戰後白團對金門視察報告研究（1959年2月起四次視察、蔣中正親批）"
- url: "https://www.mnd.gov.tw/NewUpload/201808/P11-29_155827.pdf"
- accessed: 2026-12-30
- type: article
- independent: false
- public_scope: public
- - title: "S4 Taipei Times白團專題（富田直亮化名白鴻亮1949-11-01抵台、岡村寧次為組團關鍵人物、留台至1968年前後）"
- url: "https://www.taipeitimes.com/News/feat/archives/2018/10/28/2003703179"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏粉專貼文（粉專公開貼文，僅作線索登記）"
+    url: https://facebook.com/100076044584967/posts/pfbid0yGL4wU6WDY6GodujJtick3gsjf5mi2Nmg8Au8x4qyGDBJpV7hktedQ2PVvsBgszSl/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 影想文化藝術基金會白團在大陸與台灣的活動全文（三階段1949-1952／1952-1964／1965-1969、光計畫、人員削減）"
+    url: "https://www.imageandimagine.org.tw/post/白團在大陸與台灣的活動"
+    accessed: 2026-12-30
+    type: article
+    independent: false
+    public_scope: public
+  - title: "S2 國防部回顧1950至1970年美日德軍事顧問團研究（岡村寧次推薦、白鴻亮1949-11-01抵台、圓山軍官訓練團、實踐學社至1969年底）"
+    url: "https://www.mnd.gov.tw/NewUpload/202204/p55-71%E6%88%911950_402165.pdf"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S3 國防部八二三砲戰後白團對金門視察報告研究（1959年2月起四次視察、蔣中正親批）"
+    url: "https://www.mnd.gov.tw/NewUpload/201808/P11-29_155827.pdf"
+    accessed: 2026-12-30
+    type: article
+    independent: false
+    public_scope: public
+  - title: "S4 Taipei Times白團專題（富田直亮化名白鴻亮1949-11-01抵台、岡村寧次為組團關鍵人物、留台至1968年前後）"
+    url: "https://www.taipeitimes.com/News/feat/archives/2018/10/28/2003703179"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30
