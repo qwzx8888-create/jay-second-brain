@@ -4,38 +4,38 @@ type: synthesis
 aliases: []
 categories: [taiwan-history]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S1 林蘭芳〈戰後初期資源委員會對台電之接收（1945–1952）〉中研院近代史研究所集刊79期"
- url: https://www.mh.sinica.edu.tw/MHDocument/PublicationDetail/PublicationDetail_1515.pdf
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S2 孫運璿（彙編條目，僅作線索對照，不計獨立）"
- url: https://zh.wikipedia.org/wiki/%E5%AD%AB%E9%81%8B%E7%92%BF
- accessed: 2026-12-29
- type: other
- independent: false
- public_scope: public
- - title: "S3 大觀發電廠大觀一廠（彙編條目，僅作線索對照，不計獨立）"
- url: https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%A7%80%E7%99%BB%E9%9B%BB%E5%BB%A0%E5%A4%A7%E8%A7%80%E4%B8%80%E5%BB%A0
- accessed: 2026-12-29
- type: other
- independent: false
- public_scope: public
- - title: "S4 起點貼文與留言（公開貼文，公開貼文，不計獨立）"
- url: https://facebook.com/1642162420/posts/pfbid01BWMYExLZvZyZJKp5PHfHaX2i4qKGfqfttwnAm19vQG3D27DK88Q8Xm5eHMKrkgMl/
- public_scope: public
- accessed: 2026-12-29
- type: other
- independent: false
+  - title: "S1 林蘭芳〈戰後初期資源委員會對台電之接收（1945–1952）〉中研院近代史研究所集刊79期"
+    url: https://www.mh.sinica.edu.tw/MHDocument/PublicationDetail/PublicationDetail_1515.pdf
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S2 孫運璿（彙編條目，僅作線索對照，不計獨立）"
+    url: https://zh.wikipedia.org/wiki/%E5%AD%AB%E9%81%8B%E7%92%BF
+    accessed: 2026-12-29
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S3 大觀發電廠大觀一廠（彙編條目，僅作線索對照，不計獨立）"
+    url: https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%A7%80%E7%99%BB%E9%9B%BB%E5%BB%A0%E5%A4%A7%E8%A7%80%E4%B8%80%E5%BB%A0
+    accessed: 2026-12-29
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S4 起點貼文與留言（公開貼文，公開貼文，不計獨立）"
+    url: https://facebook.com/1642162420/posts/pfbid01BWMYExLZvZyZJKp5PHfHaX2i4qKGfqfttwnAm19vQG3D27DK88Q8Xm5eHMKrkgMl/
+    public_scope: public
+    accessed: 2026-12-29
+    type: other
+    independent: false
 reviewed:
- by: AI團隊查核（OpenAI、Google、Nemotron 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-29
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Google、Nemotron 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-29
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-29
