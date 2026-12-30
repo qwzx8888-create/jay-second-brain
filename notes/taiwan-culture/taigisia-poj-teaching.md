@@ -79,3 +79,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 未裁決清單（FU）
 
 - 教學本體逐字轉錄與作者、出處連結；社團全名與系列盤點；與 118／119 合併裁決。
+
+## 相關
+
+- [[notes/taiwan-culture/taigi-romanization-vs-zhuyin-80-years|「台語拼音比注音早 80 年」主張查核（歸屬層）]]
+- [[notes/taiwan-culture/ayong-romanization-course|阿勇台語「線頂羅馬字」課程（歸屬層）]]
