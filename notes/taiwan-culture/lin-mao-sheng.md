@@ -4,52 +4,52 @@ type: entity
 aliases: [Lin Mosei]
 categories: [taiwan-history, taiwan-culture]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 status: draft
 lang: zh-TW
 created: 2026-12-29
 updated: 2026-12-30
 sources:
- - title: "S0 臉書公開貼文（僅作線索登記）"
-   url: https://facebook.com/1413136746/posts/pfbid0WjtQoinS7aATEttAi9dC7LspLatJPjC786xcxhuuA4xKycMKy2pqn6a3BAs1FhExl/
-   public_scope: public
-   accessed: 2026-12-30
-   type: article
-   independent: true
-   public_scope: public
-   independent: false
- - title: "S1 臺灣記憶「林茂生(臺南人)」臺灣歷史人物小傳"
- url: https://tm.ncl.edu.tw/article?u=016_002_0000293722&lang=chn
- accessed: 2026-12-29
- type: archive
-   independent: true
-   public_scope: public
- - title: "S2 立法院民主議政園區「林茂生 1924-1926年」"
- url: https://daap.ly.gov.tw/tw/daap/125-3987.html
- accessed: 2026-12-29
- type: article
-   independent: true
-   public_scope: public
- - title: "S3 臺北地方法院 114 年度亡字第 46 號民事裁定（林茂生死亡宣告）"
- url: https://judgment.judicial.gov.tw/LAW_Mobile_FJUD/FJUD/data.aspx?ty=JD&id=TPDV,114%2c%e4%ba%a1%2c46%2c20250904%2c3
- accessed: 2026-12-29
- type: archive
-   independent: true
-   public_scope: public
- - title: "S4 臺南市政府「感念首位台籍留美博士」"
- url: https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8049348
- accessed: 2026-12-29
- type: article
-   independent: true
-   public_scope: public
- - title: "S5 林茂生手筆在紐約河邊教堂"
- url: http://www.taiwanus.net/news/news/2018/201809240335141563.htm
- accessed: 2026-12-29
- type: article
-   independent: true
-   public_scope: public
+  - title: "S0 臉書公開貼文（僅作線索登記）"
+    url: https://facebook.com/1413136746/posts/pfbid0WjtQoinS7aATEttAi9dC7LspLatJPjC786xcxhuuA4xKycMKy2pqn6a3BAs1FhExl/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+    independent: false
+  - title: "S1 臺灣記憶「林茂生(臺南人)」臺灣歷史人物小傳"
+    url: https://tm.ncl.edu.tw/article?u=016_002_0000293722&lang=chn
+    accessed: 2026-12-29
+    type: archive
+    independent: true
+    public_scope: public
+  - title: "S2 立法院民主議政園區「林茂生 1924-1926年」"
+    url: https://daap.ly.gov.tw/tw/daap/125-3987.html
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S3 臺北地方法院 114 年度亡字第 46 號民事裁定（林茂生死亡宣告）"
+    url: https://judgment.judicial.gov.tw/LAW_Mobile_FJUD/FJUD/data.aspx?ty=JD&id=TPDV,114%2c%e4%ba%a1%2c46%2c20250904%2c3
+    accessed: 2026-12-29
+    type: archive
+    independent: true
+    public_scope: public
+  - title: "S4 臺南市政府「感念首位台籍留美博士」"
+    url: https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8049348
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S5 林茂生手筆在紐約河邊教堂"
+    url: http://www.taiwanus.net/news/news/2018/201809240335141563.htm
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
 reviewed:
   by: AI團隊查核（Claude、OpenAI、Google、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
   at: 2026-12-30
