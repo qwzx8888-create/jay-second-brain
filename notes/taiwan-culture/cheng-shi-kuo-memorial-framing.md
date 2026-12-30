@@ -4,56 +4,56 @@ type: synthesis
 aliases: []
 categories: [taiwan-history]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S1 國家教育研究院歷史專書教材：鄭南榕爭取言論自由與臺灣民主運動（引鄭南榕基金會生平）"
- url: https://teric.naer.edu.tw/wSite/PDFReader?xmlId=&fileName=1552895785006&format=pdf
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S2 胡慧玲〈史詩未成‧唯待後續：十二年前鄭南榕的那把火〉吳三連台灣史料基金會（2001）"
- url: https://www.twcenter.org.tw/thematic_series/history_class/tw_window/e02_20010416
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S3 風傳媒史明專訪：台灣民族主義與台灣人四百年史（2015）"
- url: https://www.storm.mg/lifestyle/65126?mode=whole
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S4 Taiwan News 辜寬敏追思會報導（2023-04-23，蔡英文致詞）"
- url: https://www.taiwannews.com.tw/news/4872192
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S5 Taiwan News 鄭南榕逝世35週年紀念報導（2024-04-07，言論自由日）"
- url: https://www.taiwannews.com.tw/news/5137876
- accessed: 2026-12-29
- type: article
- independent: false
- public_scope: public
- - title: "S6 言論自由日（彙編條目，僅作線索對照，不計獨立）"
- url: https://zh.wikipedia.org/wiki/%E8%A8%80%E8%AB%96%E8%87%AA%E7%94%B1%E6%97%A5_(%E8%87%BA%E7%81%A3)
- accessed: 2026-12-29
- type: other
- independent: false
- public_scope: public
- - title: "S7 起點貼文與留言（公開貼文，公開貼文，不計獨立）"
- url: https://facebook.com/100001249830519/posts/pfbid02CMEL3okPTWvJ3fVrTB1zetNL5yRiJrNQpU7xKLJoNWPa3S9huJVa9MuwFVrEbexWl/
- public_scope: public
- accessed: 2026-12-29
- type: other
- independent: false
+  - title: "S1 國家教育研究院歷史專書教材：鄭南榕爭取言論自由與臺灣民主運動（引鄭南榕基金會生平）"
+    url: https://teric.naer.edu.tw/wSite/PDFReader?xmlId=&fileName=1552895785006&format=pdf
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S2 胡慧玲〈史詩未成‧唯待後續：十二年前鄭南榕的那把火〉吳三連台灣史料基金會（2001）"
+    url: https://www.twcenter.org.tw/thematic_series/history_class/tw_window/e02_20010416
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S3 風傳媒史明專訪：台灣民族主義與台灣人四百年史（2015）"
+    url: https://www.storm.mg/lifestyle/65126?mode=whole
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S4 Taiwan News 辜寬敏追思會報導（2023-04-23，蔡英文致詞）"
+    url: https://www.taiwannews.com.tw/news/4872192
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S5 Taiwan News 鄭南榕逝世35週年紀念報導（2024-04-07，言論自由日）"
+    url: https://www.taiwannews.com.tw/news/5137876
+    accessed: 2026-12-29
+    type: article
+    independent: false
+    public_scope: public
+  - title: "S6 言論自由日（彙編條目，僅作線索對照，不計獨立）"
+    url: https://zh.wikipedia.org/wiki/%E8%A8%80%E8%AB%96%E8%87%AA%E7%94%B1%E6%97%A5_(%E8%87%BA%E7%81%A3)
+    accessed: 2026-12-29
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S7 起點貼文與留言（公開貼文，公開貼文，不計獨立）"
+    url: https://facebook.com/100001249830519/posts/pfbid02CMEL3okPTWvJ3fVrTB1zetNL5yRiJrNQpU7xKLJoNWPa3S9huJVa9MuwFVrEbexWl/
+    public_scope: public
+    accessed: 2026-12-29
+    type: other
+    independent: false
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-29
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-29
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-29
