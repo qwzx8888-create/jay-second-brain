@@ -79,3 +79,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 未裁決清單（FU）
 
 - 本則語句逐字、原出處與用字拼法對照；粉專系列盤點。
+
+## 相關
+
+- [[notes/taiwan-culture/taiwan-southern-min-resources|Taiwan Southern Min 台語學習資源彙整分享（歸屬層）]]
+- [[notes/taiwan-culture/ayong-romanization-course|阿勇台語「線頂羅馬字」課程（歸屬層）]]
