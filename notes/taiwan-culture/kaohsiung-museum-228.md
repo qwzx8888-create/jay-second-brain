@@ -86,3 +86,7 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 相關
 
 - [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
+
+## 相關條目（反向連結補齊）
+
+- [[notes/taiwan-culture/budai-needle-228-keelung|二二八「布袋針」穿手與基隆港主張（歸屬層）]]
