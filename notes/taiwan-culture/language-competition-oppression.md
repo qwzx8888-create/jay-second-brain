@@ -4,26 +4,26 @@ type: synthesis
 aliases: []
 categories: [taiwan-culture, taigi]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
- url: https://facebook.com/591979661/posts/pfbid0312SUPjscoxnyLmkwQRMGqvHgDeJqrGgmpnLELM9dT5DiCK95mtf3fMptUP1RLFaVl/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 國語政策條目（1946國語推行委員會、1956說國語運動、方言壓抑與母語流失）"
- url: "https://zh.wikipedia.org/zh-mo/%E5%9C%8B%E8%AA%9E%E6%94%BF%E7%AD%96"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
+  - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
+    url: https://facebook.com/591979661/posts/pfbid0312SUPjscoxnyLmkwQRMGqvHgDeJqrGgmpnLELM9dT5DiCK95mtf3fMptUP1RLFaVl/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 國語政策條目（1946國語推行委員會、1956說國語運動、方言壓抑與母語流失）"
+    url: "https://zh.wikipedia.org/zh-mo/%E5%9C%8B%E8%AA%9E%E6%94%BF%E7%AD%96"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30

@@ -80,3 +80,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 未裁決清單（FU）
 
 - 原圖私人存檔與逐格轉錄（保留原字形）；圖表作者出處；平埔與各原住民族親族系統逐族文獻。
+
+## 相關
+
+- [[notes/taiwan-culture/wanpi-taigi-words-39|「頑皮」台語詞彙分享（39 未明，歸屬層）]]
+- [[notes/taiwan-culture/taigi-color-names|台語顏色名稱圖表與留言色名（歸屬層）]]
