@@ -4,56 +4,56 @@ type: synthesis
 aliases: []
 categories: [taiwan-culture, taigi]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（粉專公開貼文，僅作線索登記）"
- url: https://facebook.com/100053289524014/posts/pfbid031pdrkhmPMJMTfP37YdQXdCcdPsXbYrN9ijZLqryThoFSnnDzhPMuihVJWRRxPaAKl/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 教育部臺灣台語常用詞辭典「茄仔色」詞目"
- url: "https://sutian.moe.edu.tw/und-hani/su/5462/"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S2 教育部臺灣台語常用詞辭典「水紅仔色」詞目"
- url: "https://sutian.moe.edu.tw/und-hani/su/1002/"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S3 教育部臺灣台語常用詞辭典「殕」詞目"
- url: "https://sutian.moe.edu.tw/und-hani/su/8521/"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S4 教育部臺灣台語常用詞辭典「青」詞目（白讀／文讀）"
- url: "https://sutian.moe.edu.tw/und-hani/su/4499/"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S5 教育部臺灣台語常用詞辭典顏色分類索引（紺色、殕色、肉色等）"
- url: "https://sutian.moe.edu.tw/zh-hant/hunlui/86/?iahbe=1&pitsoo=50"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S6 教育部臺灣台語常用詞辭典「紅」查詞目（烏𪐞紅、水紅仔色）"
- url: "https://sutian.moe.edu.tw/und-hani/tshiau/?lui=tai_su&tsha=%E7%B4%85&iahbe=2&pitsoo=50"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
+  - title: "S0 臉書珍藏貼文（粉專公開貼文，僅作線索登記）"
+    url: https://facebook.com/100053289524014/posts/pfbid031pdrkhmPMJMTfP37YdQXdCcdPsXbYrN9ijZLqryThoFSnnDzhPMuihVJWRRxPaAKl/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 教育部臺灣台語常用詞辭典「茄仔色」詞目"
+    url: "https://sutian.moe.edu.tw/und-hani/su/5462/"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S2 教育部臺灣台語常用詞辭典「水紅仔色」詞目"
+    url: "https://sutian.moe.edu.tw/und-hani/su/1002/"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S3 教育部臺灣台語常用詞辭典「殕」詞目"
+    url: "https://sutian.moe.edu.tw/und-hani/su/8521/"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S4 教育部臺灣台語常用詞辭典「青」詞目（白讀／文讀）"
+    url: "https://sutian.moe.edu.tw/und-hani/su/4499/"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S5 教育部臺灣台語常用詞辭典顏色分類索引（紺色、殕色、肉色等）"
+    url: "https://sutian.moe.edu.tw/zh-hant/hunlui/86/?iahbe=1&pitsoo=50"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S6 教育部臺灣台語常用詞辭典「紅」查詞目（烏𪐞紅、水紅仔色）"
+    url: "https://sutian.moe.edu.tw/und-hani/tshiau/?lui=tai_su&tsha=%E7%B4%85&iahbe=2&pitsoo=50"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30
