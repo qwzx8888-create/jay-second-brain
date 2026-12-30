@@ -4,64 +4,64 @@ type: synthesis
 aliases: []
 categories: [taiwan-history, taiwan-culture]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
- url: https://facebook.com/100000082735992/posts/pfbid02V94HxEMqZzfwR7j2vpLQNBrsNTvk2Cc51Y7ZcoiEHoXEZRzHzfoCqhn5XiUSYa1Jl/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 Taiwan Today國家地理南島起源三集發表（2022-02-17台北發表、阿美族畫家Yosifu與英國人類學者Julian Davison共同主持、02-18/25與03-04播出）"
- url: "https://taiwantoday.tw/news_amp.php?unit=18&post=215106&unitname=Politics-Top-News&postname=CIP-launches-Nat-Geo%E2%80%99s-%E2%80%98Secrets-of-the-Ocean-Tribes%E2%80%99-TV-series"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
- - title: "S2 PNAS Nexus台灣南島族群基因體研究（台灣為南島語擴散來源漸成共識、語言考古基因證據）"
- url: "https://academic.oup.com/pnasnexus/article/2/5/pgad122/7160857"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S3 Online Etymology Dictionary taboo詞源（1777年Cook紀錄、東加語、原玻里尼西亞語tapu、原大洋洲語tabu）"
- url: "https://www.etymonline.com/word/taboo"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S4 Hung等PNAS 2007台灣玉研究（東台灣綠色閃玉耳飾500BC-500AD分布菲律賓東馬來西亞越南泰國）"
- url: "https://www.pnas.org/content/104/50/19745"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S5 Chang等PNAS 2015太平洋構樹親緣地理（cp-17單倍型台灣起源、支持出台灣說）"
-   url: "https://www.pnas.org/doi/abs/10.1073/pnas.1503205112"
-   accessed: 2026-12-30
-   type: other
-   independent: false
-   public_scope: public
- - title: "S6 總統府接見第6屆玉山論壇訪賓（紐西蘭前副總理Winston Peters代表致詞）"
-   url: "https://www.president.gov.tw/NEWS/27019"
-   accessed: 2026-12-30
-   type: other
-   independent: true
-   public_scope: public
- - title: "S7 行政院毛利尋根新聞（2018-08-22紐西蘭Ngati Manu毛利青少年Hawaiki Nui尋根計畫來台）"
-   url: "https://www.ey.gov.tw/Page/9277F759E41CCD91/82ac0537-9af8-4fe9-a87e-a6c7d1ec1bf1"
-   accessed: 2026-12-30
-   type: other
-   independent: true
-   public_scope: public
- - title: "S8 文化部泰雅文面保存（文面傳統日治時期1895-1945遭日本殖民當局禁止）"
-   url: "https://www.moc.gov.tw/en/News_Content2.aspx?n=467&s=14354"
-   accessed: 2026-12-30
-   type: other
-   independent: true
-   public_scope: public
+  - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
+    url: https://facebook.com/100000082735992/posts/pfbid02V94HxEMqZzfwR7j2vpLQNBrsNTvk2Cc51Y7ZcoiEHoXEZRzHzfoCqhn5XiUSYa1Jl/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 Taiwan Today國家地理南島起源三集發表（2022-02-17台北發表、阿美族畫家Yosifu與英國人類學者Julian Davison共同主持、02-18/25與03-04播出）"
+    url: "https://taiwantoday.tw/news_amp.php?unit=18&post=215106&unitname=Politics-Top-News&postname=CIP-launches-Nat-Geo%E2%80%99s-%E2%80%98Secrets-of-the-Ocean-Tribes%E2%80%99-TV-series"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S2 PNAS Nexus台灣南島族群基因體研究（台灣為南島語擴散來源漸成共識、語言考古基因證據）"
+    url: "https://academic.oup.com/pnasnexus/article/2/5/pgad122/7160857"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S3 Online Etymology Dictionary taboo詞源（1777年Cook紀錄、東加語、原玻里尼西亞語tapu、原大洋洲語tabu）"
+    url: "https://www.etymonline.com/word/taboo"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S4 Hung等PNAS 2007台灣玉研究（東台灣綠色閃玉耳飾500BC-500AD分布菲律賓東馬來西亞越南泰國）"
+    url: "https://www.pnas.org/content/104/50/19745"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S5 Chang等PNAS 2015太平洋構樹親緣地理（cp-17單倍型台灣起源、支持出台灣說）"
+    url: "https://www.pnas.org/doi/abs/10.1073/pnas.1503205112"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S6 總統府接見第6屆玉山論壇訪賓（紐西蘭前副總理Winston Peters代表致詞）"
+    url: "https://www.president.gov.tw/NEWS/27019"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S7 行政院毛利尋根新聞（2018-08-22紐西蘭Ngati Manu毛利青少年Hawaiki Nui尋根計畫來台）"
+    url: "https://www.ey.gov.tw/Page/9277F759E41CCD91/82ac0537-9af8-4fe9-a87e-a6c7d1ec1bf1"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S8 文化部泰雅文面保存（文面傳統日治時期1895-1945遭日本殖民當局禁止）"
+    url: "https://www.moc.gov.tw/en/News_Content2.aspx?n=467&s=14354"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
 reviewed:
   by: AI團隊查核（Google、OpenAI、Copilot 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
   at: 2026-12-30
