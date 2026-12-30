@@ -4,50 +4,50 @@ type: synthesis
 aliases: []
 categories: [taiwan-history, taiwan-culture]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（粉專公開貼文，僅作線索登記）"
- url: https://facebook.com/100080085727959/posts/pfbid02v6dw2bNX7E4A1xPPgbyjm4uVXWq6XcnCLg7Nzk9w9iPkcdtwnHNxP9McobqbTXpLl/
- public_scope: public
- accessed: 2026-12-29
- type: article
- independent: false
- - title: "S1 Liao I.-C. 1995 Larviculture of finfish and shellfish in Taiwan（摘要）：中國家魚種苗 1964 年起自給自足並可外銷"
- url: "https://www.vliz.be/nl/imis?module=ref&refid=16489"
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S2 Chang et al. An Overview of Aquaculture in Taiwan（World Aquaculture Magazine）：1960 年代初草魚、白鰱人工繁殖技術建立"
- url: "https://www.was.org/Magazine/2017/04/18/"
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S3 農業部知識庫：台灣北部淡水養殖魚類泥土味之研究（漁牧綜合養殖、禽畜排泄物肥水、geosmin 土臭）"
- url: "https://kmweb.moa.gov.tw/redirect_files.php?theme=knowledgebase&id=225572"
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S4 謝玠揚食品科普摘錄（媒體彙編）：紅色大豬公原料為魚漿、1960 年代出現、吃不起豬肉故命名說"
- url: "https://health.oignite.com/2022/04/is-it-better-to-eat-sweets-for-new-year.html"
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S5 食尚玩家古早味零食彙編：大豬公為偽裝成豬肉乾的魚皮（與 S4 魚漿說並陳）"
- url: "https://supertaste.tvbs.com.tw/pack/322348"
- accessed: 2026-12-29
- type: article
- independent: false
- public_scope: public
+  - title: "S0 臉書珍藏貼文（粉專公開貼文，僅作線索登記）"
+    url: https://facebook.com/100080085727959/posts/pfbid02v6dw2bNX7E4A1xPPgbyjm4uVXWq6XcnCLg7Nzk9w9iPkcdtwnHNxP9McobqbTXpLl/
+    public_scope: public
+    accessed: 2026-12-29
+    type: article
+    independent: false
+  - title: "S1 Liao I.-C. 1995 Larviculture of finfish and shellfish in Taiwan（摘要）：中國家魚種苗 1964 年起自給自足並可外銷"
+    url: "https://www.vliz.be/nl/imis?module=ref&refid=16489"
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S2 Chang et al. An Overview of Aquaculture in Taiwan（World Aquaculture Magazine）：1960 年代初草魚、白鰱人工繁殖技術建立"
+    url: "https://www.was.org/Magazine/2017/04/18/"
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S3 農業部知識庫：台灣北部淡水養殖魚類泥土味之研究（漁牧綜合養殖、禽畜排泄物肥水、geosmin 土臭）"
+    url: "https://kmweb.moa.gov.tw/redirect_files.php?theme=knowledgebase&id=225572"
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S4 謝玠揚食品科普摘錄（媒體彙編）：紅色大豬公原料為魚漿、1960 年代出現、吃不起豬肉故命名說"
+    url: "https://health.oignite.com/2022/04/is-it-better-to-eat-sweets-for-new-year.html"
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S5 食尚玩家古早味零食彙編：大豬公為偽裝成豬肉乾的魚皮（與 S4 魚漿說並陳）"
+    url: "https://supertaste.tvbs.com.tw/pack/322348"
+    accessed: 2026-12-29
+    type: article
+    independent: false
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-29
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-29
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-29
