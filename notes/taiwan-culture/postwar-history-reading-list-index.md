@@ -86,3 +86,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 未裁決清單（FU）
 
 - 21領逐領解開登記書目數量代表書目連結有效率更新日期；鏡像版同步核對；附圖書架辨識或標略過；留言回覆補讀；公開範圍核實。
+
+## 相關
+
+- [[notes/taiwan-culture/taiwan-history-reading-list-26|台灣史書單26本＋留言擴充（書目索引層）]]
+- [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]

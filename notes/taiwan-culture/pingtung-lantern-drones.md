@@ -4,38 +4,38 @@ type: synthesis
 aliases: []
 categories: [taiwan-culture]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（粉專公開貼文，僅作線索登記）"
- url: https://facebook.com/WoosahLifestyle/videos/610789922701173/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 公視新聞2019燈會閉幕（17天逾1339萬人次、300架無人機）"
- url: "https://news.pts.org.tw/article/424385"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S2 自由時報台灣燈會無人機秘密基地（300架、晶片程式機密、縣府保密）"
- url: "https://news.ltn.com.tw/news/life/breakingnews/2702798"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S3 2019年臺灣燈會條目（2/19–3/3、大鵬灣主燈區、1339萬人次）"
- url: "https://zh.wikipedia.org/wiki/2019%E5%B9%B4%E8%87%BA%E7%81%A3%E7%87%88%E6%9C%83"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
+  - title: "S0 臉書珍藏貼文（粉專公開貼文，僅作線索登記）"
+    url: https://facebook.com/WoosahLifestyle/videos/610789922701173/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 公視新聞2019燈會閉幕（17天逾1339萬人次、300架無人機）"
+    url: "https://news.pts.org.tw/article/424385"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S2 自由時報台灣燈會無人機秘密基地（300架、晶片程式機密、縣府保密）"
+    url: "https://news.ltn.com.tw/news/life/breakingnews/2702798"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S3 2019年臺灣燈會條目（2/19–3/3、大鵬灣主燈區、1339萬人次）"
+    url: "https://zh.wikipedia.org/wiki/2019%E5%B9%B4%E8%87%BA%E7%81%A3%E7%87%88%E6%9C%83"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30
