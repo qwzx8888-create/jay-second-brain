@@ -73,3 +73,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 未裁決清單（FU）
 
 - 逐集標題年代地點盤點；原始典藏與拷貝來源；上傳者與授權；與既有筆記合併方式（主線裁決）。
+
+## 相關
+
+- [[notes/taiwan-culture/matsuki-chu-sun-moon-lake-power|松木幹一郎、日月潭水力發電與朱江淮（歸屬層）]]
+- [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
