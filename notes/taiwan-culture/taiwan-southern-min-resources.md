@@ -79,3 +79,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 未裁決清單（FU）
 
 - 原連結目標與存檔版本；清單逐項登記與失效驗證；編者身分。
+
+## 相關
+
+- [[notes/taiwan-culture/taigi-phrase-learning-page|台語粉專學語句轉貼（歸屬層）]]
+- [[notes/taiwan-culture/taigi-dictionary-tool|台語文查詞工具 Tâigí Khok-tah-á（歸屬層）]]
