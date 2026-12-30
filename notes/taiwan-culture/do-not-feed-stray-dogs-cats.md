@@ -79,3 +79,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 未裁決清單（FU）
 
 - 被分享本體逐字與原作者；法規條文官方原文逐條核；TNR 實證研究原文。
+
+## 相關
+
+- [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
+- [[notes/taiwan-culture/information-war-73-points|資訊戰 73 點長文轉分享（歸屬層）]]

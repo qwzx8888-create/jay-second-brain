@@ -4,32 +4,32 @@ type: synthesis
 aliases: []
 categories: [taiwan-culture]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
- url: https://facebook.com/591979661/posts/pfbid02FoQvAXpNzzNn8R4sFkPZuJoLEAGVEWfMUC7YgDC8taqeh7zNRyu5EPg19Mqd6p8zl/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 解殖核心價值論述（解殖為恢復各族群文化輸出能力、改變資源分配規則，非時光倒流）"
- url: "https://www.thenewslens.com/article/38691"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S2 台灣民意基金會2024年12月民族認同民調（台灣人76.1%、中國人10.1%、雙重9%）"
- url: "https://www.tpof.org/wp-content/uploads/2024/12/20241230-「台灣人民族認同的新發展」TPOF-十二月即時民調之5.pdf"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
+    url: https://facebook.com/591979661/posts/pfbid02FoQvAXpNzzNn8R4sFkPZuJoLEAGVEWfMUC7YgDC8taqeh7zNRyu5EPg19Mqd6p8zl/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 解殖核心價值論述（解殖為恢復各族群文化輸出能力、改變資源分配規則，非時光倒流）"
+    url: "https://www.thenewslens.com/article/38691"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S2 台灣民意基金會2024年12月民族認同民調（台灣人76.1%、中國人10.1%、雙重9%）"
+    url: "https://www.tpof.org/wp-content/uploads/2024/12/20241230-「台灣人民族認同的新發展」TPOF-十二月即時民調之5.pdf"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30
