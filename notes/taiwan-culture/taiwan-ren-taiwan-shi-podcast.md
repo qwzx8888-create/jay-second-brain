@@ -4,26 +4,26 @@ type: synthesis
 aliases: []
 categories: [taiwan-history, taiwan-culture]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏連結型（公開貼文，僅作線索登記）"
- url: https://podcasts.apple.com/tw/podcast/%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%8F%B0%E7%81%A3%E4%BA%8B/id1506018589
- public_scope: public
- accessed: 2026-12-29
- type: article
- independent: false
- - title: "S1 Apple Podcasts台灣人台灣事（創作者Hena Ma、2020-2026、425集、2026-12-24更新，2026-12-30實開）"
- url: "https://podcasts.apple.com/tw/podcast/%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%8F%B0%E7%81%A3%E4%BA%8B/id1506018589"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏連結型（公開貼文，僅作線索登記）"
+    url: https://podcasts.apple.com/tw/podcast/%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%8F%B0%E7%81%A3%E4%BA%8B/id1506018589
+    public_scope: public
+    accessed: 2026-12-29
+    type: article
+    independent: false
+  - title: "S1 Apple Podcasts台灣人台灣事（創作者Hena Ma、2020-2026、425集、2026-12-24更新，2026-12-30實開）"
+    url: "https://podcasts.apple.com/tw/podcast/%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%8F%B0%E7%81%A3%E4%BA%8B/id1506018589"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30

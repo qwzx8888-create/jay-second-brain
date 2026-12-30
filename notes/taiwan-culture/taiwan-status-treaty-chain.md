@@ -4,38 +4,38 @@ type: synthesis
 aliases: []
 categories: [taiwan-history, geopolitics]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
- url: https://facebook.com/1050070390/posts/pfbid0owdY7J3RhVbi8tt2Ev3ny7d21r5unG7bBcBSwydSuiu94PsL3WUie7WHDyRTsjQ9l/
- public_scope: public
- accessed: 2026-12-29
- type: article
- independent: false
- - title: "S1 舊金山和約條文（日本內閣府 PDF，1951-09-08 簽署、1952-04-28 生效，第2條b款）"
- url: "https://www8.cao.go.jp/hoppo/shiryou/pdf/gaikou10.pdf"
- accessed: 2026-12-29
- type: archive
- independent: true
- public_scope: public
- - title: "S2 Taiwan Relations Act 條文（AIT 存檔，Sec.15 定義）"
- url: "https://web-archive-2022.ait.org.tw/our-relationship/policy-history/key-u-s-foreign-policy-documents-region/taiwan-relations-act/index.html"
- accessed: 2026-12-29
- type: archive
- independent: true
- public_scope: public
- - title: "S3 馬關條約條文彙編（維基百科，彙編型不計獨立）"
- url: "https://zh.wikipedia.org/zh-tw/%E9%A6%AC%E9%97%9C%E6%A2%9D%E7%B4%84"
- accessed: 2026-12-29
- type: other
- independent: false
- public_scope: public
+  - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
+    url: https://facebook.com/1050070390/posts/pfbid0owdY7J3RhVbi8tt2Ev3ny7d21r5unG7bBcBSwydSuiu94PsL3WUie7WHDyRTsjQ9l/
+    public_scope: public
+    accessed: 2026-12-29
+    type: article
+    independent: false
+  - title: "S1 舊金山和約條文（日本內閣府 PDF，1951-09-08 簽署、1952-04-28 生效，第2條b款）"
+    url: "https://www8.cao.go.jp/hoppo/shiryou/pdf/gaikou10.pdf"
+    accessed: 2026-12-29
+    type: archive
+    independent: true
+    public_scope: public
+  - title: "S2 Taiwan Relations Act 條文（AIT 存檔，Sec.15 定義）"
+    url: "https://web-archive-2022.ait.org.tw/our-relationship/policy-history/key-u-s-foreign-policy-documents-region/taiwan-relations-act/index.html"
+    accessed: 2026-12-29
+    type: archive
+    independent: true
+    public_scope: public
+  - title: "S3 馬關條約條文彙編（維基百科，彙編型不計獨立）"
+    url: "https://zh.wikipedia.org/zh-tw/%E9%A6%AC%E9%97%9C%E6%A2%9D%E7%B4%84"
+    accessed: 2026-12-29
+    type: other
+    independent: false
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-29
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-29
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-29
