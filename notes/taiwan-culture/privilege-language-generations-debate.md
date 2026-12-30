@@ -117,3 +117,7 @@ updated: 2026-12-30
 ## 相關
 
 - [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
+
+## 相關條目（反向連結補齊）
+
+- [[notes/taiwan-culture/hua-ru-nu-cultural-framework|「華、儒、奴」文化枷鎖論述（歸屬層）]]

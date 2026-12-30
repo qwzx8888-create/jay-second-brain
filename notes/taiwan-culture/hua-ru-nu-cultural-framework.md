@@ -91,3 +91,7 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 
 - [[notes/taiwan-culture/language-competition-oppression|語言自然競爭與壓迫——台客原母語論述（歸屬層）]]
 - [[notes/taiwan-culture/privilege-language-generations-debate|特權討論與華語社會本位／母語世代權力關係主張：群體概括主張的證據邊界（歸屬層）]]
+
+## 相關條目（反向連結補齊）
+
+- [[notes/taiwan-culture/information-war-73-points|資訊戰 73 點長文轉分享（歸屬層）]]
