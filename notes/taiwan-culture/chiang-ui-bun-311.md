@@ -44,6 +44,12 @@ sources:
     type: article
     independent: true
     public_scope: public
+  - title: "S6 成大台語測驗中心二二八頁（與S2同站不同頁，prep連結補登記）"
+    url: "https://ctlt.twl.ncku.edu.tw/taiwan/228/"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
 reviewed:
   by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
   at: 2026-12-30
