@@ -79,3 +79,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 未裁決清單（FU）
 
 - 報導原文或剪報（標題、日期、賽事、照片）；留言補讀；出處帳號身分。
+
+## 相關
+
+- [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
+- [[notes/taiwan-culture/postwar-history-reading-list-index|戰後臺灣史研究彙整書單索引（書目索引層）]]

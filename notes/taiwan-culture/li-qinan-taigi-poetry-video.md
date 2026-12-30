@@ -79,3 +79,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 未裁決清單（FU）
 
 - 原影片連結、頻道、逐字稿與最後 15 秒內容；座標與 period_ids。
+
+## 相關
+
+- [[notes/taiwan-culture/book-fair-taigi|2022台北國際書展與台文能見度：鄭順聰談兩部台語書（歸屬層）]]
+- [[notes/taiwan-culture/taigi-228-talk|用台語和小朋友談二二八：鄭新助台語講述範本（影片未轉錄）]]
