@@ -84,3 +84,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 
 - [[notes/taiwan-culture/taigisia-poj-teaching|台語社 POJ 教學與以台灣話講台灣史（歸屬層）]]
 - [[notes/taiwan-culture/tailo-learning-card|台羅拼音小卡分享（歸屬層）]]
+
+## 相關條目（反向連結補齊）
+
+- [[notes/taiwan-culture/taigi-dictionary-tool|台語文查詞工具 Tâigí Khok-tah-á（歸屬層）]]
+- [[notes/taiwan-culture/taigi-phrase-learning-page|台語粉專學語句轉貼（歸屬層）]]

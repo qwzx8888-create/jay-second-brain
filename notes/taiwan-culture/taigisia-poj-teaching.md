@@ -84,3 +84,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 
 - [[notes/taiwan-culture/taigi-romanization-vs-zhuyin-80-years|「台語拼音比注音早 80 年」主張查核（歸屬層）]]
 - [[notes/taiwan-culture/ayong-romanization-course|阿勇台語「線頂羅馬字」課程（歸屬層）]]
+
+## 相關條目（反向連結補齊）
+
+- [[notes/taiwan-culture/henama-taiwan-podcast-entry|台灣人台灣事：全台語Podcast與粉專入口（合併登記）]]
+- [[notes/taiwan-culture/tailo-learning-card|台羅拼音小卡分享（歸屬層）]]
