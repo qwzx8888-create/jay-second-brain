@@ -102,3 +102,7 @@ FRUS 對照點：Wedemeyer 1947-08-17 電文嚴厲評價陳儀政府使台灣人
 ## 附錄：留言精華
 
 本來源為書籍，無留言系統，免做留言精華。
+
+## 相關條目（反向連結補齊）
+
+- [[notes/taiwan-culture/self-determination-korean-war|住民自決走向與韓戰轉折主張（歸屬層）]]

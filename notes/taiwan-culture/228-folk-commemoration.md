@@ -255,3 +255,7 @@ updated: 2026-12-17
 
 - [[notes/taiwan-culture/chen-cheng-po-farewell-letter|chen-cheng-po-farewell-letter]]
 - [[notes/taiwan-culture/chiang-kai-shek-reassessment|chiang-kai-shek-reassessment]]
+
+## 相關條目（反向連結補齊）
+
+- [[notes/taiwan-culture/qixi-women-children-festival|七夕是台灣的「婦幼節」主張與七娘媽習俗（歸屬層）]]
