@@ -93,3 +93,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 未裁決清單（FU）
 
 - 被分享原文全文、作者與全文連結（留言回覆補讀）；台電／日治檔案原文逐項核（社長任期、發電量、戰損修復）；電網覆蓋率量化數據；座標與 period_ids；公開範圍核實。
+
+## 相關
+
+- [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
+- [[notes/taiwan-culture/old-life-films-1-7|台灣古早生活影片第 1–7 集（日本拷貝說，歸屬層）]]
