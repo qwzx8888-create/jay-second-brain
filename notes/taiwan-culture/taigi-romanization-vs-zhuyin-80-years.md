@@ -79,3 +79,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 未裁決清單（FU）
 
 - 分享本體逐字與原作者；罰錢校規原始記載逐校核；period_ids。
+
+## 相關
+
+- [[notes/taiwan-culture/taigisia-poj-teaching|台語社 POJ 教學與以台灣話講台灣史（歸屬層）]]
+- [[notes/taiwan-culture/tailo-learning-card|台羅拼音小卡分享（歸屬層）]]

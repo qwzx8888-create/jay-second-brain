@@ -9,6 +9,7 @@ quality:
   publishable: false
 sources:
   - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
+    url: "https://www.facebook.com/100001249830519/posts/%E4%BD%AE%E6%84%8F%E7%BD%94%E9%AC%A5%E6%B9%A0%E5%8F%B0%E6%96%87%E6%BC%A2%E5%AD%97line%E5%BA%8F%E5%A4%A7%E5%9C%96%E8%8B%A5%E7%84%A1%E6%A3%84%E5%AB%8C_%E9%9A%A8%E6%84%8F%E6%8F%90%E5%8E%BB%E7%94%A8/6026855830699352/"
     public_scope: public
     accessed: 2026-12-30
     type: article
@@ -71,3 +72,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 未裁決清單（FU）
 
 - 原圖補讀逐字轉錄（原圖私人存檔、轉錄表格公開）與選字依據；slug 出入成因；授權範圍作者明示；系列件數與起始；公開範圍核實（P0）。
+
+## 相關
+
+- [[notes/taiwan-culture/wanpi-taigi-words-39|「頑皮」台語詞彙分享（39 未明，歸屬層）]]
+- [[notes/taiwan-culture/taigi-color-names|台語顏色名稱圖表與留言色名（歸屬層）]]
