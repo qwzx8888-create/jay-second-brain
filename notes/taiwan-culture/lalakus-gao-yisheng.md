@@ -4,32 +4,32 @@ type: synthesis
 aliases: []
 categories: [taiwan-history]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
- url: https://www.gjtaiwan.com/new/?product=%E3%80%90%E8%81%9A%E7%8F%8D%E7%B2%BE%E9%81%B8%E3%80%91%E6%8B%89%E6%8B%89%E5%BA%AB%E6%96%AF%E5%9B%9E%E6%86%B6%EF%BC%9A%E6%88%91%E7%9A%84%E7%88%B6%E8%A6%AA%E9%AB%98%E4%B8%80%E7%94%9F%E8%88%87%E9%82%A3
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 人權教育運用指引《拉拉庫斯回憶》（作者高英傑、高一生之子，記述鄒族傳統與家族遭遇）"
- url: "https://hre.pro.edu.tw/storage/files/24【運用指引】《拉拉庫斯回憶：我的父親高一生與那段歲月》.pdf"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S2 鏡週刊高英傑與高菊花家族報導（高一生子女、獄中家書與回憶錄出版）"
- url: "https://v3.mirrormedia.mg/story/20261217-91pol-122428"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
+  - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
+    url: https://www.gjtaiwan.com/new/?product=%E3%80%90%E8%81%9A%E7%8F%8D%E7%B2%BE%E9%81%B8%E3%80%91%E6%8B%89%E6%8B%89%E5%BA%AB%E6%96%AF%E5%9B%9E%E6%86%B6%EF%BC%9A%E6%88%91%E7%9A%84%E7%88%B6%E8%A6%AA%E9%AB%98%E4%B8%80%E7%94%9F%E8%88%87%E9%82%A3
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 人權教育運用指引《拉拉庫斯回憶》（作者高英傑、高一生之子，記述鄒族傳統與家族遭遇）"
+    url: "https://hre.pro.edu.tw/storage/files/24【運用指引】《拉拉庫斯回憶：我的父親高一生與那段歲月》.pdf"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S2 鏡週刊高英傑與高菊花家族報導（高一生子女、獄中家書與回憶錄出版）"
+    url: "https://v3.mirrormedia.mg/story/20261217-91pol-122428"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30
