@@ -1276,6 +1276,24 @@
    "owner": "mochi",
    "notebook": "日治",
    "status": "pending"
+  },
+  {
+   "path": "notes/taiwan-culture/language-competition-oppression.md",
+   "owner": "mochi",
+   "notebook": "日治",
+   "status": "pending"
+  },
+  {
+   "path": "notes/taiwan-culture/lin-mao-sheng.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "pending"
+  },
+  {
+   "path": "notes/taiwan-culture/lin-xianhua-haohua-yiniuche.md",
+   "owner": "mochi",
+   "notebook": "跨時期總覽",
+   "status": "pending"
   }
  ]
 }
