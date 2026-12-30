@@ -38,6 +38,12 @@ sources:
     type: other
     independent: false
     public_scope: public
+  - title: "S5 國立臺中教育大學記憶資料庫白話字文獻頁（prep連結補登記）"
+    url: "http://ip194097.ntcu.edu.tw/memory/TGB/thak.asp?id=866"
+    accessed: 2026-12-30
+    type: archive
+    independent: false
+    public_scope: public
 reviewed:
   by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
   at: 2026-12-30
