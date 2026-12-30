@@ -4,44 +4,44 @@ type: synthesis
 aliases: []
 categories: [taiwan-culture, taigi]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏粉專貼文（粉專公開貼文，僅作線索登記）"
- url: https://facebook.com/100064830725244/posts/pfbid0JtdNpLEhtMduHNUvZXoChndHse6LaF9Tw3RHJzxsZdoEw9w53u2PFXgQWPNXeqzGl/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 文化部中小學生讀物選介台灣外來語（作者李南衡、玉山社出版、ISBN 9789862942611、人文社科類）"
- url: "https://book.moc.gov.tw/book/new/books-detail/?id=23082"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S2 教育部臺灣台語常用詞辭典咖哩咖啡詞目（咖哩ka-lí借自英語curry、咖啡ka-pi借自英語coffee）"
- url: "https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=tai_su&tsha=%E5%92%96%E5%93%A9"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S3 國科會人文與社會科學簡訊借詞論述（台語咖啡ka-pi可能經塔加洛語kape或馬來語kopi、荷蘭語koffie層次）"
- url: "https://www.nstc.gov.tw/nstc/attachments/cb8512ec-04b0-4a84-88c0-61e6df15b936"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
- - title: "S4 姚榮松臺灣現行外來語的問題1992（臺灣閩客日語借詞與現代國語新生外來語分層研究）"
- url: "http://jntnu.ntnu.edu.tw/jll/PaperContent.aspx?cid=64&ItemId=756&loc=tw"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏粉專貼文（粉專公開貼文，僅作線索登記）"
+    url: https://facebook.com/100064830725244/posts/pfbid0JtdNpLEhtMduHNUvZXoChndHse6LaF9Tw3RHJzxsZdoEw9w53u2PFXgQWPNXeqzGl/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 文化部中小學生讀物選介台灣外來語（作者李南衡、玉山社出版、ISBN 9789862942611、人文社科類）"
+    url: "https://book.moc.gov.tw/book/new/books-detail/?id=23082"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S2 教育部臺灣台語常用詞辭典咖哩咖啡詞目（咖哩ka-lí借自英語curry、咖啡ka-pi借自英語coffee）"
+    url: "https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=tai_su&tsha=%E5%92%96%E5%93%A9"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S3 國科會人文與社會科學簡訊借詞論述（台語咖啡ka-pi可能經塔加洛語kape或馬來語kopi、荷蘭語koffie層次）"
+    url: "https://www.nstc.gov.tw/nstc/attachments/cb8512ec-04b0-4a84-88c0-61e6df15b936"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S4 姚榮松臺灣現行外來語的問題1992（臺灣閩客日語借詞與現代國語新生外來語分層研究）"
+    url: "http://jntnu.ntnu.edu.tw/jll/PaperContent.aspx?cid=64&ItemId=756&loc=tw"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30

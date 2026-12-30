@@ -4,26 +4,26 @@ type: synthesis
 aliases: []
 categories: [taiwan-history, taiwan-culture]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（粉專公開貼文，僅作線索登記）"
- url: https://facebook.com/100064220783691/posts/pfbid0SGQPGBXvJtgQsjPwWxuAMHoVBT3tw2QuJNe7fqNykakFMwAs9Eg1mqrHMGyDcN2pl/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 維基百科台灣百合電視劇條目（彙編，臺視2004八點檔、60集、2004-11-01至12-24、導演游堅煜李寶能、監製吳念真、天鏡傳播、文建會與二二八基金會提供資料協助攝製、角色與原型）"
- url: "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%90%88_(%E9%9B%BB%E8%A6%96%E5%8A%87)"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
+  - title: "S0 臉書珍藏貼文（粉專公開貼文，僅作線索登記）"
+    url: https://facebook.com/100064220783691/posts/pfbid0SGQPGBXvJtgQsjPwWxuAMHoVBT3tw2QuJNe7fqNykakFMwAs9Eg1mqrHMGyDcN2pl/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 維基百科台灣百合電視劇條目（彙編，臺視2004八點檔、60集、2004-11-01至12-24、導演游堅煜李寶能、監製吳念真、天鏡傳播、文建會與二二八基金會提供資料協助攝製、角色與原型）"
+    url: "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%90%88_(%E9%9B%BB%E8%A6%96%E5%8A%87)"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30
