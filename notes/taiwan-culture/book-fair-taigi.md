@@ -4,56 +4,56 @@ type: synthesis
 aliases: []
 categories: [taiwan-history, taiwan-literature]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
- url: https://facebook.com/1124724010/posts/pfbid02HBaBi49ramqzZayKVLBim98dceNkAG15NHgtuqfweEai9bvufMimhH3iGgVa36Y9l/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 台北國際書展官方2022公告（第30屆、6月2至7日、世貿一館、364家出版社31國、兩年實體停辦後回歸）"
- url: "https://www.tibe.org.tw/en/news_detail/15/155"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S2 關鍵評論網2022-05-15書展續辦報導（248家國內參展單位154家建議停辦、聯經退展、世貿一館如期）"
- url: "https://www.thenewslens.com/article/164401"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
- - title: "S3 師大臺灣語文學系知識背景臺灣語言書單（劉承賢語言學家破解臺語2022、五花鹽有限公司、ISBN 9789869093828）"
- url: "https://www.tcll.ntnu.edu.tw/wp-content/uploads/2024/10/Book-List-for-Background-Knowledge-on-Taiwan-Languages113.pdf"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S4 OKAPI閱讀生活誌2022-06-16專訪呂美親（台語現代小說選14篇、兩萬字編者序文言文一致歷程、距1998台語小說精選卷24年）"
- url: "https://okapi.books.com.tw/article/15872"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
- - title: "S5 文化部電子書計次借閱書單（臺語現代小說選呂美親主編、前衛出版社、14篇標準化註釋）"
- url: "https://ebook.moc.gov.tw/2024/05/17/tristanselections"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S6 原教界2022年6月號奇異果版高中台語課本介紹（本土語言列入高中必修第一年、台師大台文系合作編輯）"
- url: "https://web.alcd.center/aew/133/chapter/3078"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
+    url: https://facebook.com/1124724010/posts/pfbid02HBaBi49ramqzZayKVLBim98dceNkAG15NHgtuqfweEai9bvufMimhH3iGgVa36Y9l/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 台北國際書展官方2022公告（第30屆、6月2至7日、世貿一館、364家出版社31國、兩年實體停辦後回歸）"
+    url: "https://www.tibe.org.tw/en/news_detail/15/155"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S2 關鍵評論網2022-05-15書展續辦報導（248家國內參展單位154家建議停辦、聯經退展、世貿一館如期）"
+    url: "https://www.thenewslens.com/article/164401"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S3 師大臺灣語文學系知識背景臺灣語言書單（劉承賢語言學家破解臺語2022、五花鹽有限公司、ISBN 9789869093828）"
+    url: "https://www.tcll.ntnu.edu.tw/wp-content/uploads/2024/10/Book-List-for-Background-Knowledge-on-Taiwan-Languages113.pdf"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S4 OKAPI閱讀生活誌2022-06-16專訪呂美親（台語現代小說選14篇、兩萬字編者序文言文一致歷程、距1998台語小說精選卷24年）"
+    url: "https://okapi.books.com.tw/article/15872"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S5 文化部電子書計次借閱書單（臺語現代小說選呂美親主編、前衛出版社、14篇標準化註釋）"
+    url: "https://ebook.moc.gov.tw/2024/05/17/tristanselections"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S6 原教界2022年6月號奇異果版高中台語課本介紹（本土語言列入高中必修第一年、台師大台文系合作編輯）"
+    url: "https://web.alcd.center/aew/133/chapter/3078"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30
