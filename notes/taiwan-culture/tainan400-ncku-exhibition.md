@@ -4,38 +4,38 @@ type: synthesis
 aliases: []
 categories: [taiwan-history]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
- url: https://facebook.com/100077319173235/posts/pfbid0gqFdCnXLLWSqDYpGqDL4VbWH9GMT8DwQnKiUN89p17GX1hp231b6TFTRVwwpStbgl/
- public_scope: public
- accessed: 2026-12-29
- type: article
- independent: false
- - title: "S1 國立成功大學海域交流臺灣形成特展報導（2024-08-26至11-24圖書館大廳、劉益昌主責、17世紀研討會）"
- url: "https://en.sdg.ncku.edu.tw/product-644.html"
- accessed: 2026-12-29
- type: archive
- independent: true
- public_scope: public
- - title: "S2 臺南市政府臺南400年（1624加入全球大航海、一起臺南世界交陪標語）"
- url: "https://www.tainan.gov.tw/cp.aspx?n=37708"
- accessed: 2026-12-29
- type: archive
- independent: true
- public_scope: public
- - title: "S3 臺南400官方站啟動報導（反思殖民歷史、原住民傷害）"
- url: "https://tainan400.tainan.gov.tw/index.php?inter=news&did=17&page=5"
- accessed: 2026-12-29
- type: archive
- independent: false
- public_scope: public
+  - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
+    url: https://facebook.com/100077319173235/posts/pfbid0gqFdCnXLLWSqDYpGqDL4VbWH9GMT8DwQnKiUN89p17GX1hp231b6TFTRVwwpStbgl/
+    public_scope: public
+    accessed: 2026-12-29
+    type: article
+    independent: false
+  - title: "S1 國立成功大學海域交流臺灣形成特展報導（2024-08-26至11-24圖書館大廳、劉益昌主責、17世紀研討會）"
+    url: "https://en.sdg.ncku.edu.tw/product-644.html"
+    accessed: 2026-12-29
+    type: archive
+    independent: true
+    public_scope: public
+  - title: "S2 臺南市政府臺南400年（1624加入全球大航海、一起臺南世界交陪標語）"
+    url: "https://www.tainan.gov.tw/cp.aspx?n=37708"
+    accessed: 2026-12-29
+    type: archive
+    independent: true
+    public_scope: public
+  - title: "S3 臺南400官方站啟動報導（反思殖民歷史、原住民傷害）"
+    url: "https://tainan400.tainan.gov.tw/index.php?inter=news&did=17&page=5"
+    accessed: 2026-12-29
+    type: archive
+    independent: false
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-29
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-29
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-29

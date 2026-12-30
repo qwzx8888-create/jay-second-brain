@@ -78,3 +78,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 未裁決清單（FU）
 
 - 原圖私人存檔與逐格轉錄；X 原帖內容與授權明示；其他縣市系列清單。
+
+## 相關
+
+- [[notes/taiwan-culture/red-ball-tainan-anping-fort|紅球臺南與安平古堡（熱蘭遮堡火力、烏特勒支堡與「內地」用詞主張層）]]
+- [[notes/taiwan-culture/houjia-roundabout-tainan-history|後甲圓環演變主張（日治規劃說、東寧路與台1線改道、南紡車流；起源爭議 FU）]]
