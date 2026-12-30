@@ -14,13 +14,13 @@ sources:
     accessed: 2026-12-30
     type: article
     independent: false
-  - title: "S1 人文島嶼吳聰敏數據看四百年經濟史（2023春山、四段分期、研究來源）"
+  - title: "S1 國立政治大學人文島嶼吳聰敏數據看四百年經濟史（2023春山、四段分期、研究來源）"
     url: "https://humanityisland.nccu.edu.tw/wucongmin_a/"
     accessed: 2026-12-30
     type: article
     independent: true
     public_scope: public
-  - title: "S2 林文凱書評《台灣社會學》46期2023（春山2023年2月552頁、28章）"
+  - title: "S2 中央研究院社會學研究所林文凱書評《台灣社會學》46期2023（春山2023年2月552頁、28章）"
     url: "https://www.ios.sinica.edu.tw/upload/completetext/20240522171442.pdf"
     accessed: 2026-12-30
     type: article
@@ -37,6 +37,18 @@ sources:
     accessed: 2026-12-30
     type: other
     independent: true
+    public_scope: public
+  - title: "S5 YouTube頻道入口 @ntut019（影片頻道回訪入口）"
+    url: "https://www.youtube.com/@ntut019"
+    accessed: 2026-12-30
+    type: video
+    independent: false
+    public_scope: public
+  - title: "S6 YouTube頻道影片列表 @ntut019/videos（回訪入口）"
+    url: "https://www.youtube.com/@ntut019/videos"
+    accessed: 2026-12-30
+    type: video
+    independent: false
     public_scope: public
 reviewed:
   by: AI團隊查核（Google、OpenAI、Copilot 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
@@ -79,7 +91,7 @@ updated: 2026-12-30
 | 吳聰敏著、春山2023年2月、552頁28章 | 事實 | S2書評、S3文化部 | F2 | S2、S3 |
 | 四段分期與市場制度解釋 | 事實 | S1作者論點整理 | F3 | S1 |
 | 頻道@ntut019經營者、集數、主題 | FU | 三席查無、頻道頁未核 | FU | S0 |
-| 與同書另一入口同書、入口重疊 | 事實 | 同書入口對照 | F2 | S1、S2 |
+| 與同書另一入口同書、入口重疊 | 事實 | 同書入口對照 | F3 | S1、S2 |
 | 入圖跨時期全島、時期歸屬待裁決 | FU | 暫定地圖條目修訂 | FU | S0 |
 
 fact_level 以事實列最弱計為 FU，L1×FU 一致。

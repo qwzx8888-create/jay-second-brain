@@ -71,6 +71,18 @@ sources:
     accessed: 2026-12-17
     type: article
     independent: false
+  - title: "S13 留言所附重大歷史懸疑案件調查辦公室〈四月七日言論自由日：關於鄭南榕自焚的疑點〉（留言連結登記，未開原文核對、不作事實依據）"
+    url: "https://ohsir.tw/7338/"
+    accessed: 2026-12-30
+    type: article
+    independent: false
+    public_scope: public
+  - title: "S14 留言所附鄭南榕相關YouTube影片（留言連結登記，內容未看未核對、不作事實依據）"
+    url: "https://youtu.be/79PguMoRRWU"
+    accessed: 2026-12-30
+    type: video
+    independent: false
+    public_scope: public
 reviewed:
   by: 五家交叉查核（Claude、ChatGPT、Gemini、Grok、Perplexity，2026-12-15 定稿，原始回答未存檔見附錄 A）並於 2026-12-17 開公開機構原文複核；整理：麻糬
   at: 2026-12-17
@@ -162,7 +174,7 @@ updated: 2026-12-17
 11. S11 中文維基〈葉菊蘭〉（線索）：https://zh.wikipedia.org/wiki/%E8%91%89%E8%8F%8A%E8%98%AD
 12. S12 王南琦臉書貼文（珍藏起點）：（公開範圍未核實，連結不入公開版；已登記 frontmatter sources，withheld 格式，不計獨立）
 
-未登記為 sources 者：留言所附 YouTube 影片與 Podcast 連結（前期查核紀錄，未開原文核對）；促轉會檔案全文未公開，拘提方案細節以監察院所引警政署報告為準，不引未公開檔案。
+留言所附 ohsir.tw 疑點文章與 YouTube 影片已登記 S13／S14（未開原文核對、不作事實依據）；留言 Podcast 連結未登記（前期查核紀錄）；《自由時代》社論資料庫短連結目標未核實、不登記短連結本身；促轉會檔案全文未公開，拘提方案細節以監察院所引警政署報告為準，不引未公開檔案。
 
 ## 附錄
 
