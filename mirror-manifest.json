@@ -1,1047 +1,1047 @@
 {
-  "note": "NotebookLM 鏡像分工清單。taiwan-culture 由麻糬照歷史時期分本（已弄好，勿更動其分本）；其餘由阿文照分類一類一本（ai-tools/ai-cli/cross-machine/taigi-production/guides/second-brain-method），分類長大到 50 來源才開同類第二本。status=mirrored 時回填 mirrored_hash（sha256 前16碼），CI 以 scripts/check_mirror_manifest.py 檢查漏列/重複/超限/過期。",
-  "entries": [
-    {
-      "path": "CHANGELOG.md",
-      "owner": "arwen",
-      "notebook": "second-brain-method",
-      "status": "mirrored",
-      "mirrored_hash": "60d53b6659e3a823"
-    },
-    {
-      "path": "README.md",
-      "owner": "arwen",
-      "notebook": "second-brain-method",
-      "status": "mirrored",
-      "mirrored_hash": "19e08374cb633692"
-    },
-    {
-      "path": "SCHEMA.md",
-      "owner": "arwen",
-      "notebook": "second-brain-method",
-      "status": "mirrored",
-      "mirrored_hash": "0accba5bfc324d14"
-    },
-    {
-      "path": "guides/ai-github-handbook.md",
-      "owner": "arwen",
-      "notebook": "guides",
-      "status": "mirrored",
-      "mirrored_hash": "97f77b5f11cfdc25"
-    },
-    {
-      "path": "guides/ai-team-free-record.md",
-      "owner": "arwen",
-      "notebook": "guides",
-      "status": "mirrored",
-      "mirrored_hash": "57eb8abcbef6a843"
-    },
-    {
-      "path": "guides/collaboration-shared-principles.md",
-      "owner": "arwen",
-      "notebook": "guides",
-      "status": "mirrored",
-      "mirrored_hash": "1c8c4cd0514b50c0"
-    },
-    {
-      "path": "guides/github-quest-levels.md",
-      "owner": "arwen",
-      "notebook": "guides",
-      "status": "mirrored",
-      "mirrored_hash": "bfe595c0e230c12d"
-    },
-    {
-      "path": "guides/muse-automation-dispatch-guide.md",
-      "owner": "arwen",
-      "notebook": "guides",
-      "status": "mirrored",
-      "mirrored_hash": "7306ad111a2beba0"
-    },
-    {
-      "path": "guides/second-brain-decision-log.md",
-      "owner": "arwen",
-      "notebook": "guides",
-      "status": "mirrored",
-      "mirrored_hash": "569499f273d1eab7"
-    },
-    {
-      "path": "guides/taigi-production/README.md",
-      "owner": "arwen",
-      "notebook": "taigi-production",
-      "status": "mirrored",
-      "mirrored_hash": "a1f691f9072775ad"
-    },
-    {
-      "path": "guides/taigi-production/Taigi_Production_Runtime_instructions.md",
-      "owner": "arwen",
-      "notebook": "taigi-production",
-      "status": "mirrored",
-      "mirrored_hash": "336ae97edfd060d9"
-    },
-    {
-      "path": "guides/taigi-production/Taigi_Production_Specification_v2.0.0_Stable.md",
-      "owner": "arwen",
-      "notebook": "taigi-production",
-      "status": "mirrored",
-      "mirrored_hash": "fe524e27ee849669"
-    },
-    {
-      "path": "guides/taigi-production/analysis.md",
-      "owner": "arwen",
-      "notebook": "taigi-production",
-      "status": "mirrored",
-      "mirrored_hash": "1164beaed7ef8d74"
-    },
-    {
-      "path": "guides/taigi-production/batch-intake.md",
-      "owner": "arwen",
-      "notebook": "taigi-production",
-      "status": "mirrored",
-      "mirrored_hash": "38b6ca392fd9babb"
-    },
-    {
-      "path": "guides/taigi-production/dress-paper-taigi.md",
-      "owner": "arwen",
-      "notebook": "taigi-production",
-      "status": "mirrored",
-      "mirrored_hash": "182df94ac28c6be5"
-    },
-    {
-      "path": "guides/taigi-production/dress-paper-terms-verification.md",
-      "owner": "arwen",
-      "notebook": "taigi-production",
-      "status": "mirrored",
-      "mirrored_hash": "3bdb2709f72590d8"
-    },
-    {
-      "path": "guides/taigi-production/missing-evidence.md",
-      "owner": "arwen",
-      "notebook": "taigi-production",
-      "status": "mirrored",
-      "mirrored_hash": "2c78e8a5b512722e"
-    },
-    {
-      "path": "guides/taigi-production/taigi-dictionary-l0-registry.md",
-      "owner": "arwen",
-      "notebook": "taigi-production",
-      "status": "mirrored",
-      "mirrored_hash": "4077647027350a02"
-    },
-    {
-      "path": "guides/taigi-production/verification-3-pending.md",
-      "owner": "arwen",
-      "notebook": "taigi-production",
-      "status": "mirrored",
-      "mirrored_hash": "317f676f30b9e2ee"
-    },
-    {
-      "path": "index.md",
-      "owner": "arwen",
-      "notebook": "second-brain-method",
-      "status": "mirrored",
-      "mirrored_hash": "3ec9f87d4b99dbf3"
-    },
-    {
-      "path": "notes/ai-cli/fcc-team-integration.md",
-      "owner": "arwen",
-      "notebook": "ai-cli",
-      "status": "mirrored",
-      "mirrored_hash": "e1d30fe09c643577"
-    },
-    {
-      "path": "notes/ai-cli/herdr-multi-agent.md",
-      "owner": "arwen",
-      "notebook": "ai-cli",
-      "status": "mirrored",
-      "mirrored_hash": "250b495bef434210"
-    },
-    {
-      "path": "notes/ai-cli/herdr-roles-dispatch.md",
-      "owner": "arwen",
-      "notebook": "ai-cli",
-      "status": "mirrored",
-      "mirrored_hash": "ff1fc022f710a762"
-    },
-    {
-      "path": "notes/ai-tools/ai-dilemma-discourse-critique.md",
-      "owner": "arwen",
-      "notebook": "ai-tools",
-      "status": "mirrored",
-      "mirrored_hash": "e85b7f8d1e454501"
-    },
-    {
-      "path": "notes/ai-tools/desktop-commander-mcp-gemini.md",
-      "owner": "arwen",
-      "notebook": "ai-tools",
-      "status": "mirrored",
-      "mirrored_hash": "876495aa7fffc33b"
-    },
-    {
-      "path": "notes/ai-tools/evaluation-supplement-index-2026-12-28.md",
-      "owner": "arwen",
-      "notebook": "ai-tools",
-      "status": "mirrored",
-      "mirrored_hash": "a9fa43b50ea00cc9"
-    },
-    {
-      "path": "notes/ai-tools/gemini-notebook-source-anchored-rag.md",
-      "owner": "arwen",
-      "notebook": "ai-tools",
-      "status": "mirrored",
-      "mirrored_hash": "cb019d38905fae9c"
-    },
-    {
-      "path": "notes/ai-tools/github-collaboration-practice-record.md",
-      "owner": "arwen",
-      "notebook": "ai-tools",
-      "status": "mirrored",
-      "mirrored_hash": "cc41e7da043aa93c"
-    },
-    {
-      "path": "notes/ai-tools/gradient-descent-to-mingpt.md",
-      "owner": "arwen",
-      "notebook": "ai-tools",
-      "status": "mirrored",
-      "mirrored_hash": "f4864786f7021351"
-    },
-    {
-      "path": "notes/ai-tools/johansson-voice-dispute.md",
-      "owner": "arwen",
-      "notebook": "ai-tools",
-      "status": "mirrored",
-      "mirrored_hash": "59921d4a52875e19"
-    },
-    {
-      "path": "notes/ai-tools/lamda-consciousness-turing-test.md",
-      "owner": "arwen",
-      "notebook": "ai-tools",
-      "status": "mirrored",
-      "mirrored_hash": "021e7d788db9dfd0"
-    },
-    {
-      "path": "notes/ai-tools/mcp-skill-tools-summary.md",
-      "owner": "arwen",
-      "notebook": "ai-tools",
-      "status": "mirrored",
-      "mirrored_hash": "ed9eb4dda24ec79c"
-    },
-    {
-      "path": "notes/ai-tools/programming-as-foreign-language.md",
-      "owner": "arwen",
-      "notebook": "ai-tools",
-      "status": "mirrored",
-      "mirrored_hash": "ca3095630ded95ee"
-    },
-    {
-      "path": "notes/ai-tools/repo-analysis-2026-12-27-arwen-ranking.md",
-      "owner": "arwen",
-      "notebook": "ai-tools",
-      "status": "mirrored",
-      "mirrored_hash": "71ba569529c23a5c"
-    },
-    {
-      "path": "notes/ai-tools/repo-analysis-2026-12-27-cli-infra-a.md",
-      "owner": "arwen",
-      "notebook": "ai-tools",
-      "status": "mirrored",
-      "mirrored_hash": "1e32c8f1b87ac006"
-    },
-    {
-      "path": "notes/ai-tools/repo-analysis-2026-12-27-cli-infra-b.md",
-      "owner": "arwen",
-      "notebook": "ai-tools",
-      "status": "mirrored",
-      "mirrored_hash": "ae7ba7a053e8306b"
-    },
-    {
-      "path": "notes/ai-tools/repo-analysis-2026-12-27-knowledge-memory.md",
-      "owner": "arwen",
-      "notebook": "ai-tools",
-      "status": "mirrored",
-      "mirrored_hash": "2a92f8c045a41a56"
-    },
-    {
-      "path": "notes/ai-tools/repo-analysis-2026-12-27-muse-skills-a.md",
-      "owner": "arwen",
-      "notebook": "ai-tools",
-      "status": "mirrored",
-      "mirrored_hash": "863ce64d42832719"
-    },
-    {
-      "path": "notes/ai-tools/repo-analysis-2026-12-27-muse-skills-b.md",
-      "owner": "arwen",
-      "notebook": "ai-tools",
-      "status": "mirrored",
-      "mirrored_hash": "41ce855453171810"
-    },
-    {
-      "path": "notes/ai-tools/repo-analysis-2026-12-27-overview.md",
-      "owner": "arwen",
-      "notebook": "ai-tools",
-      "status": "mirrored",
-      "mirrored_hash": "dce5d6a3e8b910fd"
-    },
-    {
-      "path": "notes/ai-tools/repo-analysis-2026-12-27-taiwan-media.md",
-      "owner": "arwen",
-      "notebook": "ai-tools",
-      "status": "mirrored",
-      "mirrored_hash": "7c62aec3541c8388"
-    },
-    {
-      "path": "notes/ai-tools/skillops-suite-comparison.md",
-      "owner": "arwen",
-      "notebook": "ai-tools",
-      "status": "mirrored",
-      "mirrored_hash": "c706f202632e306e"
-    },
-    {
-      "path": "notes/ai-tools/socratic-ai-tutor-gpt4o-demo.md",
-      "owner": "arwen",
-      "notebook": "ai-tools",
-      "status": "mirrored",
-      "mirrored_hash": "85a83343d3ed207f"
-    },
-    {
-      "path": "notes/ai-tools/tool-evaluation-pilots-2026-12-28.md",
-      "owner": "arwen",
-      "notebook": "ai-tools",
-      "status": "mirrored",
-      "mirrored_hash": "e83bf78b3e92998b"
-    },
-    {
-      "path": "notes/cross-machine/tailscale-herdr-muse-chatgpt-antigravity.md",
-      "owner": "arwen",
-      "notebook": "cross-machine",
-      "status": "mirrored",
-      "mirrored_hash": "b67e6402367932b4"
-    },
-    {
-      "path": "notes/second-brain/how-to-build-second-brain.md",
-      "owner": "arwen",
-      "notebook": "second-brain-method",
-      "status": "mirrored",
-      "mirrored_hash": "0101a5adba2af672"
-    },
-    {
-      "path": "notes/taiwan-culture/228-folk-commemoration.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "mirrored",
-      "mirrored_hash": "da2cbbf927f12c35"
-    },
-    {
-      "path": "notes/taiwan-culture/austronesian-taiwan-prehistory-evidence.md",
-      "owner": "mochi",
-      "notebook": "史前與原住民",
-      "status": "mirrored",
-      "mirrored_hash": "6f6df69dedc07f20"
-    },
-    {
-      "path": "notes/taiwan-culture/austronesian-view-curriculum.md",
-      "owner": "mochi",
-      "notebook": "跨時期總覽",
-      "status": "mirrored",
-      "mirrored_hash": "ea01373fce5069ef"
-    },
-    {
-      "path": "notes/taiwan-culture/badou-station-incident-1947.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "pending"
-    },
-    {
-      "path": "notes/taiwan-culture/cabbage-highland-agriculture.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "mirrored",
-      "mirrored_hash": "e5979238cd7b848a"
-    },
-    {
-      "path": "notes/taiwan-culture/chang-chao-ying-memoir-228.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "mirrored",
-      "mirrored_hash": "b7808bdc1bd56775"
-    },
-    {
-      "path": "notes/taiwan-culture/chen-cheng-po-farewell-letter.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "mirrored",
-      "mirrored_hash": "fc48aa0e99a5fcf5"
-    },
-    {
-      "path": "notes/taiwan-culture/cheng-nan-jung-family-freedom-era.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "pending"
-    },
-    {
-      "path": "notes/taiwan-culture/cheng-nan-jung-yeh-chu-lan.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "mirrored",
-      "mirrored_hash": "2d89b332ba8f8401"
-    },
-    {
-      "path": "notes/taiwan-culture/chiang-kai-shek-reassessment.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "mirrored",
-      "mirrored_hash": "f576fd6c385b6745"
-    },
-    {
-      "path": "notes/taiwan-culture/chou-wan-yao-228-eve.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "mirrored",
-      "mirrored_hash": "5ba799731bab71dc"
-    },
-    {
-      "path": "notes/taiwan-culture/cunk-on-earth-discussion.md",
-      "owner": "mochi",
-      "notebook": "跨時期總覽",
-      "status": "mirrored",
-      "mirrored_hash": "1867c7929b2feb39"
-    },
-    {
-      "path": "notes/taiwan-culture/data-pollution-green-island-1954.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "mirrored",
-      "mirrored_hash": "f255d592ad2e640a"
-    },
-    {
-      "path": "notes/taiwan-culture/formosa-betrayed-guangfu.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "mirrored",
-      "mirrored_hash": "65fd0b46fc8392ef"
-    },
-    {
-      "path": "notes/taiwan-culture/formosa-betrayed-kerr.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "mirrored",
-      "mirrored_hash": "2080c62689d9b8ec"
-    },
-    {
-      "path": "notes/taiwan-culture/formosa-eleven-provinces.md",
-      "owner": "mochi",
-      "notebook": "荷西明鄭",
-      "status": "mirrored",
-      "mirrored_hash": "4ae99894ed224f3a"
-    },
-    {
-      "path": "notes/taiwan-culture/formosa-plastics-science-park-critique.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "pending"
-    },
-    {
-      "path": "notes/taiwan-culture/heritage-preservation-taiwan.md",
-      "owner": "mochi",
-      "notebook": "跨時期總覽",
-      "status": "mirrored",
-      "mirrored_hash": "151d649ef9b10fb6"
-    },
-    {
-      "path": "notes/taiwan-culture/higashi-honganji-chang-hsiu-che-228.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "mirrored",
-      "mirrored_hash": "23b32bba60cfe4be"
-    },
-    {
-      "path": "notes/taiwan-culture/houjia-roundabout-tainan-history.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "pending"
-    },
-    {
-      "path": "notes/taiwan-culture/hsu-chung-hsin.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "mirrored",
-      "mirrored_hash": "84a43a6d095e4b0d"
-    },
-    {
-      "path": "notes/taiwan-culture/hsu-hsueh-chi-oral-history.md",
-      "owner": "mochi",
-      "notebook": "跨時期總覽",
-      "status": "mirrored",
-      "mirrored_hash": "fdb73ff63dc1028f"
-    },
-    {
-      "path": "notes/taiwan-culture/hu-ren-dou.md",
-      "owner": "mochi",
-      "notebook": "日治",
-      "status": "mirrored",
-      "mirrored_hash": "03f05deb02c183ed"
-    },
-    {
-      "path": "notes/taiwan-culture/indigenous-ancient-script-claim.md",
-      "owner": "mochi",
-      "notebook": "史前與原住民",
-      "status": "mirrored",
-      "mirrored_hash": "dacf98127866cd78"
-    },
-    {
-      "path": "notes/taiwan-culture/indigenous-name-parallel-registration.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "mirrored",
-      "mirrored_hash": "c501512943417d3a"
-    },
-    {
-      "path": "notes/taiwan-culture/ishioka-hanaoka.md",
-      "owner": "mochi",
-      "notebook": "日治",
-      "status": "mirrored",
-      "mirrored_hash": "7d4a2380ea2b1ac7"
-    },
-    {
-      "path": "notes/taiwan-culture/japanese-era-rural-life-footage.md",
-      "owner": "mochi",
-      "notebook": "日治",
-      "status": "pending"
-    },
-    {
-      "path": "notes/taiwan-culture/keelung-before-spanish.md",
-      "owner": "mochi",
-      "notebook": "史前與原住民",
-      "status": "mirrored",
-      "mirrored_hash": "1ead066e95bb87be"
-    },
-    {
-      "path": "notes/taiwan-culture/kerr-aftermath.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
-      "status": "mirrored",
-      "mirrored_hash": "ab45abebaaf7b1cc"
-    },
-    {
-      "path": "notes/taiwan-culture/kerr-americans-in-uniform.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
-      "status": "mirrored",
-      "mirrored_hash": "284cbddf48782ee7"
-    },
-    {
-      "path": "notes/taiwan-culture/kerr-appendices.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
-      "status": "mirrored",
-      "mirrored_hash": "10802a8bb3f424a8"
-    },
-    {
-      "path": "notes/taiwan-culture/kerr-behind-reform-facade.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
-      "status": "mirrored",
-      "mirrored_hash": "319e52ed93bfd553"
-    },
-    {
-      "path": "notes/taiwan-culture/kerr-cairo-declaration.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
-      "status": "mirrored",
-      "mirrored_hash": "2fe22f520fa2269b"
-    },
-    {
-      "path": "notes/taiwan-culture/kerr-eve-of-disaster.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
-      "status": "mirrored",
-      "mirrored_hash": "127fe09ddc4557d2"
-    },
-    {
-      "path": "notes/taiwan-culture/kerr-february-incident.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
-      "status": "mirrored",
-      "mirrored_hash": "11379d5dfcb1cefa"
-    },
-    {
-      "path": "notes/taiwan-culture/kerr-free-formosa.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
-      "status": "mirrored",
-      "mirrored_hash": "007da19eb2983116"
-    },
-    {
-      "path": "notes/taiwan-culture/kerr-frontier-tradition.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
-      "status": "mirrored",
-      "mirrored_hash": "d6966a3821c20411"
-    },
-    {
-      "path": "notes/taiwan-culture/kerr-government-of-merchants.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
-      "status": "mirrored",
-      "mirrored_hash": "14aa400f7145294d"
-    },
-    {
-      "path": "notes/taiwan-culture/kerr-island-x.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
-      "status": "mirrored",
-      "mirrored_hash": "2f1dd8080c9cd91a"
-    },
-    {
-      "path": "notes/taiwan-culture/kerr-march-massacre.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
-      "status": "mirrored",
-      "mirrored_hash": "5e164d62ba5c8ba7"
-    },
-    {
-      "path": "notes/taiwan-culture/kerr-necessary-state-socialism.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
-      "status": "mirrored",
-      "mirrored_hash": "39538b95332945d9"
-    },
-    {
-      "path": "notes/taiwan-culture/kerr-reform-administration.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
-      "status": "mirrored",
-      "mirrored_hash": "50de2f68cf780939"
-    },
-    {
-      "path": "notes/taiwan-culture/kerr-republican-decade.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
-      "status": "mirrored",
-      "mirrored_hash": "9778ddc58068f2fc"
-    },
-    {
-      "path": "notes/taiwan-culture/kerr-retreat-to-formosa.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
-      "status": "mirrored",
-      "mirrored_hash": "960dd667b83dc94a"
-    },
-    {
-      "path": "notes/taiwan-culture/kerr-search-for-recognition.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
-      "status": "mirrored",
-      "mirrored_hash": "97131b8b22bdc133"
-    },
-    {
-      "path": "notes/taiwan-culture/kerr-surrender-1945.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
-      "status": "mirrored",
-      "mirrored_hash": "8f22950d55d9628a"
-    },
-    {
-      "path": "notes/taiwan-culture/kerr-town-meetings.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
-      "status": "mirrored",
-      "mirrored_hash": "753d82671abd84ad"
-    },
-    {
-      "path": "notes/taiwan-culture/kerr-turning-point.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
-      "status": "mirrored",
-      "mirrored_hash": "eff842b922d20b93"
-    },
-    {
-      "path": "notes/taiwan-culture/kerr-two-chinas.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
-      "status": "mirrored",
-      "mirrored_hash": "e448d35c7adb3ba7"
-    },
-    {
-      "path": "notes/taiwan-culture/kerr-unrra-cnrra.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
-      "status": "mirrored",
-      "mirrored_hash": "fcb273302db1d667"
-    },
-    {
-      "path": "notes/taiwan-culture/kerr-unwelcome-witnesses.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
-      "status": "mirrored",
-      "mirrored_hash": "34c61f55f3b468d2"
-    },
-    {
-      "path": "notes/taiwan-culture/kerr-year-of-disenchantment.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
-      "status": "mirrored",
-      "mirrored_hash": "ca94ebb9f618ff7c"
-    },
-    {
-      "path": "notes/taiwan-culture/kheh-lang-not-hakka-name.md",
-      "owner": "mochi",
-      "notebook": "跨時期總覽",
-      "status": "mirrored",
-      "mirrored_hash": "3de5b39f000ec04b"
-    },
-    {
-      "path": "notes/taiwan-culture/kinoshita-grilled-corn-taigi.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "mirrored",
-      "mirrored_hash": "4ed9f34c11339619"
-    },
-    {
-      "path": "notes/taiwan-culture/kuma-academy-civil-defense-pack.md",
-      "owner": "mochi",
-      "notebook": "跨時期總覽",
-      "status": "mirrored",
-      "mirrored_hash": "0052dcffbb3e9a9c"
-    },
-    {
-      "path": "notes/taiwan-culture/lin-family-massacre-james-boag.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "mirrored",
-      "mirrored_hash": "716a393fbc7038e3"
-    },
-    {
-      "path": "notes/taiwan-culture/lin-panlong-taiwan-classics.md",
-      "owner": "mochi",
-      "notebook": "日治",
-      "status": "mirrored",
-      "mirrored_hash": "605263ac4b62d870"
-    },
-    {
-      "path": "notes/taiwan-culture/lithuania-taiwan-representative-office.md",
-      "owner": "mochi",
-      "notebook": "跨時期總覽",
-      "status": "mirrored",
-      "mirrored_hash": "2aec134da2f6ea58"
-    },
-    {
-      "path": "notes/taiwan-culture/lost-hundred-taiwan-history.md",
-      "owner": "mochi",
-      "notebook": "跨時期總覽",
-      "status": "mirrored",
-      "mirrored_hash": "59fdd3be1ccb5557"
-    },
-    {
-      "path": "notes/taiwan-culture/lu-pin-chin-farewell-letter-1947.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "pending"
-    },
-    {
-      "path": "notes/taiwan-culture/mandarin-traditional-chinese-language-policy.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "mirrored",
-      "mirrored_hash": "b4856d8255cf7204"
-    },
-    {
-      "path": "notes/taiwan-culture/map-1894-qinggang-ao.md",
-      "owner": "mochi",
-      "notebook": "清治",
-      "status": "mirrored",
-      "mirrored_hash": "90db60df85ded716"
-    },
-    {
-      "path": "notes/taiwan-culture/march-8-reinforcements-keelung-1947.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "mirrored",
-      "mirrored_hash": "e662f36893748fa2"
-    },
-    {
-      "path": "notes/taiwan-culture/march-massacre-oral-history-1947.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "mirrored",
-      "mirrored_hash": "e47012ea0053abb0"
-    },
-    {
-      "path": "notes/taiwan-culture/mother-tongue-rights-public-services.md",
-      "owner": "mochi",
-      "notebook": "跨時期總覽",
-      "status": "mirrored",
-      "mirrored_hash": "53a346ea4d1a07b1"
-    },
-    {
-      "path": "notes/taiwan-culture/nationality-order-pingpu-status.md",
-      "owner": "mochi",
-      "notebook": "跨時期總覽",
-      "status": "mirrored",
-      "mirrored_hash": "4edc58ccfc363ecc"
-    },
-    {
-      "path": "notes/taiwan-culture/nineteenth-century-martial-society-taiwan.md",
-      "owner": "mochi",
-      "notebook": "清治",
-      "status": "pending"
-    },
-    {
-      "path": "notes/taiwan-culture/personal-behavior-ethnic-label-discourse.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "pending"
-    },
-    {
-      "path": "notes/taiwan-culture/pingpu-intermarriage-yeh.md",
-      "owner": "mochi",
-      "notebook": "跨時期總覽",
-      "status": "mirrored",
-      "mirrored_hash": "4f130644b6cb3d71"
-    },
-    {
-      "path": "notes/taiwan-culture/place-name-changes-1920.md",
-      "owner": "mochi",
-      "notebook": "日治",
-      "status": "mirrored",
-      "mirrored_hash": "04ba6918befabe1f"
-    },
-    {
-      "path": "notes/taiwan-culture/qiaotou-temple-xinshi.md",
-      "owner": "mochi",
-      "notebook": "跨時期總覽",
-      "status": "mirrored",
-      "mirrored_hash": "6dcdffb541f9030a"
-    },
-    {
-      "path": "notes/taiwan-culture/qing-migration-genetics-debate.md",
-      "owner": "mochi",
-      "notebook": "清治",
-      "status": "mirrored",
-      "mirrored_hash": "f031fe3c940d8c09"
-    },
-    {
-      "path": "notes/taiwan-culture/railway-place-name-transcription-44.md",
-      "owner": "mochi",
-      "notebook": "日治",
-      "status": "mirrored",
-      "mirrored_hash": "d8b69715967c8cf5"
-    },
-    {
-      "path": "notes/taiwan-culture/red-ball-tainan-anping-fort.md",
-      "owner": "mochi",
-      "notebook": "荷西明鄭",
-      "status": "pending"
-    },
-    {
-      "path": "notes/taiwan-culture/red-ball-tainan-art-museum-shrine.md",
-      "owner": "mochi",
-      "notebook": "日治",
-      "status": "pending"
-    },
-    {
-      "path": "notes/taiwan-culture/red-ball-tainan-ncku-nanrong-square.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "pending"
-    },
-    {
-      "path": "notes/taiwan-culture/rover-incident-qing-rule.md",
-      "owner": "mochi",
-      "notebook": "清治",
-      "status": "mirrored",
-      "mirrored_hash": "8e3b8dc34e15cefa"
-    },
-    {
-      "path": "notes/taiwan-culture/shitoushe-incident-1875.md",
-      "owner": "mochi",
-      "notebook": "清治",
-      "status": "mirrored",
-      "mirrored_hash": "db4ce14a1509c861"
-    },
-    {
-      "path": "notes/taiwan-culture/sinkan-manuscripts.md",
-      "owner": "mochi",
-      "notebook": "荷西明鄭",
-      "status": "mirrored",
-      "mirrored_hash": "89ac35db2c6370dd"
-    },
-    {
-      "path": "notes/taiwan-culture/taiwan-1980s-nostalgia-evidence.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "mirrored",
-      "mirrored_hash": "fbf79da71d91c840"
-    },
-    {
-      "path": "notes/taiwan-culture/taiwan-baseball-indigenous-players.md",
-      "owner": "mochi",
-      "notebook": "跨時期總覽",
-      "status": "mirrored",
-      "mirrored_hash": "a08a3bb1467decab"
-    },
-    {
-      "path": "notes/taiwan-culture/taiwan-democracy-songs.md",
-      "owner": "mochi",
-      "notebook": "跨時期總覽",
-      "status": "mirrored",
-      "mirrored_hash": "2afe64240367c981"
-    },
-    {
-      "path": "notes/taiwan-culture/taiwan-first-school-sinkan.md",
-      "owner": "mochi",
-      "notebook": "荷西明鄭",
-      "status": "mirrored",
-      "mirrored_hash": "d0ebecbc73fb867d"
-    },
-    {
-      "path": "notes/taiwan-culture/taiwan-folk-song-post-folk-era.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "pending"
-    },
-    {
-      "path": "notes/taiwan-culture/taiwan-history-comics-index.md",
-      "owner": "mochi",
-      "notebook": "跨時期總覽",
-      "status": "mirrored",
-      "mirrored_hash": "192415ebf0c1c900"
-    },
-    {
-      "path": "notes/taiwan-culture/taiwan-history-overview.md",
-      "owner": "mochi",
-      "notebook": "跨時期總覽",
-      "status": "mirrored",
-      "mirrored_hash": "94355904f1338a83"
-    },
-    {
-      "path": "notes/taiwan-culture/taiwan-history-reading-list-index.md",
-      "owner": "mochi",
-      "notebook": "跨時期總覽",
-      "status": "mirrored",
-      "mirrored_hash": "eb147f88bb4d1986"
-    },
-    {
-      "path": "notes/taiwan-culture/taiwan-household-ethnic-categories-qing-japanese.md",
-      "owner": "mochi",
-      "notebook": "跨時期總覽",
-      "status": "pending"
-    },
-    {
-      "path": "notes/taiwan-culture/taiwan-miracle-taigi-decline.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "pending"
-    },
-    {
-      "path": "notes/taiwan-culture/taiwan-old-place-names-map.md",
-      "owner": "mochi",
-      "notebook": "跨時期總覽",
-      "status": "mirrored",
-      "mirrored_hash": "139972cc06365c31"
-    },
-    {
-      "path": "notes/taiwan-culture/taiwanese-opera-wartime-control-legend.md",
-      "owner": "mochi",
-      "notebook": "日治",
-      "status": "mirrored",
-      "mirrored_hash": "8a7366b1658810df"
-    },
-    {
-      "path": "notes/taiwan-culture/tea-gold-business-war.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "mirrored",
-      "mirrored_hash": "e33456bb687c31fc"
-    },
-    {
-      "path": "notes/taiwan-culture/toketok-le-gendre.md",
-      "owner": "mochi",
-      "notebook": "清治",
-      "status": "mirrored",
-      "mirrored_hash": "720480d11dd4a045"
-    },
-    {
-      "path": "notes/taiwan-culture/transitional-justice-case-identification.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "mirrored",
-      "mirrored_hash": "d57ceab3f59fac9b"
-    },
-    {
-      "path": "notes/taiwan-culture/tsai-ah-sin.md",
-      "owner": "mochi",
-      "notebook": "日治",
-      "status": "mirrored",
-      "mirrored_hash": "0a7106ab7dafd247"
-    },
-    {
-      "path": "notes/taiwan-culture/tsiankok-formosa-page-survey.md",
-      "owner": "mochi",
-      "notebook": "跨時期總覽",
-      "status": "mirrored",
-      "mirrored_hash": "ad8b901003ba8031"
-    },
-    {
-      "path": "notes/taiwan-culture/untold-herstory-review.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "mirrored",
-      "mirrored_hash": "a6383eeaa87feeec"
-    },
-    {
-      "path": "notes/taiwan-culture/wild-lily-era-520.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "mirrored",
-      "mirrored_hash": "da224a41766e13b7"
-    },
-    {
-      "path": "notes/taiwan-culture/wild-lily-first-night-1990.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "mirrored",
-      "mirrored_hash": "295e1984bdc7eb6a"
-    },
-    {
-      "path": "notes/taiwan-culture/wu-congmin-taiwan-economy-400-course-index.md",
-      "owner": "mochi",
-      "notebook": "跨時期總覽",
-      "status": "mirrored",
-      "mirrored_hash": "d3bc5e7b64559675"
-    },
-    {
-      "path": "notes/taiwan-culture/wu-tsung-min-taiwan-economy-400-years.md",
-      "owner": "mochi",
-      "notebook": "跨時期總覽",
-      "status": "mirrored",
-      "mirrored_hash": "37ec125a2797943a"
-    },
-    {
-      "path": "notes/taiwan-culture/wu-tsung-min-youtube-course.md",
-      "owner": "mochi",
-      "notebook": "跨時期總覽",
-      "status": "mirrored",
-      "mirrored_hash": "cf94cfe6f8253544"
-    },
-    {
-      "path": "notes/taiwan-culture/yang-kuei-227.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "mirrored",
-      "mirrored_hash": "982aedcdc4aa80aa"
-    },
-    {
-      "path": "notes/taiwan-culture/yi-chin-chuan-tokyo-office.md",
-      "owner": "mochi",
-      "notebook": "中華殖民(1945後)",
-      "status": "pending"
-    },
-    {
-      "path": "purpose.md",
-      "owner": "arwen",
-      "notebook": "second-brain-method",
-      "status": "mirrored",
-      "mirrored_hash": "40fd87adb17af0b0"
-    }
-  ]
+ "note": "NotebookLM 鏡像分工清單。taiwan-culture 由麻糬照歷史時期分本（已弄好，勿更動其分本）；其餘由阿文照分類一類一本（ai-tools/ai-cli/cross-machine/taigi-production/guides/second-brain-method），分類長大到 50 來源才開同類第二本。status=mirrored 時回填 mirrored_hash（sha256 前16碼），CI 以 scripts/check_mirror_manifest.py 檢查漏列/重複/超限/過期。",
+ "entries": [
+  {
+   "path": "CHANGELOG.md",
+   "owner": "arwen",
+   "notebook": "second-brain-method",
+   "status": "mirrored",
+   "mirrored_hash": "60d53b6659e3a823"
+  },
+  {
+   "path": "README.md",
+   "owner": "arwen",
+   "notebook": "second-brain-method",
+   "status": "mirrored",
+   "mirrored_hash": "19e08374cb633692"
+  },
+  {
+   "path": "SCHEMA.md",
+   "owner": "arwen",
+   "notebook": "second-brain-method",
+   "status": "mirrored",
+   "mirrored_hash": "0accba5bfc324d14"
+  },
+  {
+   "path": "guides/ai-github-handbook.md",
+   "owner": "arwen",
+   "notebook": "guides",
+   "status": "mirrored",
+   "mirrored_hash": "97f77b5f11cfdc25"
+  },
+  {
+   "path": "guides/ai-team-free-record.md",
+   "owner": "arwen",
+   "notebook": "guides",
+   "status": "mirrored",
+   "mirrored_hash": "57eb8abcbef6a843"
+  },
+  {
+   "path": "guides/collaboration-shared-principles.md",
+   "owner": "arwen",
+   "notebook": "guides",
+   "status": "mirrored",
+   "mirrored_hash": "1c8c4cd0514b50c0"
+  },
+  {
+   "path": "guides/github-quest-levels.md",
+   "owner": "arwen",
+   "notebook": "guides",
+   "status": "mirrored",
+   "mirrored_hash": "bfe595c0e230c12d"
+  },
+  {
+   "path": "guides/muse-automation-dispatch-guide.md",
+   "owner": "arwen",
+   "notebook": "guides",
+   "status": "mirrored",
+   "mirrored_hash": "7306ad111a2beba0"
+  },
+  {
+   "path": "guides/second-brain-decision-log.md",
+   "owner": "arwen",
+   "notebook": "guides",
+   "status": "mirrored",
+   "mirrored_hash": "569499f273d1eab7"
+  },
+  {
+   "path": "guides/taigi-production/README.md",
+   "owner": "arwen",
+   "notebook": "taigi-production",
+   "status": "mirrored",
+   "mirrored_hash": "a1f691f9072775ad"
+  },
+  {
+   "path": "guides/taigi-production/Taigi_Production_Runtime_instructions.md",
+   "owner": "arwen",
+   "notebook": "taigi-production",
+   "status": "mirrored",
+   "mirrored_hash": "336ae97edfd060d9"
+  },
+  {
+   "path": "guides/taigi-production/Taigi_Production_Specification_v2.0.0_Stable.md",
+   "owner": "arwen",
+   "notebook": "taigi-production",
+   "status": "mirrored",
+   "mirrored_hash": "fe524e27ee849669"
+  },
+  {
+   "path": "guides/taigi-production/analysis.md",
+   "owner": "arwen",
+   "notebook": "taigi-production",
+   "status": "mirrored",
+   "mirrored_hash": "1164beaed7ef8d74"
+  },
+  {
+   "path": "guides/taigi-production/batch-intake.md",
+   "owner": "arwen",
+   "notebook": "taigi-production",
+   "status": "mirrored",
+   "mirrored_hash": "38b6ca392fd9babb"
+  },
+  {
+   "path": "guides/taigi-production/dress-paper-taigi.md",
+   "owner": "arwen",
+   "notebook": "taigi-production",
+   "status": "mirrored",
+   "mirrored_hash": "182df94ac28c6be5"
+  },
+  {
+   "path": "guides/taigi-production/dress-paper-terms-verification.md",
+   "owner": "arwen",
+   "notebook": "taigi-production",
+   "status": "mirrored",
+   "mirrored_hash": "3bdb2709f72590d8"
+  },
+  {
+   "path": "guides/taigi-production/missing-evidence.md",
+   "owner": "arwen",
+   "notebook": "taigi-production",
+   "status": "mirrored",
+   "mirrored_hash": "2c78e8a5b512722e"
+  },
+  {
+   "path": "guides/taigi-production/taigi-dictionary-l0-registry.md",
+   "owner": "arwen",
+   "notebook": "taigi-production",
+   "status": "mirrored",
+   "mirrored_hash": "4077647027350a02"
+  },
+  {
+   "path": "guides/taigi-production/verification-3-pending.md",
+   "owner": "arwen",
+   "notebook": "taigi-production",
+   "status": "mirrored",
+   "mirrored_hash": "317f676f30b9e2ee"
+  },
+  {
+   "path": "index.md",
+   "owner": "arwen",
+   "notebook": "second-brain-method",
+   "status": "mirrored",
+   "mirrored_hash": "3ec9f87d4b99dbf3"
+  },
+  {
+   "path": "notes/ai-cli/fcc-team-integration.md",
+   "owner": "arwen",
+   "notebook": "ai-cli",
+   "status": "mirrored",
+   "mirrored_hash": "e1d30fe09c643577"
+  },
+  {
+   "path": "notes/ai-cli/herdr-multi-agent.md",
+   "owner": "arwen",
+   "notebook": "ai-cli",
+   "status": "mirrored",
+   "mirrored_hash": "250b495bef434210"
+  },
+  {
+   "path": "notes/ai-cli/herdr-roles-dispatch.md",
+   "owner": "arwen",
+   "notebook": "ai-cli",
+   "status": "mirrored",
+   "mirrored_hash": "ff1fc022f710a762"
+  },
+  {
+   "path": "notes/ai-tools/ai-dilemma-discourse-critique.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "mirrored",
+   "mirrored_hash": "e85b7f8d1e454501"
+  },
+  {
+   "path": "notes/ai-tools/desktop-commander-mcp-gemini.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "mirrored",
+   "mirrored_hash": "876495aa7fffc33b"
+  },
+  {
+   "path": "notes/ai-tools/evaluation-supplement-index-2026-12-28.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "mirrored",
+   "mirrored_hash": "a9fa43b50ea00cc9"
+  },
+  {
+   "path": "notes/ai-tools/gemini-notebook-source-anchored-rag.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "mirrored",
+   "mirrored_hash": "cb019d38905fae9c"
+  },
+  {
+   "path": "notes/ai-tools/github-collaboration-practice-record.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "mirrored",
+   "mirrored_hash": "cc41e7da043aa93c"
+  },
+  {
+   "path": "notes/ai-tools/gradient-descent-to-mingpt.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "mirrored",
+   "mirrored_hash": "f4864786f7021351"
+  },
+  {
+   "path": "notes/ai-tools/johansson-voice-dispute.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "mirrored",
+   "mirrored_hash": "59921d4a52875e19"
+  },
+  {
+   "path": "notes/ai-tools/lamda-consciousness-turing-test.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "mirrored",
+   "mirrored_hash": "021e7d788db9dfd0"
+  },
+  {
+   "path": "notes/ai-tools/mcp-skill-tools-summary.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "mirrored",
+   "mirrored_hash": "ed9eb4dda24ec79c"
+  },
+  {
+   "path": "notes/ai-tools/programming-as-foreign-language.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "mirrored",
+   "mirrored_hash": "ca3095630ded95ee"
+  },
+  {
+   "path": "notes/ai-tools/repo-analysis-2026-12-27-arwen-ranking.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "mirrored",
+   "mirrored_hash": "71ba569529c23a5c"
+  },
+  {
+   "path": "notes/ai-tools/repo-analysis-2026-12-27-cli-infra-a.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "mirrored",
+   "mirrored_hash": "1e32c8f1b87ac006"
+  },
+  {
+   "path": "notes/ai-tools/repo-analysis-2026-12-27-cli-infra-b.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "mirrored",
+   "mirrored_hash": "ae7ba7a053e8306b"
+  },
+  {
+   "path": "notes/ai-tools/repo-analysis-2026-12-27-knowledge-memory.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "mirrored",
+   "mirrored_hash": "2a92f8c045a41a56"
+  },
+  {
+   "path": "notes/ai-tools/repo-analysis-2026-12-27-muse-skills-a.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "mirrored",
+   "mirrored_hash": "863ce64d42832719"
+  },
+  {
+   "path": "notes/ai-tools/repo-analysis-2026-12-27-muse-skills-b.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "mirrored",
+   "mirrored_hash": "41ce855453171810"
+  },
+  {
+   "path": "notes/ai-tools/repo-analysis-2026-12-27-overview.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "mirrored",
+   "mirrored_hash": "dce5d6a3e8b910fd"
+  },
+  {
+   "path": "notes/ai-tools/repo-analysis-2026-12-27-taiwan-media.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "mirrored",
+   "mirrored_hash": "7c62aec3541c8388"
+  },
+  {
+   "path": "notes/ai-tools/skillops-suite-comparison.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "mirrored",
+   "mirrored_hash": "c706f202632e306e"
+  },
+  {
+   "path": "notes/ai-tools/socratic-ai-tutor-gpt4o-demo.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "mirrored",
+   "mirrored_hash": "85a83343d3ed207f"
+  },
+  {
+   "path": "notes/ai-tools/tool-evaluation-pilots-2026-12-28.md",
+   "owner": "arwen",
+   "notebook": "ai-tools",
+   "status": "mirrored",
+   "mirrored_hash": "e83bf78b3e92998b"
+  },
+  {
+   "path": "notes/cross-machine/tailscale-herdr-muse-chatgpt-antigravity.md",
+   "owner": "arwen",
+   "notebook": "cross-machine",
+   "status": "mirrored",
+   "mirrored_hash": "b67e6402367932b4"
+  },
+  {
+   "path": "notes/second-brain/how-to-build-second-brain.md",
+   "owner": "arwen",
+   "notebook": "second-brain-method",
+   "status": "mirrored",
+   "mirrored_hash": "0101a5adba2af672"
+  },
+  {
+   "path": "notes/taiwan-culture/228-folk-commemoration.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "mirrored",
+   "mirrored_hash": "da2cbbf927f12c35"
+  },
+  {
+   "path": "notes/taiwan-culture/austronesian-taiwan-prehistory-evidence.md",
+   "owner": "mochi",
+   "notebook": "史前與原住民",
+   "status": "mirrored",
+   "mirrored_hash": "6f6df69dedc07f20"
+  },
+  {
+   "path": "notes/taiwan-culture/austronesian-view-curriculum.md",
+   "owner": "mochi",
+   "notebook": "跨時期總覽",
+   "status": "mirrored",
+   "mirrored_hash": "ea01373fce5069ef"
+  },
+  {
+   "path": "notes/taiwan-culture/badou-station-incident-1947.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "pending"
+  },
+  {
+   "path": "notes/taiwan-culture/cabbage-highland-agriculture.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "mirrored",
+   "mirrored_hash": "e5979238cd7b848a"
+  },
+  {
+   "path": "notes/taiwan-culture/chang-chao-ying-memoir-228.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "mirrored",
+   "mirrored_hash": "b7808bdc1bd56775"
+  },
+  {
+   "path": "notes/taiwan-culture/chen-cheng-po-farewell-letter.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "mirrored",
+   "mirrored_hash": "fc48aa0e99a5fcf5"
+  },
+  {
+   "path": "notes/taiwan-culture/cheng-nan-jung-family-freedom-era.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "pending"
+  },
+  {
+   "path": "notes/taiwan-culture/cheng-nan-jung-yeh-chu-lan.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "mirrored",
+   "mirrored_hash": "2d89b332ba8f8401"
+  },
+  {
+   "path": "notes/taiwan-culture/chiang-kai-shek-reassessment.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "mirrored",
+   "mirrored_hash": "f576fd6c385b6745"
+  },
+  {
+   "path": "notes/taiwan-culture/chou-wan-yao-228-eve.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "mirrored",
+   "mirrored_hash": "5ba799731bab71dc"
+  },
+  {
+   "path": "notes/taiwan-culture/cunk-on-earth-discussion.md",
+   "owner": "mochi",
+   "notebook": "跨時期總覽",
+   "status": "mirrored",
+   "mirrored_hash": "1867c7929b2feb39"
+  },
+  {
+   "path": "notes/taiwan-culture/data-pollution-green-island-1954.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "mirrored",
+   "mirrored_hash": "f255d592ad2e640a"
+  },
+  {
+   "path": "notes/taiwan-culture/formosa-betrayed-guangfu.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "mirrored",
+   "mirrored_hash": "65fd0b46fc8392ef"
+  },
+  {
+   "path": "notes/taiwan-culture/formosa-betrayed-kerr.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "mirrored",
+   "mirrored_hash": "2080c62689d9b8ec"
+  },
+  {
+   "path": "notes/taiwan-culture/formosa-eleven-provinces.md",
+   "owner": "mochi",
+   "notebook": "荷西明鄭",
+   "status": "mirrored",
+   "mirrored_hash": "4ae99894ed224f3a"
+  },
+  {
+   "path": "notes/taiwan-culture/formosa-plastics-science-park-critique.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "pending"
+  },
+  {
+   "path": "notes/taiwan-culture/heritage-preservation-taiwan.md",
+   "owner": "mochi",
+   "notebook": "跨時期總覽",
+   "status": "mirrored",
+   "mirrored_hash": "151d649ef9b10fb6"
+  },
+  {
+   "path": "notes/taiwan-culture/higashi-honganji-chang-hsiu-che-228.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "mirrored",
+   "mirrored_hash": "23b32bba60cfe4be"
+  },
+  {
+   "path": "notes/taiwan-culture/houjia-roundabout-tainan-history.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "pending"
+  },
+  {
+   "path": "notes/taiwan-culture/hsu-chung-hsin.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "mirrored",
+   "mirrored_hash": "84a43a6d095e4b0d"
+  },
+  {
+   "path": "notes/taiwan-culture/hsu-hsueh-chi-oral-history.md",
+   "owner": "mochi",
+   "notebook": "跨時期總覽",
+   "status": "mirrored",
+   "mirrored_hash": "fdb73ff63dc1028f"
+  },
+  {
+   "path": "notes/taiwan-culture/hu-ren-dou.md",
+   "owner": "mochi",
+   "notebook": "日治",
+   "status": "mirrored",
+   "mirrored_hash": "03f05deb02c183ed"
+  },
+  {
+   "path": "notes/taiwan-culture/indigenous-ancient-script-claim.md",
+   "owner": "mochi",
+   "notebook": "史前與原住民",
+   "status": "mirrored",
+   "mirrored_hash": "dacf98127866cd78"
+  },
+  {
+   "path": "notes/taiwan-culture/indigenous-name-parallel-registration.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "mirrored",
+   "mirrored_hash": "c501512943417d3a"
+  },
+  {
+   "path": "notes/taiwan-culture/ishioka-hanaoka.md",
+   "owner": "mochi",
+   "notebook": "日治",
+   "status": "mirrored",
+   "mirrored_hash": "7d4a2380ea2b1ac7"
+  },
+  {
+   "path": "notes/taiwan-culture/japanese-era-rural-life-footage.md",
+   "owner": "mochi",
+   "notebook": "日治",
+   "status": "pending"
+  },
+  {
+   "path": "notes/taiwan-culture/keelung-before-spanish.md",
+   "owner": "mochi",
+   "notebook": "史前與原住民",
+   "status": "mirrored",
+   "mirrored_hash": "1ead066e95bb87be"
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-aftermath.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
+   "status": "mirrored",
+   "mirrored_hash": "ab45abebaaf7b1cc"
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-americans-in-uniform.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
+   "status": "mirrored",
+   "mirrored_hash": "284cbddf48782ee7"
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-appendices.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
+   "status": "mirrored",
+   "mirrored_hash": "10802a8bb3f424a8"
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-behind-reform-facade.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
+   "status": "mirrored",
+   "mirrored_hash": "319e52ed93bfd553"
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-cairo-declaration.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
+   "status": "mirrored",
+   "mirrored_hash": "2fe22f520fa2269b"
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-eve-of-disaster.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
+   "status": "mirrored",
+   "mirrored_hash": "127fe09ddc4557d2"
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-february-incident.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
+   "status": "mirrored",
+   "mirrored_hash": "11379d5dfcb1cefa"
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-free-formosa.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
+   "status": "mirrored",
+   "mirrored_hash": "007da19eb2983116"
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-frontier-tradition.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
+   "status": "mirrored",
+   "mirrored_hash": "d6966a3821c20411"
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-government-of-merchants.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
+   "status": "mirrored",
+   "mirrored_hash": "14aa400f7145294d"
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-island-x.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
+   "status": "mirrored",
+   "mirrored_hash": "2f1dd8080c9cd91a"
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-march-massacre.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
+   "status": "mirrored",
+   "mirrored_hash": "5e164d62ba5c8ba7"
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-necessary-state-socialism.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
+   "status": "mirrored",
+   "mirrored_hash": "39538b95332945d9"
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-reform-administration.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
+   "status": "mirrored",
+   "mirrored_hash": "50de2f68cf780939"
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-republican-decade.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
+   "status": "mirrored",
+   "mirrored_hash": "9778ddc58068f2fc"
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-retreat-to-formosa.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
+   "status": "mirrored",
+   "mirrored_hash": "960dd667b83dc94a"
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-search-for-recognition.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
+   "status": "mirrored",
+   "mirrored_hash": "97131b8b22bdc133"
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-surrender-1945.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
+   "status": "mirrored",
+   "mirrored_hash": "8f22950d55d9628a"
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-town-meetings.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
+   "status": "mirrored",
+   "mirrored_hash": "753d82671abd84ad"
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-turning-point.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
+   "status": "mirrored",
+   "mirrored_hash": "eff842b922d20b93"
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-two-chinas.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
+   "status": "mirrored",
+   "mirrored_hash": "e448d35c7adb3ba7"
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-unrra-cnrra.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
+   "status": "mirrored",
+   "mirrored_hash": "fcb273302db1d667"
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-unwelcome-witnesses.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
+   "status": "mirrored",
+   "mirrored_hash": "34c61f55f3b468d2"
+  },
+  {
+   "path": "notes/taiwan-culture/kerr-year-of-disenchantment.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)2-Kerr被出賣的台灣24領",
+   "status": "mirrored",
+   "mirrored_hash": "ca94ebb9f618ff7c"
+  },
+  {
+   "path": "notes/taiwan-culture/kheh-lang-not-hakka-name.md",
+   "owner": "mochi",
+   "notebook": "跨時期總覽",
+   "status": "mirrored",
+   "mirrored_hash": "3de5b39f000ec04b"
+  },
+  {
+   "path": "notes/taiwan-culture/kinoshita-grilled-corn-taigi.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "mirrored",
+   "mirrored_hash": "4ed9f34c11339619"
+  },
+  {
+   "path": "notes/taiwan-culture/kuma-academy-civil-defense-pack.md",
+   "owner": "mochi",
+   "notebook": "跨時期總覽",
+   "status": "mirrored",
+   "mirrored_hash": "0052dcffbb3e9a9c"
+  },
+  {
+   "path": "notes/taiwan-culture/lin-family-massacre-james-boag.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "mirrored",
+   "mirrored_hash": "716a393fbc7038e3"
+  },
+  {
+   "path": "notes/taiwan-culture/lin-panlong-taiwan-classics.md",
+   "owner": "mochi",
+   "notebook": "日治",
+   "status": "mirrored",
+   "mirrored_hash": "605263ac4b62d870"
+  },
+  {
+   "path": "notes/taiwan-culture/lithuania-taiwan-representative-office.md",
+   "owner": "mochi",
+   "notebook": "跨時期總覽",
+   "status": "mirrored",
+   "mirrored_hash": "2aec134da2f6ea58"
+  },
+  {
+   "path": "notes/taiwan-culture/lost-hundred-taiwan-history.md",
+   "owner": "mochi",
+   "notebook": "跨時期總覽",
+   "status": "mirrored",
+   "mirrored_hash": "59fdd3be1ccb5557"
+  },
+  {
+   "path": "notes/taiwan-culture/lu-pin-chin-farewell-letter-1947.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "pending"
+  },
+  {
+   "path": "notes/taiwan-culture/mandarin-traditional-chinese-language-policy.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "mirrored",
+   "mirrored_hash": "b4856d8255cf7204"
+  },
+  {
+   "path": "notes/taiwan-culture/map-1894-qinggang-ao.md",
+   "owner": "mochi",
+   "notebook": "清治",
+   "status": "mirrored",
+   "mirrored_hash": "90db60df85ded716"
+  },
+  {
+   "path": "notes/taiwan-culture/march-8-reinforcements-keelung-1947.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "mirrored",
+   "mirrored_hash": "e662f36893748fa2"
+  },
+  {
+   "path": "notes/taiwan-culture/march-massacre-oral-history-1947.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "mirrored",
+   "mirrored_hash": "e47012ea0053abb0"
+  },
+  {
+   "path": "notes/taiwan-culture/mother-tongue-rights-public-services.md",
+   "owner": "mochi",
+   "notebook": "跨時期總覽",
+   "status": "mirrored",
+   "mirrored_hash": "53a346ea4d1a07b1"
+  },
+  {
+   "path": "notes/taiwan-culture/nationality-order-pingpu-status.md",
+   "owner": "mochi",
+   "notebook": "跨時期總覽",
+   "status": "mirrored",
+   "mirrored_hash": "4edc58ccfc363ecc"
+  },
+  {
+   "path": "notes/taiwan-culture/nineteenth-century-martial-society-taiwan.md",
+   "owner": "mochi",
+   "notebook": "清治",
+   "status": "pending"
+  },
+  {
+   "path": "notes/taiwan-culture/personal-behavior-ethnic-label-discourse.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "pending"
+  },
+  {
+   "path": "notes/taiwan-culture/pingpu-intermarriage-yeh.md",
+   "owner": "mochi",
+   "notebook": "跨時期總覽",
+   "status": "mirrored",
+   "mirrored_hash": "4f130644b6cb3d71"
+  },
+  {
+   "path": "notes/taiwan-culture/place-name-changes-1920.md",
+   "owner": "mochi",
+   "notebook": "日治",
+   "status": "mirrored",
+   "mirrored_hash": "04ba6918befabe1f"
+  },
+  {
+   "path": "notes/taiwan-culture/qiaotou-temple-xinshi.md",
+   "owner": "mochi",
+   "notebook": "跨時期總覽",
+   "status": "mirrored",
+   "mirrored_hash": "6dcdffb541f9030a"
+  },
+  {
+   "path": "notes/taiwan-culture/qing-migration-genetics-debate.md",
+   "owner": "mochi",
+   "notebook": "清治",
+   "status": "mirrored",
+   "mirrored_hash": "f031fe3c940d8c09"
+  },
+  {
+   "path": "notes/taiwan-culture/railway-place-name-transcription-44.md",
+   "owner": "mochi",
+   "notebook": "日治",
+   "status": "mirrored",
+   "mirrored_hash": "d8b69715967c8cf5"
+  },
+  {
+   "path": "notes/taiwan-culture/red-ball-tainan-anping-fort.md",
+   "owner": "mochi",
+   "notebook": "荷西明鄭",
+   "status": "pending"
+  },
+  {
+   "path": "notes/taiwan-culture/red-ball-tainan-art-museum-shrine.md",
+   "owner": "mochi",
+   "notebook": "日治",
+   "status": "pending"
+  },
+  {
+   "path": "notes/taiwan-culture/red-ball-tainan-ncku-nanrong-square.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "pending"
+  },
+  {
+   "path": "notes/taiwan-culture/rover-incident-qing-rule.md",
+   "owner": "mochi",
+   "notebook": "清治",
+   "status": "mirrored",
+   "mirrored_hash": "8e3b8dc34e15cefa"
+  },
+  {
+   "path": "notes/taiwan-culture/shitoushe-incident-1875.md",
+   "owner": "mochi",
+   "notebook": "清治",
+   "status": "mirrored",
+   "mirrored_hash": "db4ce14a1509c861"
+  },
+  {
+   "path": "notes/taiwan-culture/sinkan-manuscripts.md",
+   "owner": "mochi",
+   "notebook": "荷西明鄭",
+   "status": "mirrored",
+   "mirrored_hash": "89ac35db2c6370dd"
+  },
+  {
+   "path": "notes/taiwan-culture/taiwan-1980s-nostalgia-evidence.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "mirrored",
+   "mirrored_hash": "fbf79da71d91c840"
+  },
+  {
+   "path": "notes/taiwan-culture/taiwan-baseball-indigenous-players.md",
+   "owner": "mochi",
+   "notebook": "跨時期總覽",
+   "status": "mirrored",
+   "mirrored_hash": "a08a3bb1467decab"
+  },
+  {
+   "path": "notes/taiwan-culture/taiwan-democracy-songs.md",
+   "owner": "mochi",
+   "notebook": "跨時期總覽",
+   "status": "mirrored",
+   "mirrored_hash": "2afe64240367c981"
+  },
+  {
+   "path": "notes/taiwan-culture/taiwan-first-school-sinkan.md",
+   "owner": "mochi",
+   "notebook": "荷西明鄭",
+   "status": "mirrored",
+   "mirrored_hash": "d0ebecbc73fb867d"
+  },
+  {
+   "path": "notes/taiwan-culture/taiwan-folk-song-post-folk-era.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "pending"
+  },
+  {
+   "path": "notes/taiwan-culture/taiwan-history-comics-index.md",
+   "owner": "mochi",
+   "notebook": "跨時期總覽",
+   "status": "mirrored",
+   "mirrored_hash": "192415ebf0c1c900"
+  },
+  {
+   "path": "notes/taiwan-culture/taiwan-history-overview.md",
+   "owner": "mochi",
+   "notebook": "跨時期總覽",
+   "status": "mirrored",
+   "mirrored_hash": "94355904f1338a83"
+  },
+  {
+   "path": "notes/taiwan-culture/taiwan-history-reading-list-index.md",
+   "owner": "mochi",
+   "notebook": "跨時期總覽",
+   "status": "mirrored",
+   "mirrored_hash": "eb147f88bb4d1986"
+  },
+  {
+   "path": "notes/taiwan-culture/taiwan-household-ethnic-categories-qing-japanese.md",
+   "owner": "mochi",
+   "notebook": "跨時期總覽",
+   "status": "pending"
+  },
+  {
+   "path": "notes/taiwan-culture/taiwan-miracle-taigi-decline.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "pending"
+  },
+  {
+   "path": "notes/taiwan-culture/taiwan-old-place-names-map.md",
+   "owner": "mochi",
+   "notebook": "跨時期總覽",
+   "status": "mirrored",
+   "mirrored_hash": "139972cc06365c31"
+  },
+  {
+   "path": "notes/taiwan-culture/taiwanese-opera-wartime-control-legend.md",
+   "owner": "mochi",
+   "notebook": "日治",
+   "status": "mirrored",
+   "mirrored_hash": "8a7366b1658810df"
+  },
+  {
+   "path": "notes/taiwan-culture/tea-gold-business-war.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "mirrored",
+   "mirrored_hash": "e33456bb687c31fc"
+  },
+  {
+   "path": "notes/taiwan-culture/toketok-le-gendre.md",
+   "owner": "mochi",
+   "notebook": "清治",
+   "status": "mirrored",
+   "mirrored_hash": "720480d11dd4a045"
+  },
+  {
+   "path": "notes/taiwan-culture/transitional-justice-case-identification.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "mirrored",
+   "mirrored_hash": "d57ceab3f59fac9b"
+  },
+  {
+   "path": "notes/taiwan-culture/tsai-ah-sin.md",
+   "owner": "mochi",
+   "notebook": "日治",
+   "status": "mirrored",
+   "mirrored_hash": "0a7106ab7dafd247"
+  },
+  {
+   "path": "notes/taiwan-culture/tsiankok-formosa-page-survey.md",
+   "owner": "mochi",
+   "notebook": "跨時期總覽",
+   "status": "mirrored",
+   "mirrored_hash": "ad8b901003ba8031"
+  },
+  {
+   "path": "notes/taiwan-culture/untold-herstory-review.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "mirrored",
+   "mirrored_hash": "a6383eeaa87feeec"
+  },
+  {
+   "path": "notes/taiwan-culture/wild-lily-era-520.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "mirrored",
+   "mirrored_hash": "da224a41766e13b7"
+  },
+  {
+   "path": "notes/taiwan-culture/wild-lily-first-night-1990.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "mirrored",
+   "mirrored_hash": "295e1984bdc7eb6a"
+  },
+  {
+   "path": "notes/taiwan-culture/wu-congmin-taiwan-economy-400-course-index.md",
+   "owner": "mochi",
+   "notebook": "跨時期總覽",
+   "status": "mirrored",
+   "mirrored_hash": "d3bc5e7b64559675"
+  },
+  {
+   "path": "notes/taiwan-culture/wu-tsung-min-taiwan-economy-400-years.md",
+   "owner": "mochi",
+   "notebook": "跨時期總覽",
+   "status": "mirrored",
+   "mirrored_hash": "37ec125a2797943a"
+  },
+  {
+   "path": "notes/taiwan-culture/wu-tsung-min-youtube-course.md",
+   "owner": "mochi",
+   "notebook": "跨時期總覽",
+   "status": "mirrored",
+   "mirrored_hash": "cf94cfe6f8253544"
+  },
+  {
+   "path": "notes/taiwan-culture/yang-kuei-227.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "mirrored",
+   "mirrored_hash": "982aedcdc4aa80aa"
+  },
+  {
+   "path": "notes/taiwan-culture/yi-chin-chuan-tokyo-office.md",
+   "owner": "mochi",
+   "notebook": "中華殖民(1945後)",
+   "status": "pending"
+  },
+  {
+   "path": "purpose.md",
+   "owner": "arwen",
+   "notebook": "second-brain-method",
+   "status": "mirrored",
+   "mirrored_hash": "40fd87adb17af0b0"
+  }
+ ]
 }
