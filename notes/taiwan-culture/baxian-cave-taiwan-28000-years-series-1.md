@@ -4,44 +4,44 @@ type: synthesis
 aliases: []
 categories: [taiwan-history]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S1 文化部公告補充國定八仙洞考古遺址指定理由（行政院公報，2024）"
- url: https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030149/ch05/type3/gov46/num16/Eg.pdf
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S2 洪曉純等〈海外出土的台灣玉及其卑南文化要素〉田野考古15卷1期（2012）"
- url: http://www.academia.edu/14506666/2012_%E6%B5%B7%E5%A4%96%E5%87%BA%E5%9C%9F%E7%9A%84%E5%8F%B0%E7%81%A3%E7%8E%89%E5%8F%8A%E5%85%B6%E5%8D%91%E5%8D%97%E6%96%87%E5%8C%96%E8%A6%97%E7%B4%A0
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S3 文化部國立臺灣史前文化博物館南島研究工作坊紀錄（Bellwood、洪曉純發表）"
- url: https://www.moc.gov.tw/News_Content.aspx?n=105&s=41253
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S4 大坌坑文化（彙編條目，僅作線索對照，不計獨立）"
- url: https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%9D%8C%E5%9D%91%E6%96%87%E5%8C%96
- accessed: 2026-12-29
- type: other
- independent: false
- public_scope: public
- - title: "S5 起點貼文與留言（公開貼文，公開貼文，不計獨立）"
- url: https://facebook.com/710966136/posts/pfbid02sU55FU1NBCyNSMoMMLKH45tZpeFi8M2tJhhw9EwGjmYQC2hKL5VEin58sRZAFAUKl/
- public_scope: public
- accessed: 2026-12-29
- type: other
- independent: false
+  - title: "S1 文化部公告補充國定八仙洞考古遺址指定理由（行政院公報，2024）"
+    url: https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030149/ch05/type3/gov46/num16/Eg.pdf
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S2 洪曉純等〈海外出土的台灣玉及其卑南文化要素〉田野考古15卷1期（2012）"
+    url: http://www.academia.edu/14506666/2012_%E6%B5%B7%E5%A4%96%E5%87%BA%E5%9C%9F%E7%9A%84%E5%8F%B0%E7%81%A3%E7%8E%89%E5%8F%8A%E5%85%B6%E5%8D%91%E5%8D%97%E6%96%87%E5%8C%96%E8%A6%97%E7%B4%A0
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S3 文化部國立臺灣史前文化博物館南島研究工作坊紀錄（Bellwood、洪曉純發表）"
+    url: https://www.moc.gov.tw/News_Content.aspx?n=105&s=41253
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S4 大坌坑文化（彙編條目，僅作線索對照，不計獨立）"
+    url: https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%9D%8C%E5%9D%91%E6%96%87%E5%8C%96
+    accessed: 2026-12-29
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S5 起點貼文與留言（公開貼文，公開貼文，不計獨立）"
+    url: https://facebook.com/710966136/posts/pfbid02sU55FU1NBCyNSMoMMLKH45tZpeFi8M2tJhhw9EwGjmYQC2hKL5VEin58sRZAFAUKl/
+    public_scope: public
+    accessed: 2026-12-29
+    type: other
+    independent: false
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-29
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-29
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-29

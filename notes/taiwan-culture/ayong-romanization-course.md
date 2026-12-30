@@ -9,6 +9,7 @@ quality:
   publishable: false
 sources:
   - title: "S0 臉書珍藏貼文（台語社團分享，公開貼文，僅作線索登記）"
+    url: "https://facebook.com/groups/tuiginakongtaigu/permalink/3891158687671691/"
     public_scope: public
     accessed: 2026-12-30
     type: article
@@ -78,3 +79,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 未裁決清單（FU）
 
 - 被分享集數與原出處確認（受眾核實）；作者身分細節文獻；社團正式名稱與公開範圍核實（P0）。
+
+## 相關
+
+- [[notes/taiwan-culture/taigisia-poj-teaching|台語社 POJ 教學與以台灣話講台灣史（歸屬層）]]
+- [[notes/taiwan-culture/tailo-learning-card|台羅拼音小卡分享（歸屬層）]]

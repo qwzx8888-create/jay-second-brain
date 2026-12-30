@@ -4,38 +4,38 @@ type: synthesis
 aliases: []
 categories: [taiwan-culture, taigi]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏推薦貼文（公開貼文，僅作線索登記）"
- url: https://facebook.com/1124724010/posts/pfbid0ARwrSWaCt5knvgim1KvdydNYnsCzTYQ2d4TceFBw2oZzjKtq9SDmMrTSkxJx7ymyl/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 YouTube百工職魂第一集-台灣製材業的興衰《貴森木業》（目映·台北頻道、嘉義製材、吳博文老闆）"
- url: "https://www.youtube.com/watch?v=R3sYUE1UXA4&list=PL-wOEj7Kwk_7xn8_bL6iBTAGMCrXRewon"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S2 總統府文化總會《匠人魂》影片發布（2017年起記錄百工職人、第50集里程碑）"
- url: "https://www.president.gov.tw/NEWS/28566"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S3 教育部CIRN教學圖書網鄭順聰著作（台語好日子、台語心花開）"
- url: "https://cirn.k12ea.gov.tw/Book/bookList.aspx?mode=keyword&author=鄭順聰"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏推薦貼文（公開貼文，僅作線索登記）"
+    url: https://facebook.com/1124724010/posts/pfbid0ARwrSWaCt5knvgim1KvdydNYnsCzTYQ2d4TceFBw2oZzjKtq9SDmMrTSkxJx7ymyl/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 YouTube百工職魂第一集-台灣製材業的興衰《貴森木業》（目映·台北頻道、嘉義製材、吳博文老闆）"
+    url: "https://www.youtube.com/watch?v=R3sYUE1UXA4&list=PL-wOEj7Kwk_7xn8_bL6iBTAGMCrXRewon"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S2 總統府文化總會《匠人魂》影片發布（2017年起記錄百工職人、第50集里程碑）"
+    url: "https://www.president.gov.tw/NEWS/28566"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S3 教育部CIRN教學圖書網鄭順聰著作（台語好日子、台語心花開）"
+    url: "https://cirn.k12ea.gov.tw/Book/bookList.aspx?mode=keyword&author=鄭順聰"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30
