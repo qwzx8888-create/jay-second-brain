@@ -4,56 +4,56 @@ type: synthesis
 aliases: []
 categories: [taiwan-history]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
- url: https://facebook.com/1115360754/posts/pfbid02Rn7kDEX2bA7XLRJhHnDXtFvbdXSgy46GF4hV4Fxo6S3MSBJvv4byJ7LyawZiKpkol/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 維基百科臺灣史前時期條目（彙編，長濱文化、左鎮人2015重測約三千年前、新石器始於約六千五百年前、史前無文字紀錄）"
- url: "https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E5%8F%B2%E5%89%8D%E6%99%82%E6%9C%9F"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S2 Shi et al. 2005 Y-Chromosome Evidence of Southern Origin of O3-M122, American Journal of Human Genetics（M122南方起源、約二萬五千至三萬年前北遷）"
- url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC1226206/"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
- - title: "S3 Shi et al. 2008 D-M174 phylogeography, BMC Biology（M174分布西藏日本安達曼、南方起源約六萬年前北擴）"
- url: "https://link.springer.com/article/10.1186/1741-7007-6-45"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
- - title: "S4 維基百科臺灣的名稱條目（彙編，Ilha Formosa一說1544年尚無直接明確證據、十六世紀地圖標示與1580年代後漸專指台灣）"
- url: "https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E7%9A%84%E5%90%8D%E7%A7%B0"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S5 維基百科閩南語條目（彙編，漢語閩語沿海閩語、文白異讀現象、原始閩語與分化）"
- url: "https://zh.wikipedia.org/wiki/%E9%96%A9%E5%8D%97%E8%AA%9E"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S6 國立清華大學Rewriting Taiwan's Prehistory研究報導（左鎮人2015 AMS碳十四重測約三千年前、八仙洞舊石器證據至少三萬年）"
- url: "http://nthu-en.site.nthu.edu.tw/p/未完成-1003-100181.php"
- accessed: 2026-12-30
- type: archive
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
+    url: https://facebook.com/1115360754/posts/pfbid02Rn7kDEX2bA7XLRJhHnDXtFvbdXSgy46GF4hV4Fxo6S3MSBJvv4byJ7LyawZiKpkol/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 維基百科臺灣史前時期條目（彙編，長濱文化、左鎮人2015重測約三千年前、新石器始於約六千五百年前、史前無文字紀錄）"
+    url: "https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E5%8F%B2%E5%89%8D%E6%99%82%E6%9C%9F"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S2 Shi et al. 2005 Y-Chromosome Evidence of Southern Origin of O3-M122, American Journal of Human Genetics（M122南方起源、約二萬五千至三萬年前北遷）"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC1226206/"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S3 Shi et al. 2008 D-M174 phylogeography, BMC Biology（M174分布西藏日本安達曼、南方起源約六萬年前北擴）"
+    url: "https://link.springer.com/article/10.1186/1741-7007-6-45"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S4 維基百科臺灣的名稱條目（彙編，Ilha Formosa一說1544年尚無直接明確證據、十六世紀地圖標示與1580年代後漸專指台灣）"
+    url: "https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E7%9A%84%E5%90%8D%E7%A7%B0"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S5 維基百科閩南語條目（彙編，漢語閩語沿海閩語、文白異讀現象、原始閩語與分化）"
+    url: "https://zh.wikipedia.org/wiki/%E9%96%A9%E5%8D%97%E8%AA%9E"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S6 國立清華大學Rewriting Taiwan's Prehistory研究報導（左鎮人2015 AMS碳十四重測約三千年前、八仙洞舊石器證據至少三萬年）"
+    url: "http://nthu-en.site.nthu.edu.tw/p/未完成-1003-100181.php"
+    accessed: 2026-12-30
+    type: archive
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30

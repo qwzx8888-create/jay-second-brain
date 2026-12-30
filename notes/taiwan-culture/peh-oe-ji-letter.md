@@ -4,44 +4,44 @@ type: synthesis
 aliases: []
 categories: [taiwan-history, taigi]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（粉專公開貼文，僅作線索登記）"
- url: https://facebook.com/100063748490386/posts/pfbid0QVdtcEgtshh1PHGtnZUTcJZfwmThRpfY8ZXsnYfZ77py8koS2T99G1sz4j7pNqdel/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 台灣教會公報沿革彙編（1885-07-12創刊《台灣府城教會報》白話字、1969-03末期白話字版、1969-12改華語漢字）"
- url: "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E6%95%99%E6%9C%83%E5%85%AC%E5%A0%B1"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S2 白話字彙編（羅馬字母書寫台語正寫法、1865馬雅各推行、1885教會報、1970年代國語政策禁止、2006台羅拼音基礎；清末極盛數十萬讀者引酒井亨2003）"
- url: "https://zh.wikipedia.org/wiki/%E7%99%BD%E8%A9%B1%E5%AD%97"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S3 新港文書彙編（17世紀荷蘭宣教師以羅馬字記西拉雅語、番仔契現存約140多件、最晚1784至1813年雙語契約）"
- url: "https://zh.wikipedia.org/zh-mo/%E6%96%B0%E6%B8%AF%E6%96%87%E6%9B%B8"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S4 林香薇〈臺灣黃塗本與大陸閩南語歌仔冊的語文比較舉隅〉《漢學研究》40卷2期2022（歌仔冊漢字借音訓讀、1826年刊本、台灣1916年後大量印刷）"
- url: "https://ccsndb.ncl.edu.tw/nclccs/pdf/01_040_002_01_08.pdf"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏貼文（粉專公開貼文，僅作線索登記）"
+    url: https://facebook.com/100063748490386/posts/pfbid0QVdtcEgtshh1PHGtnZUTcJZfwmThRpfY8ZXsnYfZ77py8koS2T99G1sz4j7pNqdel/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 台灣教會公報沿革彙編（1885-07-12創刊《台灣府城教會報》白話字、1969-03末期白話字版、1969-12改華語漢字）"
+    url: "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E6%95%99%E6%9C%83%E5%85%AC%E5%A0%B1"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S2 白話字彙編（羅馬字母書寫台語正寫法、1865馬雅各推行、1885教會報、1970年代國語政策禁止、2006台羅拼音基礎；清末極盛數十萬讀者引酒井亨2003）"
+    url: "https://zh.wikipedia.org/wiki/%E7%99%BD%E8%A9%B1%E5%AD%97"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S3 新港文書彙編（17世紀荷蘭宣教師以羅馬字記西拉雅語、番仔契現存約140多件、最晚1784至1813年雙語契約）"
+    url: "https://zh.wikipedia.org/zh-mo/%E6%96%B0%E6%B8%AF%E6%96%87%E6%9B%B8"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S4 林香薇〈臺灣黃塗本與大陸閩南語歌仔冊的語文比較舉隅〉《漢學研究》40卷2期2022（歌仔冊漢字借音訓讀、1826年刊本、台灣1916年後大量印刷）"
+    url: "https://ccsndb.ncl.edu.tw/nclccs/pdf/01_040_002_01_08.pdf"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30
