@@ -1,0 +1,28 @@
+name: mirror-manifest-autofill
+# merge 後自動補列（2026-12-30 使用者核可）：manifest 是衍生登記、
+# 不是知識真相，新頁缺列不擋 merge，進 main 後在此補 pending 列。
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  autofill:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 scripts/autofill_mirror_manifest.py
+      - name: commit if changed
+        run: |
+          if git diff --quiet mirror-manifest.json; then
+            echo "no missing rows"
+            exit 0
+          fi
+          git config user.name "mirror-manifest-autofill"
+          git config user.email "mirror-manifest-autofill@users.noreply.github.com"
+          git add mirror-manifest.json
+          git commit -m "mirror-manifest: merge 後自動補列 pending"
+          git push
