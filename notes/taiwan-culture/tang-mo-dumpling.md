@@ -4,50 +4,50 @@ type: synthesis
 aliases: []
 categories: [taiwan-history, taiwan-literature]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（粉專公開貼文，僅作線索登記）"
- url: https://facebook.com/100064183291220/posts/pfbid0a19ZCwjryn9CcChs8Gr5kCQAgpsAHoMT9e8u2naCvBwRDxkotpxEt2NULiAekVTzl/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 山東流亡師生冤獄案彙編（八校八千餘學生抵澎湖、1949-07-13編兵衝突、張敏之鄒鑑與五學生馬場町槍決、牽連109名）"
- url: "https://zh.wikipedia.org/wiki/%E5%B1%B1%E6%9D%B1%E6%81%8B%E4%BA%A1%E5%B8%AB%E7%94%9F%E5%86%A4%E7%8D%84%E6%A1%88"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S2 澎湖七一三事件整理（1949-12-11馬場町槍決兩校長五學生、涉案103人說、軍法判決1949-11-10）"
- url: "https://taiwan.md/history/%E6%BE%8E%E6%B9%96%E4%B8%83%E4%B8%80%E4%B8%89%E4%BA%8B%E4%BB%B6/"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S3 臺灣十大名魚教材（一午二紅沙三鯧四馬加俗諺、馬加即康氏馬加鰆又叫馬鮫）"
- url: "https://tpomec.tp.edu.tw/archive/file/MDPoh7rngaPljYHlpKflkI3prZoo576F5Lul6Z2WKQ==5zl7cbtok.pdf"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S4 自由電子報食譜自由配鮮魚圖解（土魠魚又稱馬鮫魚、鮁魚、竹鮫、馬加魚）"
- url: "https://food.ltn.com.tw/print/1521"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
- - title: "S5 文化部Books From Taiwan唐墨作者頁（公開著作與文學獎紀錄，僅用筆名）"
- url: "https://booksfromtaiwan.moc.gov.tw/authors_info.php?id=2223"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏貼文（粉專公開貼文，僅作線索登記）"
+    url: https://facebook.com/100064183291220/posts/pfbid0a19ZCwjryn9CcChs8Gr5kCQAgpsAHoMT9e8u2naCvBwRDxkotpxEt2NULiAekVTzl/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 山東流亡師生冤獄案彙編（八校八千餘學生抵澎湖、1949-07-13編兵衝突、張敏之鄒鑑與五學生馬場町槍決、牽連109名）"
+    url: "https://zh.wikipedia.org/wiki/%E5%B1%B1%E6%9D%B1%E6%81%8B%E4%BA%A1%E5%B8%AB%E7%94%9F%E5%86%A4%E7%8D%84%E6%A1%88"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S2 澎湖七一三事件整理（1949-12-11馬場町槍決兩校長五學生、涉案103人說、軍法判決1949-11-10）"
+    url: "https://taiwan.md/history/%E6%BE%8E%E6%B9%96%E4%B8%83%E4%B8%80%E4%B8%89%E4%BA%8B%E4%BB%B6/"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S3 臺灣十大名魚教材（一午二紅沙三鯧四馬加俗諺、馬加即康氏馬加鰆又叫馬鮫）"
+    url: "https://tpomec.tp.edu.tw/archive/file/MDPoh7rngaPljYHlpKflkI3prZoo576F5Lul6Z2WKQ==5zl7cbtok.pdf"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S4 自由電子報食譜自由配鮮魚圖解（土魠魚又稱馬鮫魚、鮁魚、竹鮫、馬加魚）"
+    url: "https://food.ltn.com.tw/print/1521"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S5 文化部Books From Taiwan唐墨作者頁（公開著作與文學獎紀錄，僅用筆名）"
+    url: "https://booksfromtaiwan.moc.gov.tw/authors_info.php?id=2223"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30

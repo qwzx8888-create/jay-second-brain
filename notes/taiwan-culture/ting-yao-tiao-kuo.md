@@ -4,50 +4,50 @@ type: synthesis
 aliases: []
 categories: [taiwan-history]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
- url: https://facebook.com/100000282831092/posts/pfbid0gYyrbpi1rLSYUDheCbK3VSHQxNaaVpp98Ckmdc91Y1ioTAbEgd25FpfhcrMtniGYl/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 丁窈窕彙編（1927-12-21至1956-07-24、郵電支部案逮捕51人判刑14人、2019促轉會平反、香菸盒青絲、1979埋髮金龜樹）"
- url: "https://zh.wikipedia.org/wiki/%E4%B8%81%E7%AA%88%E7%AA%95"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S2 Taipei Times 2021-07-18 Taiwan in Time（丁施1956-07-24槍決、告密信被吳麗水燒毀、刑求供詞、組織虛構說）"
- url: "https://www.taipeitimes.com/News/feat/archives/2021/07/18/2003761034"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
- - title: "S3 總統府公報第253號1950-06-13戡亂時期檢肅匪諜條例第14條（沒收財產30%告密檢舉人獎金、35%承辦出力人員獎金及破案費用）"
- url: "https://www.president.gov.tw/Portals/0/Bulletins/paper/PDF/253-13.PDF"
- accessed: 2026-12-30
- type: archive
- independent: true
- public_scope: public
- - title: "S4 Taipei Times 2015-08-12（蘇迪勒颱風吹倒台南女中人權樹/窈窕樹、校方邀專家搶救）"
- url: "https://www.taipeitimes.com/News/taiwan/archives/2015/08/12/2003625174"
- accessed: 2026-12-30
- type: article
- independent: false
- public_scope: public
- - title: "S5 教育部人權教育資源網《丁窈窕樹：樹á跤ê自由夢》運用指引（民國110年台語繪本、原型丁窈窕、2015金龜樹傾倒）"
- url: "https://hre.pro.edu.tw/storage/files/63【運用指引】《丁窈窕樹：樹á跤ê自由夢》(公告）.pdf"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
+    url: https://facebook.com/100000282831092/posts/pfbid0gYyrbpi1rLSYUDheCbK3VSHQxNaaVpp98Ckmdc91Y1ioTAbEgd25FpfhcrMtniGYl/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 丁窈窕彙編（1927-12-21至1956-07-24、郵電支部案逮捕51人判刑14人、2019促轉會平反、香菸盒青絲、1979埋髮金龜樹）"
+    url: "https://zh.wikipedia.org/wiki/%E4%B8%81%E7%AA%88%E7%AA%95"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S2 Taipei Times 2021-07-18 Taiwan in Time（丁施1956-07-24槍決、告密信被吳麗水燒毀、刑求供詞、組織虛構說）"
+    url: "https://www.taipeitimes.com/News/feat/archives/2021/07/18/2003761034"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S3 總統府公報第253號1950-06-13戡亂時期檢肅匪諜條例第14條（沒收財產30%告密檢舉人獎金、35%承辦出力人員獎金及破案費用）"
+    url: "https://www.president.gov.tw/Portals/0/Bulletins/paper/PDF/253-13.PDF"
+    accessed: 2026-12-30
+    type: archive
+    independent: true
+    public_scope: public
+  - title: "S4 Taipei Times 2015-08-12（蘇迪勒颱風吹倒台南女中人權樹/窈窕樹、校方邀專家搶救）"
+    url: "https://www.taipeitimes.com/News/taiwan/archives/2015/08/12/2003625174"
+    accessed: 2026-12-30
+    type: article
+    independent: false
+    public_scope: public
+  - title: "S5 教育部人權教育資源網《丁窈窕樹：樹á跤ê自由夢》運用指引（民國110年台語繪本、原型丁窈窕、2015金龜樹傾倒）"
+    url: "https://hre.pro.edu.tw/storage/files/63【運用指引】《丁窈窕樹：樹á跤ê自由夢》(公告）.pdf"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30
