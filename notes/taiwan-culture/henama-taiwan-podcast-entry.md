@@ -84,3 +84,7 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 
 - [[notes/taiwan-culture/taigisia-poj-teaching|台語社 POJ 教學與以台灣話講台灣史（歸屬層）]]
 - [[notes/taiwan-culture/taiwan-southern-min-resources|Taiwan Southern Min 台語學習資源彙整分享（歸屬層）]]
+
+## 相關條目（反向連結補齊）
+
+- [[notes/taiwan-culture/taiwan-xuetang-closure-2019|「台灣學堂要關門了」2019 年轉介（歸屬層，機構未明）]]
