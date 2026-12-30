@@ -114,3 +114,9 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 相關
 
 - [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
+
+## 相關條目（反向連結補齊）
+
+- [[notes/taiwan-culture/kinship-terms-chart|台灣人親族稱謂圖與留言討論（歸屬層）]]
+- [[notes/taiwan-culture/taigi-hanji-line-image|台文漢字 Line 序大圖「佮意罔鬥湠」（歸屬層）]]
+- [[notes/taiwan-culture/wanpi-taigi-words-39|「頑皮」台語詞彙分享（39 未明，歸屬層）]]

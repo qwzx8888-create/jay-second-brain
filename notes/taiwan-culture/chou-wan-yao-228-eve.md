@@ -286,3 +286,8 @@ updated: 2026-12-17
 2. `notes/taiwan-culture/228-folk-commemoration.md` 擴寫草稿版已有路徑式反向連結回本篇，已雙向，無待補。
 3. `notes/taiwan-culture/march-8-reinforcements-keelung-1947.md` 公開現行版尚無反向連結，其擴寫草稿版已有路徑式反向連結，待該篇簽核併入後清零。
 4. `notes/taiwan-culture/taiwan-history-overview.md` 公開現行版與擴寫草稿版皆有路徑式反向連結回本篇，已雙向，無待補。
+
+## 相關條目（反向連結補齊）
+
+- [[notes/taiwan-culture/budai-needle-228-keelung|二二八「布袋針」穿手與基隆港主張（歸屬層）]]
+- [[notes/taiwan-culture/lu-pin-chin-farewell-letter-1947|盧鈵欽遺書要旨與 1947 年嘉義火車站廣場三次公開處決（周婉窈主張層；遺書只自述整理）]]
