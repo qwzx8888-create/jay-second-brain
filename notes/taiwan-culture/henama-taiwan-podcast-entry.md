@@ -79,3 +79,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 未裁決清單（FU）
 
 - 粉專頁面類型簡介貼文範圍補讀確認；逐集主題索引盤點；公開範圍核實。
+
+## 相關
+
+- [[notes/taiwan-culture/taigisia-poj-teaching|台語社 POJ 教學與以台灣話講台灣史（歸屬層）]]
+- [[notes/taiwan-culture/taiwan-southern-min-resources|Taiwan Southern Min 台語學習資源彙整分享（歸屬層）]]
