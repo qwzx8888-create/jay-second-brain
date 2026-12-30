@@ -4,38 +4,38 @@ type: synthesis
 aliases: []
 categories: [taiwan-history, taigi]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
- url: https://facebook.com/646443000/posts/pfbid0366YTim1nkaKVN2uKDafDEhD4RnfHYSi9QGBXQWy6JRtKA3otkVtXhsM3Q9qKQFGAl/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 鄭新助生平整理（1941年生、第3屆國民大會代表1996-2000、高雄市議員、快樂聯播網節目主持人）"
- url: "https://zh.wikipedia.org/wiki/%E9%84%AD%E6%96%B0%E5%8A%A9"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S2 二二八事件整理（1947-02-27緝菸衝突、02-28擴大、行政院1992年公布研究報告）"
- url: "https://zh.wikipedia.org/wiki/taiwan-history%E4%BA%8B%E4%BB%B6"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S3 教育部臺灣台語常用詞辭典（台語歷史詞彙用字讀音核對基準）"
- url: "https://sutian.moe.edu.tw/"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
+    url: https://facebook.com/646443000/posts/pfbid0366YTim1nkaKVN2uKDafDEhD4RnfHYSi9QGBXQWy6JRtKA3otkVtXhsM3Q9qKQFGAl/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 鄭新助生平整理（1941年生、第3屆國民大會代表1996-2000、高雄市議員、快樂聯播網節目主持人）"
+    url: "https://zh.wikipedia.org/wiki/%E9%84%AD%E6%96%B0%E5%8A%A9"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S2 二二八事件整理（1947-02-27緝菸衝突、02-28擴大、行政院1992年公布研究報告）"
+    url: "https://zh.wikipedia.org/wiki/taiwan-history%E4%BA%8B%E4%BB%B6"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S3 教育部臺灣台語常用詞辭典（台語歷史詞彙用字讀音核對基準）"
+    url: "https://sutian.moe.edu.tw/"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30
