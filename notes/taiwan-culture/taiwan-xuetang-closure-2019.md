@@ -66,3 +66,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 未裁決清單（FU）
 
 - 被分享公告原文（機構全名、地點、日期、原因）；同名機構逐一區辨；留言缺口補讀。
+
+## 相關
+
+- [[notes/taiwan-culture/henama-taiwan-podcast-entry|台灣人台灣事：全台語Podcast與粉專入口（合併登記）]]
+- [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
