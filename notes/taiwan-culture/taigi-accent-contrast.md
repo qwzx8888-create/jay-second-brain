@@ -4,26 +4,26 @@ type: synthesis
 aliases: []
 categories: [taiwan-culture, taigi]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（粉專公開貼文，僅作線索登記）"
- url: https://facebook.com/100089755723578/posts/pfbid0Xc1oWkCzEk4nCnRsDbwCr5ZBBkvfuh4f4w1ahVKZvh5BXBsBod2CjRMY1azMTh7Cl/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 教育部臺灣閩南語常用詞辭典（魚條與拼音說明）"
- url: "https://sutian.moe.edu.tw/zh-hant/"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏貼文（粉專公開貼文，僅作線索登記）"
+    url: https://facebook.com/100089755723578/posts/pfbid0Xc1oWkCzEk4nCnRsDbwCr5ZBBkvfuh4f4w1ahVKZvh5BXBsBod2CjRMY1azMTh7Cl/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 教育部臺灣閩南語常用詞辭典（魚條與拼音說明）"
+    url: "https://sutian.moe.edu.tw/zh-hant/"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30

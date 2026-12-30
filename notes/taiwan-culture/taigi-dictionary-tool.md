@@ -9,6 +9,7 @@ quality:
   publishable: false
 sources:
   - title: "S0 臉書珍藏貼文（台語社團分享，公開貼文，僅作線索登記）"
+    url: "https://facebook.com/groups/tuiginakongtaigu/permalink/3508051359315761/"
     public_scope: public
     accessed: 2026-12-30
     type: article
@@ -85,3 +86,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 未裁決清單（FU）
 
 - 截圖原圖逐格轉錄（原圖私人存檔、轉錄表格公開）；Chrome 商店頁實讀與安裝實測；家庭教典詞目原文；社團正式名稱與公開範圍核實（P0）。
+
+## 相關
+
+- [[notes/taiwan-culture/ayong-romanization-course|阿勇台語「線頂羅馬字」課程（歸屬層）]]
+- [[notes/taiwan-culture/taiwan-southern-min-resources|Taiwan Southern Min 台語學習資源彙整分享（歸屬層）]]
