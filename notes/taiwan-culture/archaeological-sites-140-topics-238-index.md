@@ -4,44 +4,44 @@ type: synthesis
 aliases: []
 categories: [taiwan-history]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文先版（2024-10-11，粉專公開貼文，僅作線索登記）"
- url: https://facebook.com/100063748490386/posts/pfbid02LbnjVtzoaFsMN5P59vQ4CFMnkKPF9UgGzposYwZincETuF2q72Y8kL5oFtemw2h1l/
- public_scope: public
- accessed: 2026-12-29
- type: article
- independent: false
- - title: "S0b 臉書珍藏貼文後版（2025-04-21，粉專公開貼文，僅作線索登記）"
- url: https://facebook.com/100063748490386/posts/pfbid02zBJ68YF33dHvcuAkvfoLGwcCsedHiuJwz76tKrioA9riESttayGyL9qaPpJmSYKTl/
- public_scope: public
- accessed: 2026-12-29
- type: article
- independent: false
- - title: "S1 監察院文資保存建議（截至2023-08考古遺址2990處：指定55、列冊79、學術普查2856）"
- url: "https://www.cy.gov.tw/News_Content.aspx?n=795&s=31740"
- accessed: 2026-12-29
- type: archive
- independent: true
- public_scope: public
- - title: "S2 文化部文化資產數統計（2026-05-31登錄考古遺址58處）"
- url: "https://stat.moc.gov.tw/ImportantPointer_LatestDownload.aspx?sqno=4"
- accessed: 2026-12-29
- type: archive
- independent: true
- public_scope: public
- - title: "S3 今周刊想像中的臺灣邦聯時代（大肚邦聯、大龜文酋邦、瑯嶠十八番社彙編，翁佳音等）"
- url: "https://www.businesstoday.com.tw/article/category/154685/post/201812060013/"
- accessed: 2026-12-29
- type: other
- independent: false
- public_scope: public
+  - title: "S0 臉書珍藏貼文先版（2024-10-11，粉專公開貼文，僅作線索登記）"
+    url: https://facebook.com/100063748490386/posts/pfbid02LbnjVtzoaFsMN5P59vQ4CFMnkKPF9UgGzposYwZincETuF2q72Y8kL5oFtemw2h1l/
+    public_scope: public
+    accessed: 2026-12-29
+    type: article
+    independent: false
+  - title: "S0b 臉書珍藏貼文後版（2025-04-21，粉專公開貼文，僅作線索登記）"
+    url: https://facebook.com/100063748490386/posts/pfbid02zBJ68YF33dHvcuAkvfoLGwcCsedHiuJwz76tKrioA9riESttayGyL9qaPpJmSYKTl/
+    public_scope: public
+    accessed: 2026-12-29
+    type: article
+    independent: false
+  - title: "S1 監察院文資保存建議（截至2023-08考古遺址2990處：指定55、列冊79、學術普查2856）"
+    url: "https://www.cy.gov.tw/News_Content.aspx?n=795&s=31740"
+    accessed: 2026-12-29
+    type: archive
+    independent: true
+    public_scope: public
+  - title: "S2 文化部文化資產數統計（2026-05-31登錄考古遺址58處）"
+    url: "https://stat.moc.gov.tw/ImportantPointer_LatestDownload.aspx?sqno=4"
+    accessed: 2026-12-29
+    type: archive
+    independent: true
+    public_scope: public
+  - title: "S3 今周刊想像中的臺灣邦聯時代（大肚邦聯、大龜文酋邦、瑯嶠十八番社彙編，翁佳音等）"
+    url: "https://www.businesstoday.com.tw/article/category/154685/post/201812060013/"
+    accessed: 2026-12-29
+    type: other
+    independent: false
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-29
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-29
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-29

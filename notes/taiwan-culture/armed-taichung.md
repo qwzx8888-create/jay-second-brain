@@ -4,50 +4,50 @@ type: synthesis
 aliases: []
 categories: [taiwan-history, taiwan-culture]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（粉專公開貼文，僅作線索登記）"
- url: https://facebook.com/100087193214368/posts/pfbid02WfqxjmKWViDWPU9SsvKm4LpXB2R4Cr9MgsiMeLry8rTXnV6XzKdHTiHNxLqeB7hol/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 二七部隊整理（1947-03-06干城集結約400人、謝雪紅總指揮鍾逸人隊長、飯丸後勤、新文化協會2016年起座談導覽、紀錄片兩年拍攝）"
- url: "https://taiwan.md/history/%E4%BA%8C%E4%B8%83%E9%83%A8%E9%9A%8A/"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S2 Taipei Times黃金島專文（2017二七部隊紀錄片、台中紀念碑2017年設立、烏牛欄戰役）"
- url: "https://www.taipeitimes.com/News/feat/archives/2019/01/20/2003708270"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
- - title: "S3 關鍵評論網二七部隊老兵專訪（鍾逸人命名由來、台中新文化協會協助訪談）"
- url: "https://www.thenewslens.com/feature/27cohort/62236"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
- - title: "S4 二七部隊條目彙編（高菊花等三位醫護女學生隨隊、2017干城公園紀念碑揭碑捐贈）"
- url: "https://zh.wikipedia.org/wiki/%E4%BA%8C%E4%B8%83%E9%83%A8%E9%9A%8A"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S5 台灣教授協會夏季學校手冊（陳彥斌為台中市新文化協會執行長、前記者經歷）"
- url: "https://www.twcenter.org.tw/wp-content/uploads/2023/07/g03_25_03_07.pdf"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏貼文（粉專公開貼文，僅作線索登記）"
+    url: https://facebook.com/100087193214368/posts/pfbid02WfqxjmKWViDWPU9SsvKm4LpXB2R4Cr9MgsiMeLry8rTXnV6XzKdHTiHNxLqeB7hol/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 二七部隊整理（1947-03-06干城集結約400人、謝雪紅總指揮鍾逸人隊長、飯丸後勤、新文化協會2016年起座談導覽、紀錄片兩年拍攝）"
+    url: "https://taiwan.md/history/%E4%BA%8C%E4%B8%83%E9%83%A8%E9%9A%8A/"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S2 Taipei Times黃金島專文（2017二七部隊紀錄片、台中紀念碑2017年設立、烏牛欄戰役）"
+    url: "https://www.taipeitimes.com/News/feat/archives/2019/01/20/2003708270"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S3 關鍵評論網二七部隊老兵專訪（鍾逸人命名由來、台中新文化協會協助訪談）"
+    url: "https://www.thenewslens.com/feature/27cohort/62236"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S4 二七部隊條目彙編（高菊花等三位醫護女學生隨隊、2017干城公園紀念碑揭碑捐贈）"
+    url: "https://zh.wikipedia.org/wiki/%E4%BA%8C%E4%B8%83%E9%83%A8%E9%9A%8A"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S5 台灣教授協會夏季學校手冊（陳彥斌為台中市新文化協會執行長、前記者經歷）"
+    url: "https://www.twcenter.org.tw/wp-content/uploads/2023/07/g03_25_03_07.pdf"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30
