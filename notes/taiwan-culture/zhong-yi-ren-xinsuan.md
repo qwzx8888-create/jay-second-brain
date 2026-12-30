@@ -4,46 +4,46 @@ type: source
 aliases: []
 categories: [taiwan-history, taiwan-culture]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 status: draft
 lang: zh-TW
 created: 2026-12-29
 updated: 2026-12-30
 sources:
- - title: "S0 臉書公開貼文（僅作線索登記）"
-   url: https://facebook.com/1724338318/posts/pfbid0239XBibztMVaoE7NFGhp2deHmUyCRdtDBPznw61jKUADASKhSryyXMavCSYV4rsaYl/
-   public_scope: public
-   accessed: 2026-12-30
-   type: article
-   independent: true
-   public_scope: public
-   independent: false
- - title: "S1 臺大圖書館特色館藏黃昭堂書目清單（辛酸六十年 1988/1995/2009 版本紀錄）"
- url: https://speccoll.lib.ntu.edu.tw/a81273199380004786?text=&text_1=&text_2=&text_3=&order=text_2&sort=asc&page=101
- accessed: 2026-12-29
- type: archive
-   independent: true
-   public_scope: public
- - title: "S2 國立臺灣文學館虛擬博物館「鍾逸人：二七部隊部隊長」"
- url: https://tlvm.nmtl.gov.tw/en/Theme/ExhibitionArticleCont?Exbid=392
- accessed: 2026-12-29
- type: article
-   independent: true
-   public_scope: public
- - title: "S3 Taipei Times, Leader of guerrilla group that fought KMT, Chung Yi-jen, dies at age 102"
- url: https://www.taipeitimes.com/News/taiwan/archives/2023/03/22/2003796537
- accessed: 2026-12-29
- type: article
-   independent: true
-   public_scope: public
- - title: "S4 CiNii 圖書《此心不沉：陳簒地與二戰末期台灣人醫生》玉山社 2018.5"
- url: http://ci.nii.ac.jp/ncid/BD01157309
- accessed: 2026-12-29
- type: book
-   independent: true
-   public_scope: public
+  - title: "S0 臉書公開貼文（僅作線索登記）"
+    url: https://facebook.com/1724338318/posts/pfbid0239XBibztMVaoE7NFGhp2deHmUyCRdtDBPznw61jKUADASKhSryyXMavCSYV4rsaYl/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+    independent: false
+  - title: "S1 臺大圖書館特色館藏黃昭堂書目清單（辛酸六十年 1988/1995/2009 版本紀錄）"
+    url: https://speccoll.lib.ntu.edu.tw/a81273199380004786?text=&text_1=&text_2=&text_3=&order=text_2&sort=asc&page=101
+    accessed: 2026-12-29
+    type: archive
+    independent: true
+    public_scope: public
+  - title: "S2 國立臺灣文學館虛擬博物館「鍾逸人：二七部隊部隊長」"
+    url: https://tlvm.nmtl.gov.tw/en/Theme/ExhibitionArticleCont?Exbid=392
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S3 Taipei Times, Leader of guerrilla group that fought KMT, Chung Yi-jen, dies at age 102"
+    url: https://www.taipeitimes.com/News/taiwan/archives/2023/03/22/2003796537
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S4 CiNii 圖書《此心不沉：陳簒地與二戰末期台灣人醫生》玉山社 2018.5"
+    url: http://ci.nii.ac.jp/ncid/BD01157309
+    accessed: 2026-12-29
+    type: book
+    independent: true
+    public_scope: public
 reviewed:
   by: AI團隊查核（Claude、OpenAI、Google 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
   at: 2026-12-30
