@@ -4,44 +4,44 @@ type: synthesis
 aliases: []
 categories: [taiwan-history, taigi]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏社團貼文（公開貼文，僅作線索登記）"
- url: https://facebook.com/groups/tuiginakongtaigu/permalink/3495443310576566/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 三字經新纂白話註解條目（余饒理編撰、台南府城聚珍堂1894年初版800本179頁、1904再版2000本）"
- url: "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%AD%97%E7%B6%93%E6%96%B0%E7%BA%82%E7%99%BD%E8%A9%B1%E8%A8%BB%E8%A7%A3"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S2 Sam-jū-keng Sin-choān Pe̍k-ōa Chù-kái 原文數位本（1904台南府城印、漢字題名作三字經新撰白話註解、作者余饒理）"
- url: "https://zh-min-nan.wikisource.org/wiki/Sam-j%C5%AB-keng_Sin-cho%C4%81n_Pe%CC%8Dk-o%C4%81_Ch%C3%B9-k%C3%A1i"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S3 國立臺灣圖書館臺灣學講座白話字世界（1865英國長老教會帶入白話字、蔡培火十項管見1925、林茂生路德改教歷史戲1925）"
- url: "https://wwwacc.ntl.edu.tw/public/Attachment/011414403729.pdf"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
- - title: "S4 台灣教會公報沿革（1885-07-12巴克禮創辦台灣府城教會報、白話字出版、聚珍堂印行）"
- url: "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E6%95%99%E6%9C%83%E5%85%AC%E5%A0%B1"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
+  - title: "S0 臉書珍藏社團貼文（公開貼文，僅作線索登記）"
+    url: https://facebook.com/groups/tuiginakongtaigu/permalink/3495443310576566/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 三字經新纂白話註解條目（余饒理編撰、台南府城聚珍堂1894年初版800本179頁、1904再版2000本）"
+    url: "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%AD%97%E7%B6%93%E6%96%B0%E7%BA%82%E7%99%BD%E8%A9%B1%E8%A8%BB%E8%A7%A3"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S2 Sam-jū-keng Sin-choān Pe̍k-ōa Chù-kái 原文數位本（1904台南府城印、漢字題名作三字經新撰白話註解、作者余饒理）"
+    url: "https://zh-min-nan.wikisource.org/wiki/Sam-j%C5%AB-keng_Sin-cho%C4%81n_Pe%CC%8Dk-o%C4%81_Ch%C3%B9-k%C3%A1i"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S3 國立臺灣圖書館臺灣學講座白話字世界（1865英國長老教會帶入白話字、蔡培火十項管見1925、林茂生路德改教歷史戲1925）"
+    url: "https://wwwacc.ntl.edu.tw/public/Attachment/011414403729.pdf"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S4 台灣教會公報沿革（1885-07-12巴克禮創辦台灣府城教會報、白話字出版、聚珍堂印行）"
+    url: "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E6%95%99%E6%9C%83%E5%85%AC%E5%A0%B1"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30

@@ -79,3 +79,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 未裁決清單（FU）
 
 - 被轉貼原文作者、出處、五點全文補讀；1949年手令與1950年1月聲明原文定位；公開範圍核實。
+
+## 相關
+
+- [[notes/taiwan-culture/formosa-betrayed-kerr|《被出賣的台灣》查核筆記——Kerr 親歷、主張與 FRUS 互證分層]]
+- [[notes/taiwan-culture/kerr-free-formosa|Kerr《被出賣的台灣》第二十二章〈自由福爾摩沙〉查核筆記]]

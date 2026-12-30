@@ -4,50 +4,50 @@ type: synthesis
 aliases: []
 categories: [taiwan-history, taiwan-culture]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
- url: https://facebook.com/100003918390219/posts/pfbid02ijMraw7D2goZvvMMD4NjnNpMHPFQy1D5GKqTo6DWc1iSJdzXJnyGZKxEB2akoz4l/
- public_scope: public
- accessed: 2026-12-29
- type: article
- independent: false
- - title: "S1 歐素瑛〈臺灣省參議會對糧荒問題之調劑（1946-1951）〉臺灣學研究第22期 2018：產量、派額、廢配給、封存十一萬餘噸、霧峰事件"
- url: "https://www.ntl.edu.tw/public/Attachment/911513421973.pdf"
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S2 蘇瑤崇〈戰後臺灣米荒問題新探（1945-1946）〉近代史研究所集刊86期 2014 摘要：天災戰爭結構、廢管制後封存屯糧致米荒"
- url: "https://www.airitilibrary.com/Article/Detail/a0000481-201412-201412300032-201412300032-95-134"
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S3 監察院國家人權委員會：張七郎父子 1947-04-04 鳳林公墓槍決、制憲國大代表與花蓮縣議長身分"
- url: "https://www.cy.gov.tw/News_Content.aspx?n=795&s=26940"
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S4 在臺日本人引揚（彙編）：第一次歸國 1946-02-21 至 04-29 撤離 284,105 人、最終合計 479,544 人"
- url: "https://zh.wikipedia.org/wiki/%E5%9C%A8%E8%87%BA%E6%97%A5%E6%9C%AC%E4%BA%BA%E5%BC%95%E6%8F%9A"
- accessed: 2026-12-29
- type: article
- independent: false
- public_scope: public
- - title: "S5 蔡繼琨（彙編）：1945 任警備總司令部少將與交響樂團首任團長、「台灣交響樂之父」、1946-03-14 霧峰農會爭議並陳說"
- url: "https://zh.wikipedia.org/wiki/%E8%94%A1%E7%BB%A7%E7%90%A8"
- accessed: 2026-12-29
- type: article
- independent: false
- public_scope: public
+  - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
+    url: https://facebook.com/100003918390219/posts/pfbid02ijMraw7D2goZvvMMD4NjnNpMHPFQy1D5GKqTo6DWc1iSJdzXJnyGZKxEB2akoz4l/
+    public_scope: public
+    accessed: 2026-12-29
+    type: article
+    independent: false
+  - title: "S1 歐素瑛〈臺灣省參議會對糧荒問題之調劑（1946-1951）〉臺灣學研究第22期 2018：產量、派額、廢配給、封存十一萬餘噸、霧峰事件"
+    url: "https://www.ntl.edu.tw/public/Attachment/911513421973.pdf"
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S2 蘇瑤崇〈戰後臺灣米荒問題新探（1945-1946）〉近代史研究所集刊86期 2014 摘要：天災戰爭結構、廢管制後封存屯糧致米荒"
+    url: "https://www.airitilibrary.com/Article/Detail/a0000481-201412-201412300032-201412300032-95-134"
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S3 監察院國家人權委員會：張七郎父子 1947-04-04 鳳林公墓槍決、制憲國大代表與花蓮縣議長身分"
+    url: "https://www.cy.gov.tw/News_Content.aspx?n=795&s=26940"
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S4 在臺日本人引揚（彙編）：第一次歸國 1946-02-21 至 04-29 撤離 284,105 人、最終合計 479,544 人"
+    url: "https://zh.wikipedia.org/wiki/%E5%9C%A8%E8%87%BA%E6%97%A5%E6%9C%AC%E4%BA%BA%E5%BC%95%E6%8F%9A"
+    accessed: 2026-12-29
+    type: article
+    independent: false
+    public_scope: public
+  - title: "S5 蔡繼琨（彙編）：1945 任警備總司令部少將與交響樂團首任團長、「台灣交響樂之父」、1946-03-14 霧峰農會爭議並陳說"
+    url: "https://zh.wikipedia.org/wiki/%E8%94%A1%E7%BB%A7%E7%90%A8"
+    accessed: 2026-12-29
+    type: article
+    independent: false
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-29
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-29
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-29
