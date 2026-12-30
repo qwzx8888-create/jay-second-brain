@@ -85,3 +85,9 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 
 - [[notes/taiwan-culture/formosa-ocean-civilization-series-4|世界中的台灣：福爾摩沙命名與海洋文明史觀查核（連載4/4）]]
 - [[notes/taiwan-culture/austronesian-view-curriculum|228 條福爾摩沙課綱／島嶼文題材清單：南島觀史的倡議與證據分層]]
+
+## 相關條目（反向連結補齊）
+
+- [[notes/taiwan-culture/lost-hundred-taiwan-history|失落的台灣歷史百大題材清單]]
+- [[notes/taiwan-culture/shitoushe-incident-1875|獅頭社事件（1875）：牡丹社事件後的大龜文社戰役]]
+- [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
