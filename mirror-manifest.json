@@ -383,7 +383,7 @@
    "owner": "mochi",
    "notebook": "中華殖民(1945後)",
    "status": "mirrored",
-   "mirrored_hash": "2d89b332ba8f8401"
+   "mirrored_hash": "d02a1a2512c8e40e"
   },
   {
    "path": "notes/taiwan-culture/chiang-kai-shek-reassessment.md",
@@ -465,7 +465,7 @@
    "owner": "mochi",
    "notebook": "中華殖民(1945後)",
    "status": "mirrored",
-   "mirrored_hash": "84a43a6d095e4b0d"
+   "mirrored_hash": "fc6b17301dce4d62"
   },
   {
    "path": "notes/taiwan-culture/hsu-hsueh-chi-oral-history.md",
@@ -933,7 +933,8 @@
    "path": "notes/taiwan-culture/taiwan-miracle-taigi-decline.md",
    "owner": "mochi",
    "notebook": "中華殖民(1945後)",
-   "status": "pending"
+   "status": "mirrored",
+   "mirrored_hash": "0d946a80714ee9a7"
   },
   {
    "path": "notes/taiwan-culture/taiwan-old-place-names-map.md",
@@ -1170,7 +1171,7 @@
    "owner": "mochi",
    "notebook": "荷西明鄭",
    "status": "mirrored",
-   "mirrored_hash": "831db065679fc2bf"
+   "mirrored_hash": "d9370769626e20f6"
   },
   {
    "path": "notes/taiwan-culture/white-group.md",
@@ -1261,7 +1262,7 @@
    "owner": "mochi",
    "notebook": "中華殖民(1945後)",
    "status": "mirrored",
-   "mirrored_hash": "015e531c37e73471"
+   "mirrored_hash": "27f5d82a9813456d"
   },
   {
    "path": "notes/taiwan-culture/cultural-decolonization.md",
@@ -1275,7 +1276,7 @@
    "owner": "mochi",
    "notebook": "日治",
    "status": "mirrored",
-   "mirrored_hash": "a0b76bba9c9b431e"
+   "mirrored_hash": "11279449b195050c"
   },
   {
    "path": "notes/taiwan-culture/formosa-ocean-civilization-series-4.md",
@@ -1380,7 +1381,7 @@
    "owner": "mochi",
    "notebook": "清治",
    "status": "mirrored",
-   "mirrored_hash": "33277f74334f1b14"
+   "mirrored_hash": "03657ab20a956f32"
   },
   {
    "path": "notes/taiwan-culture/su-gu-yuyan-pia-tam.md",
@@ -1415,7 +1416,7 @@
    "owner": "mochi",
    "notebook": "中華殖民(1945後)-2",
    "status": "mirrored",
-   "mirrored_hash": "3c6ce8ce7bd3ff98"
+   "mirrored_hash": "f9d89f9a4ed20359"
   },
   {
    "path": "notes/taiwan-culture/taigi-tone-sandhi.md",
@@ -1450,7 +1451,7 @@
    "owner": "mochi",
    "notebook": "跨時期總覽",
    "status": "mirrored",
-   "mirrored_hash": "8b959adf3d01723b"
+   "mirrored_hash": "b257eeae2bd094d2"
   },
   {
    "path": "notes/taiwan-culture/taiwan-status-treaty-chain.md",
@@ -1611,7 +1612,7 @@
    "owner": "mochi",
    "notebook": "日治",
    "status": "mirrored",
-   "mirrored_hash": "34c0ad26a180693f"
+   "mirrored_hash": "41b50e1121478ec4"
   },
   {
    "path": "notes/taiwan-culture/taigi-phrase-learning-page.md",
