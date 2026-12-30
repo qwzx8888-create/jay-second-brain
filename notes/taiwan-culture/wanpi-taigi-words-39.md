@@ -79,3 +79,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 未裁決清單（FU）
 
 - 分享本體逐字與詞彙清單；39 意義；留言所涉詞彙確認。
+
+## 相關
+
+- [[notes/taiwan-culture/kinship-terms-chart|台灣人親族稱謂圖與留言討論（歸屬層）]]
+- [[notes/taiwan-culture/taigi-color-names|台語顏色名稱圖表與留言色名（歸屬層）]]

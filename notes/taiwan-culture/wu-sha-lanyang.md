@@ -4,38 +4,38 @@ type: synthesis
 aliases: []
 categories: [taiwan-history, taiwan-culture]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（原文未完成據候選池擷取，粉專公開貼文，僅作線索登記）"
- url: https://facebook.com/61555185220706/posts/pfbid02kYWFF2CxiseLFTjUhYLM9nkndxetzrxNTYaqLnXeWAUx73s7FD7GzchxdccrX3wrl/
- public_scope: public
- accessed: 2026-12-29
- type: article
- independent: false
- - title: "S1 宜蘭縣本土語教育網鄉賢遺澤（吳沙1731-1798、1768林漢生、1796三籍千餘人與金主番割名單、墾照）"
- url: "https://2blog.ilc.edu.tw/3226/2008/12/26/%e7%ac%ac%e5%85%ad%e7%ab%a0-%e9%84%89%e8%b3%a2%e9%81%ba%e6%be%a4%e5%88%87%e5%8f%b2%e8%b9%9f%e6%96%87%e7%89%a9/"
- accessed: 2026-12-29
- type: other
- independent: false
- public_scope: public
- - title: "S2 原住民族文獻噶瑪蘭族的遷徙與新空間之形成（19世紀土地易手、遷頭城三星蘇澳花蓮、加禮宛）"
- url: "https://ihc.cip.gov.tw/EJournal/EJournalCat/215"
- accessed: 2026-12-29
- type: archive
- independent: true
- public_scope: public
- - title: "S3 國立中央圖書館臺灣記憶吳沙墓碑拓片（1731-1798、開蘭吳沙、吳沙祠與紀念館）"
- url: "https://tm.ncl.edu.tw/article?d=&n=8&u=014_002_0000007383"
- accessed: 2026-12-29
- type: archive
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏貼文（原文未完成據候選池擷取，粉專公開貼文，僅作線索登記）"
+    url: https://facebook.com/61555185220706/posts/pfbid02kYWFF2CxiseLFTjUhYLM9nkndxetzrxNTYaqLnXeWAUx73s7FD7GzchxdccrX3wrl/
+    public_scope: public
+    accessed: 2026-12-29
+    type: article
+    independent: false
+  - title: "S1 宜蘭縣本土語教育網鄉賢遺澤（吳沙1731-1798、1768林漢生、1796三籍千餘人與金主番割名單、墾照）"
+    url: "https://2blog.ilc.edu.tw/3226/2008/12/26/%e7%ac%ac%e5%85%ad%e7%ab%a0-%e9%84%89%e8%b3%a2%e9%81%ba%e6%be%a4%e5%88%87%e5%8f%b2%e8%b9%9f%e6%96%87%e7%89%a9/"
+    accessed: 2026-12-29
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S2 原住民族文獻噶瑪蘭族的遷徙與新空間之形成（19世紀土地易手、遷頭城三星蘇澳花蓮、加禮宛）"
+    url: "https://ihc.cip.gov.tw/EJournal/EJournalCat/215"
+    accessed: 2026-12-29
+    type: archive
+    independent: true
+    public_scope: public
+  - title: "S3 國立中央圖書館臺灣記憶吳沙墓碑拓片（1731-1798、開蘭吳沙、吳沙祠與紀念館）"
+    url: "https://tm.ncl.edu.tw/article?d=&n=8&u=014_002_0000007383"
+    accessed: 2026-12-29
+    type: archive
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-29
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-29
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-29
