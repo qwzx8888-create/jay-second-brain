@@ -4,38 +4,38 @@ type: synthesis
 aliases: []
 categories: [taiwan-history, taiwan-culture]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（粉專公開貼文，僅作線索登記）"
- url: https://facebook.com/100080085727959/posts/pfbid0NwYDEGfvosGTeDP9pwr4ojh3HGhfx9GorLJPhftxeQMN1Wx7jpHxuRUG1DqDyA8yl/
- public_scope: public
- accessed: 2026-12-29
- type: article
- independent: false
- - title: "S1 方塊酥彙編條目：嘉義、黨長發1956烙餅結合酥餅、1971恩典命名、1979老楊（彙編型不計獨立）"
- url: "https://zh.wikipedia.org/zh-tw/%E6%96%B9%E5%A1%8A%E9%85%A5"
- accessed: 2026-12-29
- type: other
- independent: false
- public_scope: public
- - title: "S2 華南高商專題 PDF 引恩典官網：1956研發、手工243層、老楊1979機器製作對照"
- url: "https://podcast.hnvs.cy.edu.tw/assets/documents/21136/original/46b88b52bedb276a67d39817a44167ab.pdf"
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S3 金石堂《台灣糕餅50味》書目頁：嘉義方塊酥章（p.180）、243層說"
- url: "https://www.kingstone.com.tw/basic/2014810005481/?lid=search&actid=WISE&kw=%E5%8F%B0%E6%B9%BESAITAMA"
- accessed: 2026-12-29
- type: book
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏貼文（粉專公開貼文，僅作線索登記）"
+    url: https://facebook.com/100080085727959/posts/pfbid0NwYDEGfvosGTeDP9pwr4ojh3HGhfx9GorLJPhftxeQMN1Wx7jpHxuRUG1DqDyA8yl/
+    public_scope: public
+    accessed: 2026-12-29
+    type: article
+    independent: false
+  - title: "S1 方塊酥彙編條目：嘉義、黨長發1956烙餅結合酥餅、1971恩典命名、1979老楊（彙編型不計獨立）"
+    url: "https://zh.wikipedia.org/zh-tw/%E6%96%B9%E5%A1%8A%E9%85%A5"
+    accessed: 2026-12-29
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S2 華南高商專題 PDF 引恩典官網：1956研發、手工243層、老楊1979機器製作對照"
+    url: "https://podcast.hnvs.cy.edu.tw/assets/documents/21136/original/46b88b52bedb276a67d39817a44167ab.pdf"
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S3 金石堂《台灣糕餅50味》書目頁：嘉義方塊酥章（p.180）、243層說"
+    url: "https://www.kingstone.com.tw/basic/2014810005481/?lid=search&actid=WISE&kw=%E5%8F%B0%E6%B9%BESAITAMA"
+    accessed: 2026-12-29
+    type: book
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-29
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-29
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-29
