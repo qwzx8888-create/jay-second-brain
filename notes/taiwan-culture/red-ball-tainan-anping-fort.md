@@ -111,3 +111,7 @@ updated: 2026-12-29
 
 - [[notes/taiwan-culture/red-ball-tainan-art-museum-shrine|紅球臺南與南美館二館所在地層累]]
 - [[notes/taiwan-culture/red-ball-tainan-ncku-nanrong-square|紅球臺南與成大南榕廣場命名爭議]]
+
+## 相關條目（反向連結補齊）
+
+- [[notes/taiwan-culture/tainan-illustrated-map-yamasakki|台南可愛地圖插畫轉分享（歸屬層）]]
