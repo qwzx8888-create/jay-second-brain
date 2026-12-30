@@ -4,44 +4,44 @@ type: synthesis
 aliases: []
 categories: [taiwan-history, taiwan-culture]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文先版（2025-03-21，粉專公開貼文，僅作線索登記）"
- url: https://facebook.com/100071502572299/posts/pfbid06QnPb3rUehTfa6WzB9QjeorNv1dCH4SKd1NjWoYHix5oHkLFcMGeXmdVEoL8ta9Jl/
- public_scope: public
- accessed: 2026-12-29
- type: article
- independent: false
- - title: "S0b 臉書珍藏貼文後版（2025-06-22，粉專公開貼文，僅作線索登記）"
- url: https://facebook.com/100071502572299/posts/pfbid0GHNXddvr6T2vYfudbhAkNAFKy7NBmTnhrj5mrghvgtuxiSRiLumhixxH55FMczCzl/
- public_scope: public
- accessed: 2026-12-29
- type: article
- independent: false
- - title: "S1 原住民族文化事業基金會 zalan‧見識南島節目頁（第109集第8季2024、第110集第9季2025、第111-119集第9季2026）"
- url: "https://www.ipcf.org.tw/zh-TW/Program/Program_Detail?programID=21091512142464515"
- accessed: 2026-12-29
- type: archive
- independent: true
- public_scope: public
- - title: "S2 中央研究院構樹研究報導（604株、太平洋構樹DNA為出臺灣說證據，2018-11-02）"
- url: "https://www.sinica.edu.tw/news_content/55/1009"
- accessed: 2026-12-29
- type: archive
- independent: true
- public_scope: public
- - title: "S3 台灣光華雜誌支亞干遺址玉器工廠（鹿野忠雄1929、劉益昌1998啟動計畫）"
- url: "https://www.taiwan-panorama.com/tw/Articles/Details?Guid=f641c02e-189d-4d65-950a-3f230fdc2a8f"
- accessed: 2026-12-29
- type: other
- independent: false
- public_scope: public
+  - title: "S0 臉書珍藏貼文先版（2025-03-21，粉專公開貼文，僅作線索登記）"
+    url: https://facebook.com/100071502572299/posts/pfbid06QnPb3rUehTfa6WzB9QjeorNv1dCH4SKd1NjWoYHix5oHkLFcMGeXmdVEoL8ta9Jl/
+    public_scope: public
+    accessed: 2026-12-29
+    type: article
+    independent: false
+  - title: "S0b 臉書珍藏貼文後版（2025-06-22，粉專公開貼文，僅作線索登記）"
+    url: https://facebook.com/100071502572299/posts/pfbid0GHNXddvr6T2vYfudbhAkNAFKy7NBmTnhrj5mrghvgtuxiSRiLumhixxH55FMczCzl/
+    public_scope: public
+    accessed: 2026-12-29
+    type: article
+    independent: false
+  - title: "S1 原住民族文化事業基金會 zalan‧見識南島節目頁（第109集第8季2024、第110集第9季2025、第111-119集第9季2026）"
+    url: "https://www.ipcf.org.tw/zh-TW/Program/Program_Detail?programID=21091512142464515"
+    accessed: 2026-12-29
+    type: archive
+    independent: true
+    public_scope: public
+  - title: "S2 中央研究院構樹研究報導（604株、太平洋構樹DNA為出臺灣說證據，2018-11-02）"
+    url: "https://www.sinica.edu.tw/news_content/55/1009"
+    accessed: 2026-12-29
+    type: archive
+    independent: true
+    public_scope: public
+  - title: "S3 台灣光華雜誌支亞干遺址玉器工廠（鹿野忠雄1929、劉益昌1998啟動計畫）"
+    url: "https://www.taiwan-panorama.com/tw/Articles/Details?Guid=f641c02e-189d-4d65-950a-3f230fdc2a8f"
+    accessed: 2026-12-29
+    type: other
+    independent: false
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-29
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-29
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-29
