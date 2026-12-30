@@ -4,38 +4,38 @@ type: synthesis
 aliases: []
 categories: [taiwan-history, taiwan-culture]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（粉專公開貼文，僅作線索登記）"
- url: https://facebook.com/100080085727959/posts/pfbid0btU5PpEGH6qi9gNJizFfpaHPCeiuYEnkEnKUATUyDnznXt84qZ3JzdXQXDG8y7QBl/
- public_scope: public
- accessed: 2026-12-29
- type: article
- independent: false
- - title: "S1 中研院臺史所《黃旺成先生日記》出版介紹（1912–1973、49年）"
- url: "https://www.ith.sinica.edu.tw/publish_look.php?l=c&no=New&id=18&page=5&ps=20"
- accessed: 2026-12-29
- type: archive
- independent: true
- public_scope: public
- - title: "S2 台灣水餃史公開整理：1927–28江山樓水餃、1930年代蓬萊閣菜譜、1962麵食推廣、四海遊龍1993八方雲集1998（單一整理站）"
- url: "https://eatinthecorner.com/taiwan/shuijiao-taiwan-food-culture/"
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S3 八方雲集/四海遊龍沿革整理（1998/1993首店）"
- url: "https://taiwan.md/en/economy/bafang-dumpling/"
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏貼文（粉專公開貼文，僅作線索登記）"
+    url: https://facebook.com/100080085727959/posts/pfbid0btU5PpEGH6qi9gNJizFfpaHPCeiuYEnkEnKUATUyDnznXt84qZ3JzdXQXDG8y7QBl/
+    public_scope: public
+    accessed: 2026-12-29
+    type: article
+    independent: false
+  - title: "S1 中研院臺史所《黃旺成先生日記》出版介紹（1912–1973、49年）"
+    url: "https://www.ith.sinica.edu.tw/publish_look.php?l=c&no=New&id=18&page=5&ps=20"
+    accessed: 2026-12-29
+    type: archive
+    independent: true
+    public_scope: public
+  - title: "S2 台灣水餃史公開整理：1927–28江山樓水餃、1930年代蓬萊閣菜譜、1962麵食推廣、四海遊龍1993八方雲集1998（單一整理站）"
+    url: "https://eatinthecorner.com/taiwan/shuijiao-taiwan-food-culture/"
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S3 八方雲集/四海遊龍沿革整理（1998/1993首店）"
+    url: "https://taiwan.md/en/economy/bafang-dumpling/"
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-29
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-29
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-29
