@@ -178,7 +178,7 @@ categories 只用下表詞彙，兼具多列；與資料夾分工，不因分類
 
 - **每批上限 3 篇**（上限不是目標）：先以堪用待補篇建範本，敏感與高風險篇先止血。查證可繼續累積在佇列，公開節奏由品質閘門決定，不由件數決定。
 - **done ≠ publishable**：佇列 done = 查證做完、材料齊；publishable = 過硬門檻＋三查＋人工簽核，可公開作 L2 主文。兩狀態分開記：佇列帳本記 done，條目 `status: active` 只給 publishable；未 publishable 的新條目 `status: draft`、不入公開 index；但 L1 draft 可入鏡像（Notion／NotebookLM）供查詢——公開 repo 內容屬維護者私人心得，公開只是好操作，鏡像查詢不宣稱定版，回答須標 draft／未人工簽核（2026-12-26 維護者定；台灣歷史要 L2 本就不可能，不以 L2 作鏡像門檻）。done 不自動變 publishable，中間隔本節閘門。
-- 已公開舊頁分級處理：不及格在 index 標「待重寫」、正文頂加警示；堪用標「待補」列補強清單。鏡像同步跟隨 mirror-manifest.json 分工（台灣歷史麻糬照時期分本、其餘阿文照分類一類一本），L1 draft 可入 NotebookLM 來源供查詢並標 draft；修正後移除重加來源並驗證查詢不再引用舊錯誤。
+- 已公開舊頁分級處理：不及格在 index 標「待重寫」、正文頂加警示；堪用標「待補」列補強清單。鏡像同步跟隨 mirror-manifest.json 分工（台灣歷史麻糬照時期分本、其餘阿文照分類一類一本），L1 draft 可入 NotebookLM 來源供查詢並標 draft；修正後移除重加來源並驗證查詢不再引用舊錯誤。manifest 是衍生登記、不是知識真相（2026-12-30 使用者核可）：新頁缺列不擋 merge（checker 降 WARN），merge 後 `scripts/autofill_mirror_manifest.py` 自動補 pending 列，缺列／pending 數由每日 SYNC 追蹤；台灣頁自動補列先入跨時期總覽，鏡像時麻糬再照時期改分本。
 - 衍生追蹤：條目由其他條目／來源衍生時記 `derived_from`（來源頁與版本），上游更正時可找到下游。
 
 ### 四項補漏閘門（逐篇檢查）
