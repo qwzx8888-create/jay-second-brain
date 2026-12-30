@@ -4,32 +4,32 @@ type: synthesis
 aliases: []
 categories: [taiwan-history]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
- url: https://facebook.com/sunnyhengchun/videos/1919270681456023/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 高雄市立歷史博物館二二八‧0306常設展（舊市政府現場、國內首見武力鎮壓模型場景）"
- url: "https://www.khm.org.tw/en/exhibition/permanentexhibitions/detail/2"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S2 全國藝文活動資訊系統二二八‧0306（2026年展期、202室）"
- url: "https://event.moc.gov.tw/search-2853483.html"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
+    url: https://facebook.com/sunnyhengchun/videos/1919270681456023/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 高雄市立歷史博物館二二八‧0306常設展（舊市政府現場、國內首見武力鎮壓模型場景）"
+    url: "https://www.khm.org.tw/en/exhibition/permanentexhibitions/detail/2"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S2 全國藝文活動資訊系統二二八‧0306（2026年展期、202室）"
+    url: "https://event.moc.gov.tw/search-2853483.html"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30

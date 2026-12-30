@@ -4,50 +4,50 @@ type: synthesis
 aliases: []
 categories: [taiwan-history, taiwan-culture]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏影片貼文（公開貼文，僅作線索登記）"
- url: https://facebook.com/100063849725175/videos/426963741387539/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 自由時報2018-02-04崗山之眼試營運（小崗山天空廊道、2月14日開幕）"
- url: "https://news.ltn.com.tw/news/life/breakingnews/2332354"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
- - title: "S2 總統府2002-07-24愛河全線通水大典（謝長廷任內加速整治、污水下水道）"
- url: "https://www.president.gov.tw/NEWS/1233"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S3 高雄市108年度總決算（2019年底長期債務未償餘額約2458億元）"
- url: "https://orgws.kcg.gov.tw/Download.ashx?u=LzAwMS9LY2dPcmdVcGxvYWRGaWxlcy8yNjEvY2tmaWxlL2EyZjMyNGNkLWNlYzgtNDgzYy05MzE3LTA5MWZkMjFmYzc0Yi5wZGY%3D&n=MTA46auY6ZuE5biC57i95rG6566XLnBkZg%3D%3D&Icon=.pdf"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S4 Taipei Times2018-12-26韓國瑜就職（市府債務約3000億元之說）"
- url: "https://www.taipeitimes.com/News/taiwan/archives/2018/12/26/2003706811"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
- - title: "S5 Taiwan.md韓流綜述（又老又窮2018論述、2020-06-06罷免通過939090票）"
- url: "https://taiwan.md/politics/han-kuo-yu-wave/"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏影片貼文（公開貼文，僅作線索登記）"
+    url: https://facebook.com/100063849725175/videos/426963741387539/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 自由時報2018-02-04崗山之眼試營運（小崗山天空廊道、2月14日開幕）"
+    url: "https://news.ltn.com.tw/news/life/breakingnews/2332354"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S2 總統府2002-07-24愛河全線通水大典（謝長廷任內加速整治、污水下水道）"
+    url: "https://www.president.gov.tw/NEWS/1233"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S3 高雄市108年度總決算（2019年底長期債務未償餘額約2458億元）"
+    url: "https://orgws.kcg.gov.tw/Download.ashx?u=LzAwMS9LY2dPcmdVcGxvYWRGaWxlcy8yNjEvY2tmaWxlL2EyZjMyNGNkLWNlYzgtNDgzYy05MzE3LTA5MWZkMjFmYzc0Yi5wZGY%3D&n=MTA46auY6ZuE5biC57i95rG6566XLnBkZg%3D%3D&Icon=.pdf"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S4 Taipei Times2018-12-26韓國瑜就職（市府債務約3000億元之說）"
+    url: "https://www.taipeitimes.com/News/taiwan/archives/2018/12/26/2003706811"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S5 Taiwan.md韓流綜述（又老又窮2018論述、2020-06-06罷免通過939090票）"
+    url: "https://taiwan.md/politics/han-kuo-yu-wave/"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30

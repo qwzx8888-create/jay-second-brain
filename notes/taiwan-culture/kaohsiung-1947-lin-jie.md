@@ -4,38 +4,38 @@ type: synthesis
 aliases: []
 categories: [taiwan-history]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏（粉專公開貼文，僅作線索登記）"
- url: https://facebook.com/100064420790639/posts/pfbid0JEBidkvwFzfmuFwEQiUKErwwo2vUrgHj6ALUvY3huM7ikQyBpWARrUK7dZxWMr6gl/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 林界條目彙編（1910-1947、1946年11月苓雅區長、3月6日談判、處決理由引文、死亡日期3月21日與戶政3月23日兩說）"
- url: "https://zh.wikipedia.org/wiki/%E6%9E%97%E7%95%8C"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S2 高雄鎮壓條目彙編（3月5-7日、談判代表名單、三人槍斃四人監禁、市府禮堂五六十人、死亡約350人、引二二八基金會報告）"
- url: "https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E9%8E%AE%E5%A3%93"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S3 中國時報2006年高雄參議員罹難報導轉貼（市府三參議員罹難、郭萬枝鹽埕區長兼參議員）"
- url: "https://city.udn.com/50415/1941996"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏（粉專公開貼文，僅作線索登記）"
+    url: https://facebook.com/100064420790639/posts/pfbid0JEBidkvwFzfmuFwEQiUKErwwo2vUrgHj6ALUvY3huM7ikQyBpWARrUK7dZxWMr6gl/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 林界條目彙編（1910-1947、1946年11月苓雅區長、3月6日談判、處決理由引文、死亡日期3月21日與戶政3月23日兩說）"
+    url: "https://zh.wikipedia.org/wiki/%E6%9E%97%E7%95%8C"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S2 高雄鎮壓條目彙編（3月5-7日、談判代表名單、三人槍斃四人監禁、市府禮堂五六十人、死亡約350人、引二二八基金會報告）"
+    url: "https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E9%8E%AE%E5%A3%93"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S3 中國時報2006年高雄參議員罹難報導轉貼（市府三參議員罹難、郭萬枝鹽埕區長兼參議員）"
+    url: "https://city.udn.com/50415/1941996"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30
