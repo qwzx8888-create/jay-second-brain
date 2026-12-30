@@ -116,3 +116,7 @@ Formosa 命名：中研院臺史所檔案館指出，遍查現存外文文獻難
 ## 相關
 
 - [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
+
+## 相關條目（反向連結補齊）
+
+- [[notes/taiwan-culture/formosa-eleven-provinces|福爾摩沙十一郡省與社邦時代主張（歸屬層）]]

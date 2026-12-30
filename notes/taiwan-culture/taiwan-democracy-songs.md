@@ -292,3 +292,7 @@ updated: 2026-12-17
 
 - [[notes/taiwan-culture/cheng-nan-jung-yeh-chu-lan|cheng-nan-jung-yeh-chu-lan]]
 - [[notes/taiwan-culture/taiwan-folk-song-post-folk-era|民歌與「後民歌時代」論述]]
+
+## 相關條目（反向連結補齊）
+
+- [[notes/taiwan-culture/cheng-nan-jung-family-freedom-era|鄭南榕家屬與自由時代家庭記憶（葉菊蘭、鄭竹梅與 1989-04-07；主張層）]]
