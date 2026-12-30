@@ -72,3 +72,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 未裁決清單（FU）
 
 - 長文原文、作者與發布日期；73 點逐點對帳；與同帳號其他分享脈絡。
+
+## 相關
+
+- [[notes/taiwan-culture/hua-ru-nu-cultural-framework|「華、儒、奴」文化枷鎖論述（歸屬層）]]
+- [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]

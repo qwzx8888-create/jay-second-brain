@@ -4,62 +4,62 @@ type: synthesis
 aliases: []
 categories: [taiwan-history, taiwan-culture]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
- url: https://facebook.com/100000282831092/posts/pfbid02LVM1uwU6oN4gyzRLeeugrZ7oEwfo6dbdEa3pTLtupt6Q8fpyLW76Ly5uSstuiAFil/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 臺灣音樂群像資料庫蕭泰然（武藏野音樂大學鍵盤專攻科、1977移民美國、1987加州州立大學洛杉磯分校音樂研究所碩士）"
- url: "https://musiciantw.ncfta.gov.tw/people?uid=2&pid=19"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S2 國家文藝獎蕭泰然（國外18年、1993年底創作1947序曲心臟大動脈疾病手術、1994完成、1995返台定居淡水）"
- url: "https://www.ncafroc.org.tw/artsaward/winnerDetail@1237"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S3 新世紀智庫論壇蕭泰然與李敏勇（1947序曲小提琴旋律取材港邊惜別、過門一隻鳥仔哮啾啾、1994完成）"
- url: "http://www.taiwanncf.org.tw/ttforum/69/69-12.pdf"
- accessed: 2026-12-30
- type: article
- independent: false
- public_scope: public
- - title: "S4 蕭泰然生平整理（1963與高仁慈結婚、1965武藏野音樂大學、1977妻經商失敗赴美、1980出頭天進行曲列黑名單至1995解除）"
- url: "https://zh.wikipedia.org/wiki/%E8%95%AD%E6%B3%B0%E7%84%B6"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S5 二二八事件紀念基金會消失的台灣菁英（陳澄波、湯德章、郭章垣、阮朝日、林茂生簡介）"
- url: "https://www.taiwan-history.org.tw/en/search?type=pages&page=5"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S6 1947序曲整理（1994年7月作、1995-06-03美國奧克蘭首演Wes Kenney指揮）"
- url: "https://zh.wikipedia.org/wiki/1947%E5%BA%8F%E6%9B%B2"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S7 教育部課程資源平台蕭泰然（1980與許丕龍共同創作出頭天進行曲、被列黑名單久久無法返台）"
- url: "https://cirn.k12ea.gov.tw/web1taiwan-history/List.aspx?fid=12751"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏貼文（公開貼文，僅作線索登記）"
+    url: https://facebook.com/100000282831092/posts/pfbid02LVM1uwU6oN4gyzRLeeugrZ7oEwfo6dbdEa3pTLtupt6Q8fpyLW76Ly5uSstuiAFil/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 臺灣音樂群像資料庫蕭泰然（武藏野音樂大學鍵盤專攻科、1977移民美國、1987加州州立大學洛杉磯分校音樂研究所碩士）"
+    url: "https://musiciantw.ncfta.gov.tw/people?uid=2&pid=19"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S2 國家文藝獎蕭泰然（國外18年、1993年底創作1947序曲心臟大動脈疾病手術、1994完成、1995返台定居淡水）"
+    url: "https://www.ncafroc.org.tw/artsaward/winnerDetail@1237"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S3 新世紀智庫論壇蕭泰然與李敏勇（1947序曲小提琴旋律取材港邊惜別、過門一隻鳥仔哮啾啾、1994完成）"
+    url: "http://www.taiwanncf.org.tw/ttforum/69/69-12.pdf"
+    accessed: 2026-12-30
+    type: article
+    independent: false
+    public_scope: public
+  - title: "S4 蕭泰然生平整理（1963與高仁慈結婚、1965武藏野音樂大學、1977妻經商失敗赴美、1980出頭天進行曲列黑名單至1995解除）"
+    url: "https://zh.wikipedia.org/wiki/%E8%95%AD%E6%B3%B0%E7%84%B6"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S5 二二八事件紀念基金會消失的台灣菁英（陳澄波、湯德章、郭章垣、阮朝日、林茂生簡介）"
+    url: "https://www.taiwan-history.org.tw/en/search?type=pages&page=5"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S6 1947序曲整理（1994年7月作、1995-06-03美國奧克蘭首演Wes Kenney指揮）"
+    url: "https://zh.wikipedia.org/wiki/1947%E5%BA%8F%E6%9B%B2"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S7 教育部課程資源平台蕭泰然（1980與許丕龍共同創作出頭天進行曲、被列黑名單久久無法返台）"
+    url: "https://cirn.k12ea.gov.tw/web1taiwan-history/List.aspx?fid=12751"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Nemotron、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30
