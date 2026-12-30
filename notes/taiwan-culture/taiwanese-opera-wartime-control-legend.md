@@ -103,3 +103,7 @@ updated: 2026-12-18
 ## 相關
 
 - [[notes/taiwan-culture/taiwan-history-overview|台灣歷史總覽]]
+
+## 相關條目（反向連結補齊）
+
+- [[notes/taiwan-culture/taiwan-miracle-taigi-decline|台灣奇蹟反諷與台語衰退（周婉窈主張層；表演場域、萬年國會與批示死刑數字 FU）]]
