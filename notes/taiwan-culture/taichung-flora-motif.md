@@ -4,44 +4,44 @@ type: synthesis
 aliases: []
 categories: [taiwan-culture, taiwan-art]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏連結型（公開貼文分享之原文連結，僅作線索登記）"
- url: http://landezine.com/index.php/2019/08/2018-taichung-world-flora-exposition-by-motif/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 Landezine案例報導（2019-08-28刊，Site1高鐵站廣場、Site2后里森林園區15公頃、海拔植栽帶、設計2017-2018）"
- url: "https://landezine.com/2018-taichung-world-flora-exposition-by-motif/"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
- - title: "S2 台中觀光旅遊網花博頁（2018-11-03至2019-04-24、后里外埔豐原三展區、GNP主題）"
- url: "https://taichung.travel/en/event/activitydetail/3202"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S3 台北設計獎作品頁（MOTIF太研規劃設計顧問、設計師吳書原等五人、優選、后里森林園區濃縮地景）"
- url: "https://taipeidaward.taipei/Post/81087"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S4 台中市政府市政新聞（展後保留花博建築老樹、后里森林園區約15公頃轉生態休憩）"
- url: "https://english.taichung.gov.tw/1525198/post"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏連結型（公開貼文分享之原文連結，僅作線索登記）"
+    url: http://landezine.com/index.php/2019/08/2018-taichung-world-flora-exposition-by-motif/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 Landezine案例報導（2019-08-28刊，Site1高鐵站廣場、Site2后里森林園區15公頃、海拔植栽帶、設計2017-2018）"
+    url: "https://landezine.com/2018-taichung-world-flora-exposition-by-motif/"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S2 台中觀光旅遊網花博頁（2018-11-03至2019-04-24、后里外埔豐原三展區、GNP主題）"
+    url: "https://taichung.travel/en/event/activitydetail/3202"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S3 台北設計獎作品頁（MOTIF太研規劃設計顧問、設計師吳書原等五人、優選、后里森林園區濃縮地景）"
+    url: "https://taipeidaward.taipei/Post/81087"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S4 台中市政府市政新聞（展後保留花博建築老樹、后里森林園區約15公頃轉生態休憩）"
+    url: "https://english.taichung.gov.tw/1525198/post"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30

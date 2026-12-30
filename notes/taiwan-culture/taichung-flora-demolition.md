@@ -4,62 +4,62 @@ type: synthesis
 aliases: []
 categories: [taiwan-culture, taiwan-art]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏抗議貼文（公開貼文，僅作線索登記）"
- url: https://facebook.com/1512613873/posts/pfbid028dsLbP3vYxuQpA9ME8aaZ1x5Unq8uKp6rfS1c1wEGMi5KVFtFkDbeSpQjzQyFsYAl/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 Landezine2019-08-28 MOTIF台中花博作品頁（后里森林園區15公頃、設計意圖展後完整保留）"
- url: "https://landezine.com/2018-taichung-world-flora-exposition-by-motif/"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
- - title: "S2 太研規劃設計顧問關於頁（Motif主持人吳書原、2012年創立）"
- url: "https://www.motifla.com.tw/article-about.html"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S3 臺北設計獎后里森林園區作品頁（優選、太研、設計師含吳書原）"
- url: "https://taipeidaward.taipei/Post/81087"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S4 美國多年生植物學會歷屆得獎名單（2019 Motif台中花博）"
- url: "https://perennialplant.org/page/LandscapeDesignPreviousWinners"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S5 臺中市政府2019-04-25花博閉幕（173天、參觀逾700萬人次）"
- url: "https://english.taichung.gov.tw/1262294/post"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
- - title: "S6 臺中市政府2020-05-21新后里森林園區（保留聆聽花開的聲音、四口之家、台灣庭園與既有植栽）"
- url: "https://english.taichung.gov.tw/1525198/post"
- accessed: 2026-12-30
- type: other
- independent: false
- public_scope: public
- - title: "S7 政府電子採購網森林園區景觀設計及佈展植栽花卉統包工程決標（2.37億元）"
- url: "https://web.pcc.gov.tw/tps/atm/AtmAwardWithoutSso/QueryAtmAwardDetail?pkAtmMain=NTIyNzUyNzY%3D"
- accessed: 2026-12-30
- type: other
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏抗議貼文（公開貼文，僅作線索登記）"
+    url: https://facebook.com/1512613873/posts/pfbid028dsLbP3vYxuQpA9ME8aaZ1x5Unq8uKp6rfS1c1wEGMi5KVFtFkDbeSpQjzQyFsYAl/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 Landezine2019-08-28 MOTIF台中花博作品頁（后里森林園區15公頃、設計意圖展後完整保留）"
+    url: "https://landezine.com/2018-taichung-world-flora-exposition-by-motif/"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S2 太研規劃設計顧問關於頁（Motif主持人吳書原、2012年創立）"
+    url: "https://www.motifla.com.tw/article-about.html"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S3 臺北設計獎后里森林園區作品頁（優選、太研、設計師含吳書原）"
+    url: "https://taipeidaward.taipei/Post/81087"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S4 美國多年生植物學會歷屆得獎名單（2019 Motif台中花博）"
+    url: "https://perennialplant.org/page/LandscapeDesignPreviousWinners"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S5 臺中市政府2019-04-25花博閉幕（173天、參觀逾700萬人次）"
+    url: "https://english.taichung.gov.tw/1262294/post"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S6 臺中市政府2020-05-21新后里森林園區（保留聆聽花開的聲音、四口之家、台灣庭園與既有植栽）"
+    url: "https://english.taichung.gov.tw/1525198/post"
+    accessed: 2026-12-30
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S7 政府電子採購網森林園區景觀設計及佈展植栽花卉統包工程決標（2.37億元）"
+    url: "https://web.pcc.gov.tw/tps/atm/AtmAwardWithoutSso/QueryAtmAwardDetail?pkAtmMain=NTIyNzUyNzY%3D"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-30
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、Perplexity、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-30
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-30
