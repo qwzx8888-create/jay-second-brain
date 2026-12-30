@@ -4,44 +4,44 @@ type: synthesis
 aliases: []
 categories: [taiwan-culture, taigi]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S1 鄭順聰〈新台文運動推行的模型〉國家語言會議論文（文化部）"
- url: https://themefile.culture.tw/file/2021-09-10/25d4e608-1564-48a3-aa22-d66bd141b2c7/%E7%AC%AC%E4%BA%94%E5%A0%B4%E5%88%86%E5%A0%B4%E8%AB%96%E5%A3%87%E8%88%87%E8%AB%87%E4%BA%BA%E6%96%87%E5%AD%97%E7%A8%BF-%E9%84%AD%E9%A0%86%E8%81%B0.pdf
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S2 國家語言發展法條文（文化部法規）"
- url: https://law.moc.gov.tw/EngLawContent.aspx?lan=C&id=80
- accessed: 2026-12-29
- type: archive
- independent: true
- public_scope: public
- - title: "S3 教育部臺灣客語辭典：阿山仔詞條"
- url: https://hakkadict.moe.edu.tw/search_result/?id=5555
- accessed: 2026-12-29
- type: archive
- independent: true
- public_scope: public
- - title: "S4 臺灣話（彙編條目，僅作線索對照，不計獨立）"
- url: https://zh.wikipedia.org/wiki/%E5%8F%B0%E6%B9%BE%E9%97%BD%E5%8D%97%E8%AF%AD
- accessed: 2026-12-29
- type: other
- independent: false
- public_scope: public
- - title: "S5 起點貼文與留言（公開貼文，公開貼文，不計獨立）"
- url: https://facebook.com/100001850696808/posts/pfbid02c7u81XAP37aFQrZSQnxkRJZS8XTDYeTfcYkj6VKjYXdeg65fjZdLg5vBtAjgjWktl/
- public_scope: public
- accessed: 2026-12-29
- type: other
- independent: false
+  - title: "S1 鄭順聰〈新台文運動推行的模型〉國家語言會議論文（文化部）"
+    url: https://themefile.culture.tw/file/2021-09-10/25d4e608-1564-48a3-aa22-d66bd141b2c7/%E7%AC%AC%E4%BA%94%E5%A0%B4%E5%88%86%E5%A0%B4%E8%AB%96%E5%A3%87%E8%88%87%E8%AB%87%E4%BA%BA%E6%96%87%E5%AD%97%E7%A8%BF-%E9%84%AD%E9%A0%86%E8%81%B0.pdf
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S2 國家語言發展法條文（文化部法規）"
+    url: https://law.moc.gov.tw/EngLawContent.aspx?lan=C&id=80
+    accessed: 2026-12-29
+    type: archive
+    independent: true
+    public_scope: public
+  - title: "S3 教育部臺灣客語辭典：阿山仔詞條"
+    url: https://hakkadict.moe.edu.tw/search_result/?id=5555
+    accessed: 2026-12-29
+    type: archive
+    independent: true
+    public_scope: public
+  - title: "S4 臺灣話（彙編條目，僅作線索對照，不計獨立）"
+    url: https://zh.wikipedia.org/wiki/%E5%8F%B0%E6%B9%BE%E9%97%BD%E5%8D%97%E8%AF%AD
+    accessed: 2026-12-29
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S5 起點貼文與留言（公開貼文，公開貼文，不計獨立）"
+    url: https://facebook.com/100001850696808/posts/pfbid02c7u81XAP37aFQrZSQnxkRJZS8XTDYeTfcYkj6VKjYXdeg65fjZdLg5vBtAjgjWktl/
+    public_scope: public
+    accessed: 2026-12-29
+    type: other
+    independent: false
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google、Copilot、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-29
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google、Copilot、NVIDIA Inkling 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-29
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-29

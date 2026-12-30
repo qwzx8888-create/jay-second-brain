@@ -86,3 +86,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 未裁決清單（FU）
 
 - 分享舊文全文、附圖、原發文日期出處補讀；情人節定位傳播史料；地區差異（鹿港等地）逐地核；座標 period_ids；公開範圍核實。
+
+## 相關
+
+- [[notes/taiwan-culture/228-folk-commemoration|228 民俗紀念：魷魚糜、教師節與詩人節倡議]]
+- [[notes/taiwan-culture/clock-gift-taboo-president|送鐘禁忌與總統贈鐘事件分享（歸屬層）]]

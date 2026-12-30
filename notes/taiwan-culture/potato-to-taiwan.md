@@ -4,38 +4,38 @@ type: synthesis
 aliases: []
 categories: [taiwan-history, taiwan-culture]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏貼文（粉專公開貼文，僅作線索登記）"
- url: https://facebook.com/100080085727959/posts/pfbid0JnQJZYaT8NQGaXs1G3BMcagSb4bfQSoMfJqbb8XhgiCVkXEtiTy6XnGcLwZN2gD9l/
- public_scope: public
- accessed: 2026-12-29
- type: article
- independent: false
- - title: "S1 農業部：台灣馬鈴薯栽培始於日治時期、生產統計首見 1928、種薯由日本輸入"
- url: "https://www.moa.gov.tw/ws.php?id=17677"
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S2 農業部知識庫：別名荷蘭薯等、安地斯馴化約7000年、台灣1650荷蘭引進說（與S1及學術說衝突）"
- url: "https://kmweb.moa.gov.tw/redirect_files.php?theme=knowledgebase&id=667680&download=Y"
- accessed: 2026-12-29
- type: article
- independent: false
- public_scope: public
- - title: "S3 項夢冰〈中國馬鈴薯歷史札記〉現代語言學 2018：1788《房縣志》洋芋最早可信、馬鈴薯回借詞、台灣日治才種植"
- url: "https://pdf.hanspub.org/ML20180200000_74220755.pdf"
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
+  - title: "S0 臉書珍藏貼文（粉專公開貼文，僅作線索登記）"
+    url: https://facebook.com/100080085727959/posts/pfbid0JnQJZYaT8NQGaXs1G3BMcagSb4bfQSoMfJqbb8XhgiCVkXEtiTy6XnGcLwZN2gD9l/
+    public_scope: public
+    accessed: 2026-12-29
+    type: article
+    independent: false
+  - title: "S1 農業部：台灣馬鈴薯栽培始於日治時期、生產統計首見 1928、種薯由日本輸入"
+    url: "https://www.moa.gov.tw/ws.php?id=17677"
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S2 農業部知識庫：別名荷蘭薯等、安地斯馴化約7000年、台灣1650荷蘭引進說（與S1及學術說衝突）"
+    url: "https://kmweb.moa.gov.tw/redirect_files.php?theme=knowledgebase&id=667680&download=Y"
+    accessed: 2026-12-29
+    type: article
+    independent: false
+    public_scope: public
+  - title: "S3 項夢冰〈中國馬鈴薯歷史札記〉現代語言學 2018：1788《房縣志》洋芋最早可信、馬鈴薯回借詞、台灣日治才種植"
+    url: "https://pdf.hanspub.org/ML20180200000_74220755.pdf"
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-29
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-29
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-29
