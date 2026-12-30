@@ -80,3 +80,8 @@ fact_level 以事實列最弱計為 FU，L1×FU 一致。
 ## 未裁決清單（FU）
 
 - 分享本體與作者清單出處文獻補讀；萊特原文與地方會議史料逐項核；各政體地理對照與座標；公開範圍核實。
+
+## 相關
+
+- [[notes/taiwan-culture/formosa-ocean-civilization-series-4|世界中的台灣：福爾摩沙命名與海洋文明史觀查核（連載4/4）]]
+- [[notes/taiwan-culture/austronesian-view-curriculum|228 條福爾摩沙課綱／島嶼文題材清單：南島觀史的倡議與證據分層]]

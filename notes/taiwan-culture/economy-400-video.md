@@ -4,40 +4,40 @@ type: synthesis
 aliases: []
 categories: [taiwan-history, taiwan-culture]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S0 臉書珍藏轉貼（公開貼文，僅作線索登記）"
- url: https://facebook.com/1202863446/posts/pfbid026X7gtM69EACKBibuRgQ62x3upYwDY5R2NEQkVvmtU3aEaoAcEHFfXb2k73EngvxPl/
- public_scope: public
- accessed: 2026-12-30
- type: article
- independent: false
- - title: "S1 人文島嶼吳聰敏數據看四百年經濟史（2023春山、四段分期、研究來源）"
- url: "https://humanityisland.nccu.edu.tw/wucongmin_a/"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
- - title: "S2 林文凱書評《台灣社會學》46期2023（春山2023年2月552頁、28章）"
- url: "https://www.ios.sinica.edu.tw/upload/completetext/20240522171442.pdf"
- accessed: 2026-12-30
- type: article
- independent: true
- public_scope: public
- - title: "S3 文化部中小學生讀物選介《台灣經濟四百年》（吳聰敏著、春山出版、1624年起述）"
-   url: "https://book.moc.gov.tw/book/new/books-detail/?id=25035"
-   accessed: 2026-12-30
-   type: other
-   independent: true
-   public_scope: public
- - title: "S4 臺大開放式課程台灣經濟四百年（課程章節至第28章雁行千里）"
-   url: "https://ocw.aca.ntu.edu.tw/courses/111S207"
-   accessed: 2026-12-30
-   type: other
-   independent: true
-   public_scope: public
+  - title: "S0 臉書珍藏轉貼（公開貼文，僅作線索登記）"
+    url: https://facebook.com/1202863446/posts/pfbid026X7gtM69EACKBibuRgQ62x3upYwDY5R2NEQkVvmtU3aEaoAcEHFfXb2k73EngvxPl/
+    public_scope: public
+    accessed: 2026-12-30
+    type: article
+    independent: false
+  - title: "S1 人文島嶼吳聰敏數據看四百年經濟史（2023春山、四段分期、研究來源）"
+    url: "https://humanityisland.nccu.edu.tw/wucongmin_a/"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S2 林文凱書評《台灣社會學》46期2023（春山2023年2月552頁、28章）"
+    url: "https://www.ios.sinica.edu.tw/upload/completetext/20240522171442.pdf"
+    accessed: 2026-12-30
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S3 文化部中小學生讀物選介《台灣經濟四百年》（吳聰敏著、春山出版、1624年起述）"
+    url: "https://book.moc.gov.tw/book/new/books-detail/?id=25035"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
+  - title: "S4 臺大開放式課程台灣經濟四百年（課程章節至第28章雁行千里）"
+    url: "https://ocw.aca.ntu.edu.tw/courses/111S207"
+    accessed: 2026-12-30
+    type: other
+    independent: true
+    public_scope: public
 reviewed:
   by: AI團隊查核（Google、OpenAI、Copilot 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
   at: 2026-12-30

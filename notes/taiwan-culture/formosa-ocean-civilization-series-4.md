@@ -4,44 +4,44 @@ type: synthesis
 aliases: []
 categories: [taiwan-history]
 quality:
- level: L1
- fact_level: FU
- publishable: false
+  level: L1
+  fact_level: FU
+  publishable: false
 sources:
- - title: "S1 中研院臺灣史研究所檔案館〈福爾摩沙由來〉"
- url: https://archives.ith.sinica.edu.tw/collections_con.php?no=25
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S2 文化部公告補充國定八仙洞考古遺址指定理由（行政院公報，2024）"
- url: https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030149/ch05/type3/gov46/num16/Eg.pdf
- accessed: 2026-12-29
- type: article
- independent: true
- public_scope: public
- - title: "S3 文化部公告補充國定十三行考古遺址指定理由（行政院公報）"
- url: https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg026249/ch05/type3/gov46/num8/Eg.htm
- accessed: 2026-12-29
- type: article
- independent: false
- public_scope: public
- - title: "S4 臺灣的名稱（彙編條目，僅作線索對照，不計獨立）"
- url: https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E6%B9%BE%E7%9A%84%E5%90%8D%E7%A7%B0
- accessed: 2026-12-29
- type: other
- independent: false
- public_scope: public
- - title: "S5 起點貼文與留言（公開貼文，公開貼文，不計獨立）"
- url: https://facebook.com/710966136/posts/pfbid02QqQLrw33KFDHqkBh3Xt3Ab4gbC4pDooHz1GXrffvBGebMVM7cUUSaprSCtyLNv5tl/
- public_scope: public
- accessed: 2026-12-29
- type: other
- independent: false
+  - title: "S1 中研院臺灣史研究所檔案館〈福爾摩沙由來〉"
+    url: https://archives.ith.sinica.edu.tw/collections_con.php?no=25
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S2 文化部公告補充國定八仙洞考古遺址指定理由（行政院公報，2024）"
+    url: https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030149/ch05/type3/gov46/num16/Eg.pdf
+    accessed: 2026-12-29
+    type: article
+    independent: true
+    public_scope: public
+  - title: "S3 文化部公告補充國定十三行考古遺址指定理由（行政院公報）"
+    url: https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg026249/ch05/type3/gov46/num8/Eg.htm
+    accessed: 2026-12-29
+    type: article
+    independent: false
+    public_scope: public
+  - title: "S4 臺灣的名稱（彙編條目，僅作線索對照，不計獨立）"
+    url: https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E6%B9%BE%E7%9A%84%E5%90%8D%E7%A7%B0
+    accessed: 2026-12-29
+    type: other
+    independent: false
+    public_scope: public
+  - title: "S5 起點貼文與留言（公開貼文，公開貼文，不計獨立）"
+    url: https://facebook.com/710966136/posts/pfbid02QqQLrw33KFDHqkBh3Xt3Ab4gbC4pDooHz1GXrffvBGebMVM7cUUSaprSCtyLNv5tl/
+    public_scope: public
+    accessed: 2026-12-29
+    type: other
+    independent: false
 reviewed:
- by: AI團隊查核（OpenAI、Claude、Google 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
- at: 2026-12-29
- signoff: pending cross-sign（未簽核）
+  by: AI團隊查核（OpenAI、Claude、Google 家族同題查核，2026-12-29）並以公開原文複核；整理：麻糬
+  at: 2026-12-29
+  signoff: pending cross-sign（未簽核）
 status: draft
 lang: zh-TW
 created: 2026-12-29
